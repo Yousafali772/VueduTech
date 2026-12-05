@@ -172,6 +172,12 @@
                 </li>
             </ul>
         </div>
+            <div class="d-flex gap-2 ms-auto align-items-center">
+                <a data-auth="logged-out" href="/join-us/login/" class="btn btn-outline-primary btn-sm">Login</a>
+                <a data-auth="logged-out" href="/join-us/signup/" class="btn btn-primary btn-sm">Sign Up</a>
+                <a data-auth="logged-in" hidden href="/join-us/dashboard/" class="btn btn-primary btn-sm">Dashboard</a>
+                <a data-auth="logged-in" hidden href="#" data-logout class="btn btn-outline-danger btn-sm">Logout</a>
+            </div>
     </div>
 </nav>
     <div class="container">
