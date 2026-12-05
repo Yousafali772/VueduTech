@@ -281,9 +281,9 @@ body {
 .result-item .page-result-link small {
   color: rgba(0, 0, 0, 0.6);
 } */
-/* ---- Light multi-column site footer (matches page: white background, blue accents) ---- */
+/* ---- Light-blue multi-column site footer (matches page theme) ---- */
 .site-footer {
-  background: #f8f9fa;
+  background: #e7f1ff;
   color: #212529;
   border-top: 3px solid #0d6efd;
 }
@@ -336,7 +336,7 @@ body {
   height: 18px;
 }
 .site-footer .footer-bottom {
-  background: #ffffff;
+  background: #dbeafe;
   border-top: 1px solid #dee2e6;
   color: #6c757d;
 }
