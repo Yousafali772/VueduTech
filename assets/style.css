@@ -345,3 +345,33 @@ body {
     margin-bottom: 1.75rem;
   }
 }
+
+/* ---- Floating WhatsApp button (bottom-left, avoids the chat bubble bottom-right) ---- */
+.whatsapp-float {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 1050;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.whatsapp-float:hover {
+  background: #1eb856;
+  color: #ffffff;
+  transform: scale(1.08);
+  text-decoration: none;
+}
+.whatsapp-float img {
+  width: 30px;
+  height: 30px;
+  filter: brightness(0) invert(1);
+}
