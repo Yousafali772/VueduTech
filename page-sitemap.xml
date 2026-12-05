@@ -1,68 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
    <url>
       <loc>https://vuedutech.com/</loc>
+      <lastmod>2026-12-05</lastmod>
    </url>
-
    <url>
       <loc>https://vuedutech.com/handout-notes/handout/</loc>
-     
+      <lastmod>2026-12-05</lastmod>
    </url>
-
    <url>
       <loc>https://vuedutech.com/handout-notes/highlight-handout/</loc>
-     
+      <lastmod>2026-12-05</lastmod>
    </url>
-
    <url>
       <loc>https://vuedutech.com/handout-notes/short-vedio-lecture/</loc>
-     
+      <lastmod>2026-12-05</lastmod>
    </url>
-
    <url>
       <loc>https://vuedutech.com/past-papers/midterm-pastpapers/</loc>
-     
+      <lastmod>2026-12-05</lastmod>
    </url>
-
    <url>
-      <loc>https://vuedutech.com/past-papers/midterm-preparation-video/</loc>
-     
+      <loc>https://vuedutech.com/past-papers/midterm-Preparation-video/</loc>
+      <lastmod>2026-12-05</lastmod>
    </url>
-
    <url>
       <loc>https://vuedutech.com/past-papers/finalterm-pastpapers/</loc>
-     
+      <lastmod>2026-12-05</lastmod>
    </url>
-
    <url>
-      <loc>https://vuedutech.com/past-papers/finalterm-preparation-video/</loc>
-     
+      <loc>https://vuedutech.com/past-papers/finalterm-Preparation-video/</loc>
+      <lastmod>2026-12-05</lastmod>
    </url>
-
+   <url>
+      <loc>https://vuedutech.com/midterm-revision/</loc>
+      <lastmod>2026-12-05</lastmod>
+   </url>
    <url>
       <loc>https://vuedutech.com/vuhelper/</loc>
-     
+      <lastmod>2026-12-05</lastmod>
    </url>
-
    <url>
       <loc>https://vuedutech.com/footer/about/</loc>
-
+      <lastmod>2026-12-05</lastmod>
    </url>
-
    <url>
       <loc>https://vuedutech.com/footer/contact/</loc>
-
+      <lastmod>2026-12-05</lastmod>
    </url>
-
    <url>
-   <loc>https://vuedutech.com/footer/term/</loc>
-
+      <loc>https://vuedutech.com/footer/term/</loc>
+      <lastmod>2026-12-05</lastmod>
    </url>
-
    <url>
       <loc>https://vuedutech.com/footer/privacy-policy/</loc>
-
+      <lastmod>2026-12-05</lastmod>
    </url>
-
 </urlset>

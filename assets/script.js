@@ -35,7 +35,9 @@ function typingAnimation() {
       j++;
     }
 
-    document.getElementById("typing").textContent = currentWord.substring(0, j);
+    const typingEl = document.getElementById("typing");
+    if (!typingEl) return;
+    typingEl.textContent = currentWord.substring(0, j);
 
     if (!isDeleting && j === currentWord.length) {
       isDeleting = true;
@@ -58,6 +60,7 @@ function toggleSeeMore() {
   const btn = document.querySelector(".see-more-btn");
   const extraItems = document.querySelectorAll(".extra-item");
 
+  if (!btn) return;
   btn.addEventListener("click", function () {
     extraItems.forEach((item) => {
       if (item.style.display === "list-item") {
@@ -327,6 +330,7 @@ function searchContent() {
 document.addEventListener("DOMContentLoaded", function () {
   var searchBar = document.getElementById("searchBar");
 
+  if (!searchBar) return;
   searchBar.addEventListener("keyup", function () {
     var input = this.value.toLowerCase().trim();
     var courses = document.querySelectorAll(".course-item");

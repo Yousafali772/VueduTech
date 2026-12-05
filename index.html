@@ -19,12 +19,10 @@ Get Virtual University notes, past papers, assignments, and study guides. VU stu
     <!-- Open Graph Tags -->
     <meta property="og:title" content="VU Updates Tech – VU Handouts, Past Papers & VU Helper">
     <meta property="og:description"
-        content="VU Updates Tech – Your #1 source for VU handouts, VU past papers, midterm & finalterm solved papers, short video lectures, and VU firewell bypass guides for Virtual University students.">
+        content="VU Updates Tech – Your #1 source for VU handouts, VU past papers, midterm & finalterm solved papers, short video lectures, and VU firewall bypass guides for Virtual University students.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://vuedutech.com">
-    <meta property="og:url" content="https://www.vuedutech.com">
-    <meta property="og:image" content="https://vuedutech.com/assets/logo.png">
-    <meta property="og:image" content="https://www.vuedutech.com/assets/logo.png">
+    <meta property="og:url" content="https://vuedutech.com/">
+    <meta property="og:image" content="https://vuedutech.com/assets/img/logo.png">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
@@ -33,7 +31,6 @@ Get Virtual University notes, past papers, assignments, and study guides. VU stu
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://vuedutech.com/">
-    <link rel="canonical" href="https://www.vuedutech.com">
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="/assets/img/logo.jpeg">
@@ -50,103 +47,98 @@ Get Virtual University notes, past papers, assignments, and study guides. VU stu
     </script>
     <amp-auto-ads type="adsense" data-ad-client="ca-pub-8342325546810099">
     </amp-auto-ads>
-    <!-- Schema Structured Data -->
-
-    <script type="application/ld+json">
-    {
-      "@context":"https://schema.org",
-      "@type":"WebSite",
-      "name":"VueduTech",
-      "url":"https://vuedutech.com",
-      "description":"Educational platform for VU courses"
-    }
-    {
-"@context": "https://schema.org",
-"@graph": [
-{
-"@type": "Organization",
-"@id": "https://vuedutech.com/#organization",
-"name": "VU Edu Tech",
-"url": "https://vuedutech.com/",
-"logo": {
-"@type": "ImageObject",
-"url": "https://vuedutech.com/wp-content/uploads/logo.png"
-},
-"founder": {
-"@type": "Person",
-"name": "Sir Sharjeel Khalid"
-},
-"email": "vuupdates4@gmail.com",
-"telephone": "+92-344-1163937",
-"sameAs": [
-"https://www.facebook.com/share/1EFPwCAHcN/",
-"https://youtube.com/@vuupdatestech?si=Wf1-ChYcD1GWOzlm",
-"https://www.instagram.com/vuupdatestech84?igsh=aTUyNWVhemF0dnQ1",
-"https://www.tiktok.com/@vuupdatestech?_r=1&_t=ZS-93vOKQHLhwq"
-]
-},
-{
-"@type": "WebSite",
-"@id": "https://vuedutech.com/#website",
-"url": "https://vuedutech.com/",
-"name": "VU Edu Tech",
-"publisher": {
-"@id": "https://vuedutech.com/#organization"
-}
-}
-]
-}
-    </script>
-
-
-    <!-- FAQ's schema structured data -->
+    <!-- Schema Structured Data: one valid JSON-LD block (Organization + WebSite + FAQPage) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [{
-        "@type": "Question",
-        "name": "Is a Virtual University degree recognized?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, the Virtual University of Pakistan is recognized by HEC Pakistan, and its degrees are valid nationwide."
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://vuedutech.com/#organization",
+          "name": "VU Edu Tech",
+          "url": "https://vuedutech.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://vuedutech.com/assets/img/logo.png"
+          },
+          "founder": {
+            "@type": "Person",
+            "name": "Sir Sharjeel Khalid"
+          },
+          "email": "vuupdates4@gmail.com",
+          "telephone": "+92-344-1163937",
+          "sameAs": [
+            "https://www.facebook.com/share/1EFPwCAHcN/",
+            "https://youtube.com/@vuupdatestech?si=Wf1-ChYcD1GWOzlm",
+            "https://www.instagram.com/vuupdatestech84?igsh=aTUyNWVhemF0dnQ1",
+            "https://www.tiktok.com/@vuupdatestech?_r=1&_t=ZS-93vOKQHLhwq"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://vuedutech.com/#website",
+          "url": "https://vuedutech.com/",
+          "name": "VU Edu Tech",
+          "description": "Educational platform for VU courses",
+          "publisher": {
+            "@id": "https://vuedutech.com/#organization"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://vuedutech.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is a Virtual University degree recognized?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, the Virtual University of Pakistan is recognized by HEC Pakistan, and its degrees are valid nationwide."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How to apply for Virtual University admission 2026?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Students can apply online through the official admission portal during the Spring or Fall semester."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How to log in to VULMS?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Visit the official LMS website and enter your Student ID and password."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is Associate Degree mean?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An associate degree is a 2-year undergraduate program equivalent to a BA/BSc."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Virtual University offer physical classes?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "VU mainly offers online classes, but exams are conducted at designated campuses."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is BS Computer Science difficult?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "BSCS requires logical thinking and programming skills, but with proper guidance and practice, students can succeed."
+              }
+            }
+          ]
         }
-      },{
-        "@type": "Question",
-        "name": "How to apply for Virtual University admission 2026?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Students can apply online through the official admission portal during the Spring or Fall semester."
-        }
-      },{
-        "@type": "Question",
-        "name": "How to log in to VULMS?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Visit the official LMS website and enter your Student ID and password."
-        }
-      },{
-        "@type": "Question",
-        "name": "What is Associate Degree mean?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "An associate degree is a 2-year undergraduate program equivalent to a BA/BSc."
-        }
-      },{
-        "@type": "Question",
-        "name": "Does Virtual University offer physical classes?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "VU mainly offers online classes, but exams are conducted at designated campuses."
-        }
-      },{
-        "@type": "Question",
-        "name": "Is BS Computer Science difficult?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "BSCS requires logical thinking and programming skills, but with proper guidance and practice, students can succeed."
-        }
-      }]
+      ]
     }
     </script>
 
@@ -236,7 +228,7 @@ Get Virtual University notes, past papers, assignments, and study guides. VU stu
     <main class="mt-4">
         <div class="container">
             <h1 class="h1-css text-center fw-bolder mt-5">
-                VU of Pakistan 2026
+                Virtual University of Pakistan — VU Handouts, Past Papers &amp; VU Helper 2026
                 <span id="typing"></span>
             </h1>
             <!-- 1 para and img -->
@@ -393,6 +385,14 @@ Get Virtual University notes, past papers, assignments, and study guides. VU stu
                                 Exam center selection
                             </li>
                         </ul>
+                        <p class="mt-3"><strong>Fall 2026 midterm exams start Monday, 7 December 2026</strong> and
+                            final-term exams start Monday, 25 January 2027 (VU Academic Calendar). Make your date
+                            sheet at <a href="https://datesheet.vu.edu.pk/" target="_blank"
+                                rel="noopener noreferrer">datesheet.vu.edu.pk</a> — the on-time date-sheet deadline
+                            was Thursday, 26 November 2026. Source: <a
+                                href="https://vu.edu.pk/StudentServices/AcademicCalendar" target="_blank"
+                                rel="noopener noreferrer">vu.edu.pk Academic Calendar</a>, checked 5 December 2026.
+                        </p>
                     </div>
                 </div>
                 <!-- card-2  -->
@@ -545,6 +545,15 @@ Get Virtual University notes, past papers, assignments, and study guides. VU stu
                                 Exam center selection
                             </li>
                         </ul>
+                        <p class="mt-3"><strong>Fall 2026 admissions are closed</strong> — classes commenced
+                            Monday, 12 October 2026 (VU Academic Calendar). VU admits twice a year, in Fall
+                            (August/September) and Spring (February/March). No Spring 2027 last date has been
+                            published on the official site yet — check the <a
+                                href="https://www.vu.edu.pk/Admissions/AdmissionProcedure" target="_blank"
+                                rel="noopener noreferrer">official VU admission schedule</a> before applying.
+                            Source: <a href="https://vu.edu.pk/StudentServices/AcademicCalendar" target="_blank"
+                                rel="noopener noreferrer">vu.edu.pk Academic Calendar</a>, checked 5 December 2026.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -875,6 +884,16 @@ Get Virtual University notes, past papers, assignments, and study guides. VU stu
                     <li>Examination fee</li>
                     <li>LMS & student services charges</li>
                 </ul>
+                <p><strong>Verified Fall 2026 fee structure (local students, revised w.e.f. Fall 2026):</strong>
+                    BS, Associate Degree and Bachelors — admission fee Rs. 3,000 (one time), registration Rs. 2,500,
+                    security Rs. 2,000 (refundable), admission processing fee Rs. 500, enrollment Rs. 1,000 per
+                    semester, <strong>tuition Rs. 1,050 per credit hour</strong>, exam fee Rs. 750 per semester and
+                    convocation Rs. 2,000 (one time). Masters tuition is Rs. 1,610 per credit hour; MS and PhD
+                    tuition is Rs. 3,100 per credit hour. Entry test, where applicable, is Rs. 1,000 (non-refundable).
+                    Source: <a href="https://vu.edu.pk/FeeStructure_Local" target="_blank"
+                        rel="noopener noreferrer">vu.edu.pk Fee Structure (Local)</a>, checked 5 December 2026.
+                    VU reserves the right to change the fee structure, so confirm the latest fees on the official
+                    page before paying.</p>
                 <p>Students can download the fee challan and pay through the designated banks.</p>
                 <p>Compared with traditional on-campus universities, VU is more cost-effective and suitable for
                     middle-class
