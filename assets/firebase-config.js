@@ -13,12 +13,12 @@
 // silently. These keys are public client-side identifiers, not secrets,
 // but do not invent values here: paste the real ones from the console.
 window.VUEDUTECH_FIREBASE_CONFIG = {
-  apiKey: "REPLACE_WITH_FIREBASE_API_KEY",
-  authDomain: "REPLACE_WITH_FIREBASE_AUTH_DOMAIN",
-  projectId: "REPLACE_WITH_FIREBASE_PROJECT_ID",
-  storageBucket: "REPLACE_WITH_FIREBASE_STORAGE_BUCKET",
-  messagingSenderId: "REPLACE_WITH_FIREBASE_MESSAGING_SENDER_ID",
-  appId: "REPLACE_WITH_FIREBASE_APP_ID"
+  apiKey: "AIzaSyBT41bIrBS75AH3RYquWJC5ccclFlArBnI",
+  authDomain: "vuedutech-f42a8.firebaseapp.com",
+  projectId: "vuedutech-f42a8",
+  storageBucket: "vuedutech-f42a8.firebasestorage.app",
+  messagingSenderId: "674666394231",
+  appId: "1:674666394231:web:86ef22a1017814cd184c72"
 };
 
 (function () {
