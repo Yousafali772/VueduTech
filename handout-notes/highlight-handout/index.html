@@ -155,18 +155,9 @@
                     <li class="nav-item">
                         <a class="nav-link active" aria-current="page" href="/blog/">Blog</a>
                     </li>
-                    <li class="nav-item" data-auth="logged-out">
-                        <a class="nav-link" href="/join-us/login/">Login</a>
-                    </li>
-                    <li class="nav-item" data-auth="logged-out">
-                        <a class="nav-link" href="/join-us/signup/">Sign Up</a>
-                    </li>
-                    <li class="nav-item" data-auth="logged-in" hidden>
-                        <a class="nav-link" href="/join-us/dashboard/">Dashboard</a>
-                    </li>
-                    <li class="nav-item" data-auth="logged-in" hidden>
-                        <a class="nav-link" href="#" data-logout>Logout</a>
-                    </li>
+
+
+
                     <li class="nav-item">
                         <a class="nav-link active" aria-current="page" href="/footer/about/">About Us</a>
                     </li>
@@ -174,12 +165,6 @@
                         <a class="nav-link active" aria-current="page" href="/footer/contact/">Contact Us</a>
                     </li>
                 </ul>
-            </div>
-            <div class="d-flex gap-2 ms-auto align-items-center">
-                <a data-auth="logged-out" href="/join-us/login/" class="btn btn-outline-primary btn-sm">Login</a>
-                <a data-auth="logged-out" href="/join-us/signup/" class="btn btn-primary btn-sm">Sign Up</a>
-                <a data-auth="logged-in" hidden href="/join-us/dashboard/" class="btn btn-primary btn-sm">Dashboard</a>
-                <a data-auth="logged-in" hidden href="#" data-logout class="btn btn-outline-danger btn-sm">Logout</a>
             </div>
         </div>
     </nav>
@@ -2670,10 +2655,6 @@ s0.parentNode.insertBefore(s1,s0);
 })();
 </script>
 <!--End of Tawk.to Script-->
-    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
-    <script src="/assets/firebase-config.js"></script>
-    <script src="/assets/auth.js" defer></script>
 </body>
 
 </html>

@@ -281,13 +281,13 @@ body {
 .result-item .page-result-link small {
   color: rgba(0, 0, 0, 0.6);
 } */
-/* ---- Dark multi-column site footer ---- */
+/* ---- Blue multi-column site footer (matches page primary colour) ---- */
 .site-footer {
-  background: #111111;
-  color: #f1f1f1;
+  background: linear-gradient(180deg, #0d6efd 0%, #0b5ed7 100%);
+  color: #ffffff;
 }
 .site-footer a {
-  color: #d1d5db;
+  color: #e8f1ff;
   text-decoration: none;
 }
 .site-footer a:hover {
@@ -295,7 +295,7 @@ body {
   text-decoration: underline;
 }
 .site-footer .footer-tagline {
-  color: #d1d5db;
+  color: #e8f1ff;
   max-width: 560px;
 }
 .site-footer .footer-heading {
@@ -320,12 +320,12 @@ body {
   height: 36px;
   margin-right: 0.5rem;
   margin-bottom: 0.5rem;
-  border: 1px solid #333333;
+  border: 1px solid rgba(255,255,255,0.45);
   border-radius: 50%;
   color: #f1f1f1;
 }
 .site-footer .footer-social a:hover {
-  background: #222222;
+  background: rgba(255,255,255,0.18);
   text-decoration: none;
 }
 .site-footer .footer-social img {
@@ -333,9 +333,9 @@ body {
   height: 18px;
 }
 .site-footer .footer-bottom {
-  background: #000000;
-  border-top: 1px solid #222222;
-  color: #d1d5db;
+  background: #084298;
+  border-top: 1px solid rgba(255,255,255,0.18);
+  color: #e8f1ff;
 }
 @media (max-width: 767px) {
   .site-footer .footer-col {
