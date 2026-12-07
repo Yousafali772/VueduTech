@@ -282,7 +282,7 @@ function searchContent() {
             el.scrollIntoView({ behavior: "smooth", block: "center" });
             // Optional visual cue
             el.style.transition = "background-color 250ms ease";
-            el.style.backgroundColor = "rgba(124, 77, 224, 0.12)";
+            el.style.backgroundColor = "rgba(10, 124, 95, 0.12)";
             setTimeout(() => {
               el.style.backgroundColor = "";
             }, 800);
