@@ -6,3 +6,9 @@ https://www.vuedutech.com/* https://vuedutech.com/:splat 301
 # Lowercase video URLs in the old sitemap were homepage clones; the real pages use a capital P
 /past-papers/midterm-preparation-video/ /past-papers/midterm-Preparation-video/ 301
 /past-papers/finalterm-preparation-video/ /past-papers/finalterm-Preparation-video/ 301
+# Clean footer page URLs (moved from /footer/* on 9 Dec 2026)
+/footer/about/ /about/ 301
+/footer/contact/ /contact/ 301
+/footer/term/ /terms/ 301
+/footer/term-&-condition/ /terms/ 301
+/footer/privacy-policy/ /privacy-policy/ 301
