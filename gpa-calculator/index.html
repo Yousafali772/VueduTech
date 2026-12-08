@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/assets/img/logo.jpeg" rel="shortcut icon" type="image/x-icon"/>
+<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" rel="stylesheet"/>
+<link href="/assets/style.css?v=20261210" rel="stylesheet"/>
+<title>GPA / CGPA Calculator | VU Edu Tech</title>
+<meta content="Calculate your VU semester GPA and CGPA instantly with the free GPA calculator. Enter your grades and credit hours and get your result right away." name="description"/>
+<meta content="GPA calculator, CGPA calculator, VU GPA, Virtual University GPA, semester GPA" name="keywords"/>
+<meta content="index, follow" name="robots"/>
+<meta content="VueduTech" name="author"/>
+<meta content="VueduTech" name="publisher"/>
+<link href="https://vuedutech.com/gpa-calculator/" rel="canonical"/>
+<meta content="GPA / CGPA Calculator | VU Edu Tech" property="og:title"/>
+<meta content="Calculate your VU semester GPA and CGPA instantly with the free GPA calculator. Enter your grades and credit hours and get your result right away." property="og:description"/>
+<meta content="https://vuedutech.com/gpa-calculator/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="GPA / CGPA Calculator | VU Edu Tech" name="twitter:title"/>
+<meta content="Calculate your VU semester GPA and CGPA instantly with the free GPA calculator. Enter your grades and credit hours and get your result right away." name="twitter:description"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "GPA / CGPA Calculator",
+  "url": "https://vuedutech.com/gpa-calculator/",
+  "description": "Calculate your VU semester GPA and CGPA instantly with the free GPA calculator. Enter your grades and credit hours and get your result right away.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "VU Edu Tech",
+    "url": "https://vuedutech.com/"
+  }
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="/">
+        <img class="logo-img" src="/assets/img/logo.png" alt="VU Edu Tech logo" width="1024" height="1024" />
+        <span class="logo-text"><b>VU Edu Tech</b><span>vuedutech.com</span></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <div class="nav-item">
+          <button class="nav-btn" aria-expanded="false">Study Material <span class="caret">▼</span></button>
+          <div class="dropdown">
+            <a href="/handout-notes/handout/">Handouts<small>242 courses with handouts</small></a>
+            <a href="/handout-notes/highlight-handout/">Highlighted Handouts<small>Key points for quick revision</small></a>
+            <a href="/handout-notes/short-vedio-lecture/">Short Video Lectures<small>Topic-wise short lectures</small></a>
+            <a href="/blog/">Blog &amp; Guides<small>Latest VU guides</small></a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button class="nav-btn" aria-expanded="false">Exam Preparation <span class="caret">▼</span></button>
+          <div class="dropdown">
+            <a href="/midterm-revision/">Midterm Revision 2026<small>1-hour revision guides</small></a>
+            <a href="/past-papers/midterm-pastpapers/">Midterm Past Papers<small>Paper pattern and repeated questions</small></a>
+            <a href="/past-papers/finalterm-pastpapers/">Finalterm Past Papers<small>Final term preparation</small></a>
+            <a href="/mcqs/">Most Repeated MCQs<small>Real STA301 midterm MCQs</small></a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button class="nav-btn" aria-expanded="false">Current Papers <span class="caret">▼</span></button>
+          <div class="dropdown">
+            <a href="/current-papers/">Current Papers<small>Papers shared by students</small></a>
+            <a href="https://wa.me/923078757000">Share Your Paper<small>Send it on WhatsApp</small></a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button class="nav-btn" aria-expanded="false">Free Tools <span class="caret">▼</span></button>
+          <div class="dropdown">
+            <a href="/gpa-calculator/">GPA / CGPA Calculator<small>Calculate your GPA instantly</small></a>
+            <a href="/vuhelper/">VU Helper<small>Passing marks, grading scheme</small></a>
+            <a href="https://datesheet.vu.edu.pk/">Date Sheet<small>Official VU date sheet</small></a>
+            <a href="https://vu.edu.pk/StudentServices/AcademicCalendar">Academic Calendar<small>Official VU calendar</small></a>
+            <a href="/blog/">Guides<small>Midterm tips and study guides</small></a>
+          </div>
+        </div>
+        <div><a class="nav-btn" href="/videos/">Videos</a></div>
+        <div><a class="nav-btn" href="/pricing/">Pricing</a></div>
+      </div>
+      <button class="icon-btn" id="searchBtn" aria-label="Search for a course">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      </button>
+      <button class="icon-btn" id="themeBtn" aria-label="Turn dark mode on or off" aria-pressed="false">
+        <svg id="themeIcon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5Z"/></svg>
+      </button>
+      <a href="/gpa-calculator/" class="btn btn-gold nav-cta">GPA Calculator</a>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+<main>
+<!-- 8. FREE TOOLS & GUIDES -->
+<section id="tools">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Free Tools &amp; Guides</div>
+      <h2>Tools you will use every semester</h2>
+      <p>Calculate your GPA here. Links to the official date sheet and calendar are here too.</p>
+    </div>
+    <div class="tools-grid">
+      <div class="gpa-box" id="gpa-calculator">
+        <h3>GPA / CGPA Calculator</h3>
+        <p class="sub">Enter the grade and credit hours for each subject. For CGPA, also enter your previous CGPA and credit hours below (optional).</p>
+        <div class="gpa-labels"><span>Subject (optional)</span><span>Credit Hrs</span><span>Grade</span><span></span></div>
+        <div id="gpaRows"></div>
+        <button class="btn btn-outline" id="gpaAdd" type="button" style="margin-top:6px">+ Add a Subject</button>
+        <div class="gpa-prev">
+          <label>Previous CGPA (optional)<input type="number" id="prevCgpa" min="0" max="4" step="0.01" placeholder="for example 3.25" /></label>
+          <label>Previous Credit Hours (optional)<input type="number" id="prevCredits" min="0" step="1" placeholder="for example 60" /></label>
+        </div>
+        <div class="gpa-result">
+          <div><span class="lbl" id="gpaLbl">Semester GPA</span><b id="gpaValue">N/A</b></div>
+          <div class="detail" id="gpaDetail">Enter your grades and credit hours.<br />Your result will appear here.</div>
+        </div>
+      </div>
+      <div class="tool-list">
+        <a class="tool-card" href="/midterm-revision/">
+          <span class="task-ic" style="background:var(--gold-bg);margin:0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b97e00" stroke-width="2.1" stroke-linecap="round"><path d="M12 3v18M5 7l7-4 7 4M3 13l2-6 2 6a3.5 3.5 0 0 1-4 0ZM17 13l2-6 2 6a3.5 3.5 0 0 1-4 0Z"/></svg></span>
+          <div><h3>Passing Marks &amp; Grading Scheme</h3><p>See passing criteria and grade points on the midterm revision hub.</p></div>
+          <span class="arr">→</span>
+        </a>
+        <a class="tool-card" href="https://datesheet.vu.edu.pk/">
+          <span class="task-ic" style="background:var(--primary-soft);margin:0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2.1" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+          <div><h3>Date Sheet</h3><p>Official VU date sheet. Check the dates of your papers.</p></div>
+          <span class="arr">→</span>
+        </a>
+        <a class="tool-card" href="https://vu.edu.pk/StudentServices/AcademicCalendar">
+          <span class="task-ic" style="background:#e8f5f0;margin:0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0a7c5f" stroke-width="2.1" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 15h3M14 15h3"/></svg></span>
+          <div><h3>Academic Calendar</h3><p>Official VU academic calendar. Important dates for the semester.</p></div>
+          <span class="arr">→</span>
+        </a>
+        <a class="tool-card" href="/midterm-revision/">
+          <span class="task-ic" style="background:var(--gold-bg);margin:0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b97e00" stroke-width="2.1" stroke-linecap="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h6M9 16h4"/></svg></span>
+          <div><h3>Paper Pattern</h3><p>Midterm paper pattern and revision plan, on the midterm hub.</p></div>
+          <span class="arr">→</span>
+        </a>
+        <a class="tool-card" href="/vuhelper/">
+          <span class="task-ic" style="background:var(--primary-soft);margin:0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.3A2.6 2.6 0 1 1 12 12.5V14M12 17.5h.01"/></svg></span>
+          <div><h3>VU Helper</h3><p>Guidance on results, the date sheet and common problems, all in one place.</p></div>
+          <span class="arr">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-logo" href="/">
+          <span class="footer-logo-chip"><img class="footer-logo-img" src="/assets/img/logo.png" alt="VU Edu Tech logo" width="1024" height="1024" /></span>
+          <span><b>VU Edu Tech</b><span>vuedutech.com</span></span>
+        </a>
+        <p class="footer-about">Handouts, past papers, video lectures and guidance for Virtual University students. All free.</p>
+        <div class="socials">
+          <a href="https://www.youtube.com/@VuEdutech">YouTube</a>
+          <a href="https://www.instagram.com/vuedutech/">Instagram</a>
+          <a href="https://www.tiktok.com/@vuupdatestech">TikTok</a>
+          <a href="https://wa.me/923078757000">WhatsApp</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">Study Material</h4>
+        <ul>
+          <li><a href="/handout-notes/handout/">Handouts</a></li>
+          <li><a href="/handout-notes/highlight-handout/">Highlighted Handouts</a></li>
+          <li><a href="/handout-notes/short-vedio-lecture/">Short Video Lectures</a></li>
+          <li><a href="/past-papers/midterm-pastpapers/">Midterm Past Papers</a></li>
+          <li><a href="/past-papers/finalterm-pastpapers/">Finalterm Past Papers</a></li>
+          <li><a href="/midterm-revision/">Midterm Revision</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-heading">Tools</h4>
+        <ul>
+          <li><a href="/gpa-calculator/">GPA Calculator</a></li>
+          <li><a href="/vuhelper/">VU Helper</a></li>
+          <li><a href="/videos/">Videos</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/faq/">FAQs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-heading">About</h4>
+        <ul>
+          <li><a href="/footer/about/">About Us</a></li>
+          <li><a href="/footer/contact/">Contact Us</a></li>
+          <li><a href="/footer/term/">Terms</a></li>
+          <li><a href="/footer/privacy-policy/">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">Independent student resource. Not affiliated with Virtual University of Pakistan.</p>
+    <div class="footer-bottom">
+      <span>© VU Edu Tech · vuedutech.com</span>
+    </div>
+  </div>
+</footer>
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/6acbdd80d7936f34cdcb79aa/1k4m5igbh';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+<!--End of Tawk.to Script-->
+<a aria-label="WhatsApp par rabta karein" class="whatsapp-float" href="https://wa.me/923078757000?text=Assalam-o-Alaikum%2C%20mujhe%20VU%20Edu%20Tech%20ke%20baare%20mein%20maloomat%20chahiye" rel="noopener" target="_blank"><img alt="WhatsApp" src="/assets/img/whatsapp.svg"/></a>
+<script src="/assets/theme.js?v=20261209"></script>
+</body>
+</html>
+
+</body>
+</html>
