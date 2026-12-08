@@ -262,7 +262,7 @@
 
   /* Pro unlock: only SHA-256 hashes of valid codes are kept here, never a code itself.
      This is a simple client-side unlock for this preview, not bank-grade security. */
-  var PRO_CODE_HASHES = ["4f71af5216548e42c83963c93955e6f0a93bb0c3d42a92cf7b7cae7636f655ee"];
+  var PRO_CODE_HASHES = ["4f71af5216548e42c83963c93955e6f0a93bb0c3d42a92cf7b7cae7636f655ee", "0f2ee8c077bc462886c427959fc3c5937edb88c1381c0493c2d37ef490fbdee9"];
   var proUnlocked = false;
   function sha256Hex(text){
     return crypto.subtle.digest('SHA-256', new TextEncoder().encode(text)).then(function(buf){
