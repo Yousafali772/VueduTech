@@ -1477,7 +1477,13 @@ img {
   color: #ffffff;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
   text-decoration: none;
-  transition: transform 0.2s ease, background 0.2s ease;
+  transition: transform 0.2s ease, background 0.2s ease, opacity 0.25s ease, visibility 0.25s ease;
+}
+/* Hidden while the footer is in view, so the button never covers footer links */
+.whatsapp-float.wa-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
 }
 .whatsapp-float:hover {
   background: #1eb856;
@@ -1831,7 +1837,7 @@ td:first-child{color:var(--ink);font-weight:800}
 
 /* Footer */
 footer{background:#0b1f4b;color:#c6d2ee;padding:26px 0 0}
-.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:22px;padding-bottom:18px}
+.footer-grid{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:22px;padding-bottom:18px}
 footer h4{color:#fff;font-size:14.5px;margin-bottom:11px}
 footer .footer-heading{display:block;color:#fff;font-family:"Plus Jakarta Sans",sans-serif;font-size:15px;font-weight:800;letter-spacing:.03em;margin:0 0 11px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
@@ -1916,7 +1922,6 @@ footer ul a:hover{color:var(--gold)}
   .pricing-grid,.pay-grid{grid-template-columns:1fr}
   .demo-grid,.pro-grid{grid-template-columns:1fr}
   .browse-grid,.quiz-grid,.current-grid,.tools-grid{grid-template-columns:1fr}
-  .footer-grid{grid-template-columns:1fr 1fr}
   .app-block{grid-template-columns:1fr;padding:32px}
 }
 @media(max-width:1200px){
@@ -1930,6 +1935,9 @@ footer ul a:hover{color:var(--gold)}
   .dropdown{position:static;box-shadow:none;border:0;background:var(--bg2);margin:2px 0 8px}
   .menu-btn{display:grid}
   header .wrap{position:relative}
+}
+@media(max-width:900px){
+  .footer-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:620px){
   section{padding:44px 0}

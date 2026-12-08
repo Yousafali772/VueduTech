@@ -400,3 +400,44 @@
     });
   });
 })();
+
+/* Hide the floating WhatsApp button and the Tawk.to chat bubble while the
+   footer is in view, so they never cover footer links. Shown again as soon
+   as the footer leaves the viewport. Null-guarded; never throws. */
+(function(){
+  var footer = document.querySelector('footer');
+  var waFloat = document.querySelector('.whatsapp-float');
+  if(!footer || !waFloat) return;
+  function footerInView(){
+    var r = footer.getBoundingClientRect();
+    return r.top < window.innerHeight && r.bottom > 0;
+  }
+  function applyState(){
+    var hide = footerInView();
+    waFloat.classList.toggle('wa-hidden', hide);
+    try{
+      var T = window.Tawk_API;
+      if(T && typeof T.hideWidget === 'function' && typeof T.showWidget === 'function'){
+        if(hide){ T.hideWidget(); } else { T.showWidget(); }
+      }
+    }catch(e){}
+  }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(){ applyState(); }, {threshold: 0}).observe(footer);
+  } else {
+    window.addEventListener('scroll', applyState, {passive: true});
+    window.addEventListener('resize', applyState);
+    applyState();
+  }
+  /* Re-apply once Tawk finishes loading, in case it loads after this runs */
+  try{
+    var T2 = window.Tawk_API;
+    if(T2 && typeof T2 === 'object'){
+      var prev = T2.onLoad;
+      T2.onLoad = function(){
+        if(typeof prev === 'function'){ try{ prev(); }catch(e){} }
+        applyState();
+      };
+    }
+  }catch(e){}
+})();
