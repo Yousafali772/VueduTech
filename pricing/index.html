@@ -7,6 +7,19 @@
 <link href="/assets/img/logo.jpeg" rel="shortcut icon" type="image/x-icon"/>
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" rel="stylesheet"/>
 <link href="/assets/style.css?v=20261214" rel="stylesheet"/>
+<link rel="manifest" href="/manifest.webmanifest"/>
+<meta name="theme-color" content="#0A7C5F"/>
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="default"/>
+<meta name="apple-mobile-web-app-title" content="VU Edu Tech"/>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
 <title>Pricing | VU Edu Tech Pro Rs. 1000</title>
 <meta content="VU Edu Tech Pro costs Rs. 1000 on a limited offer. Get the full library, Pro Bookshelf, VU LMS hub and priority support, or keep using the Free plan." name="description"/>
 <meta content="VU Edu Tech Pro, VU pricing, VU Pro plan, VU study material, VU bookshelf" name="keywords"/>

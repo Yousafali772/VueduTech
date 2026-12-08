@@ -180,6 +180,19 @@ Get Virtual University notes, past papers, assignments, and study guides. VU stu
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="/assets/style.css?v=20261214" rel="stylesheet"/>
+<link rel="manifest" href="/manifest.webmanifest"/>
+<meta name="theme-color" content="#0A7C5F"/>
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="default"/>
+<meta name="apple-mobile-web-app-title" content="VU Edu Tech"/>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+</script>
 </head>
 <body>
 <header>
@@ -311,6 +324,17 @@ Get Virtual University notes, past papers, assignments, and study guides. VU stu
       <div class="stat"><b>496</b><span>Study resources in total</span></div>
       <div class="stat"><b>Fall 2026</b><span>Midterms on now</span></div>
     </div>
+  </div>
+</div>
+
+<!-- INSTALL APP -->
+<div id="installApp" style="background:#e8f5f0;border-bottom:1px solid #bfe3d4;padding:12px 0">
+  <div class="wrap" style="display:flex;gap:12px;align-items:flex-start;justify-content:space-between">
+    <div>
+      <b style="color:#0A7C5F">Get VU Edu Tech as an app</b>
+      <p style="margin:4px 0 0">Install this site on your phone from your browser menu. On Android tap Add to Home screen. On iPhone tap Share, then Add to Home Screen.</p>
+    </div>
+    <button type="button" onclick="document.getElementById('installApp').remove()" aria-label="Close" style="background:none;border:0;font-size:22px;line-height:1;cursor:pointer;color:#0A7C5F;padding:0 4px">&times;</button>
   </div>
 </div>
 

@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.vuedutech.app",
+    "sha256_cert_fingerprints": ["2E:D7:24:23:78:F6:E9:4F:EB:E1:45:84:AD:5E:7C:A3:6C:C7:4F:7E:46:53:AB:9D:38:B9:E5:E2:EA:F0:C9:09"]
+  }
+}]
