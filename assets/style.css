@@ -1012,6 +1012,17 @@ img {
   padding: 5px 12px;
   font-size: 12px;
   font-weight: 800;
+  position: relative;
+  z-index: 1;
+}
+.blog-thumb img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
 }
 .blog-card-body {
   padding: 20px 22px 22px;

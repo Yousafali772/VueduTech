@@ -25,6 +25,7 @@ import html
 import json
 import re
 import sys
+import zlib
 from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -70,14 +71,23 @@ def build_page(template, entry, pub_date):
     page = re.sub(r"<title>.*?</title>",
                   f"<title>{html.escape(title)} | VU Edu Tech</title>",
                   page, count=1, flags=re.S)
-    # meta description (name, og, twitter)
-    page = page.replace(
-        'content="Fall 2026 VU midterm exam preparation tips: a 1-week and 1-day study plan, past papers, handouts and MCQ practice for exams starting 7 December 2026."',
-        f'content="{html.escape(meta, quote=True)}"')
-    # og:title / twitter:title
-    page = page.replace(
-        'content="VU Midterm Exam Preparation Tips – Fall 2026 | VU Edu Tech"',
-        f'content="{html.escape(title)} | VU Edu Tech"')
+    # meta description (name, og, twitter) — match by attribute, not by old value
+    page = re.sub(r'(<meta content=")[^"]*(" name="description"/>)',
+                  rf'\g<1>{html.escape(meta, quote=True)}\g<2>',
+                  page, count=1)
+    page = re.sub(r'(<meta content=")[^"]*(" property="og:description"/>)',
+                  rf'\g<1>{html.escape(meta, quote=True)}\g<2>',
+                  page, count=1)
+    page = re.sub(r'(<meta content=")[^"]*(" name="twitter:description"/>)',
+                  rf'\g<1>{html.escape(meta, quote=True)}\g<2>',
+                  page, count=1)
+    # og:title / twitter:title — match by attribute, not by old value
+    page = re.sub(r'(<meta content=")[^"]*(" property="og:title"/>)',
+                  rf'\g<1>{html.escape(title)} | VU Edu Tech\g<2>',
+                  page, count=1)
+    page = re.sub(r'(<meta content=")[^"]*(" name="twitter:title"/>)',
+                  rf'\g<1>{html.escape(title)} | VU Edu Tech\g<2>',
+                  page, count=1)
     # canonical + og:url
     page = page.replace(
         f"{SITE}/blog/{TEMPLATE_SLUG}/", url)
@@ -88,31 +98,31 @@ def build_page(template, entry, pub_date):
         f'<p class="mt-4 text-muted">Published {date_human} · VU Edu Tech</p>',
         page, count=1)
 
-    # H1
-    page = re.sub(r'(<h1 class="h1-css text-center fw-bolder mt-4">).*?(</h1>)',
+    # H1 (any class)
+    page = re.sub(r'(<h1[^>]*>).*?(</h1>)',
                   rf'\g<1>{html.escape(title)}\g<2>',
                   page, count=1, flags=re.S)
 
-    # Article body: replace everything between </h1> and the close of the
-    # main container div (</div> followed by </main>).
+    # Article body: everything between </h1> and the closing
+    # </div></section></main> of the last section.
     body = entry["body"].strip()
     new_main, n = re.subn(
-        r'(</h1>\n).*?(\n        </div>\n    </main>)',
-        lambda m: m.group(1) + body + m.group(2),
+        r'(</h1>).*?(</div></section></main>)',
+        lambda m: m.group(1) + "\n" + body + "\n" + m.group(2),
         page, count=1, flags=re.S)
     if n != 1:
         fail("could not locate the article body region in the template")
     page = new_main
 
-    # FAQ section: replace the container div after </main> up to <footer.
+    # FAQ section: the container div after </main> up to <footer.
     faq_items = entry["faqs"]
-    faq_html = ['            <h2 class="mt-5 text-center">Frequently Asked Questions</h2>']
+    faq_html = ['<h2 class="mt-5 text-center">Frequently Asked Questions</h2>']
     for item in faq_items:
-        faq_html.append(f'            <h3 class="h5 mt-4">{html.escape(item["q"])}</h3>')
-        faq_html.append(f'            <p>{html.escape(item["a"])}</p>')
+        faq_html.append(f'<h3 class="h5 mt-4">{html.escape(item["q"])}</h3>')
+        faq_html.append(f'<p>{html.escape(item["a"])}</p>')
     faq_block = "\n".join(faq_html)
     new_page, n = re.subn(
-        r'(    </main>\n\n            <div class="container">\n).*?(\n            </div>\n\n        <footer)',
+        r'(</main>\n<div class="container">\n).*?(\n</div>\n<footer>)',
         lambda m: m.group(1) + faq_block + m.group(2),
         page, count=1, flags=re.S)
     if n != 1:
@@ -146,12 +156,12 @@ def build_page(template, entry, pub_date):
         ],
         "url": url,
     }
-    ld_blog = ("    <script type=\"application/ld+json\">\n"
+    ld_blog = ("<script type=\"application/ld+json\">\n"
                + json.dumps(blogposting, indent=2, ensure_ascii=False)
-               + "\n    </script>")
-    ld_faq = ("    <script type=\"application/ld+json\">\n"
+               + "\n</script>")
+    ld_faq = ("<script type=\"application/ld+json\">\n"
               + json.dumps(faqpage, indent=2, ensure_ascii=False)
-              + "\n    </script>")
+              + "\n</script>")
     # Replace both ld+json blocks in a single pass: first match gets the
     # BlogPosting block, second gets the FAQPage block. (Two separate
     # re.subn calls would both hit the first block.)
@@ -163,7 +173,7 @@ def build_page(template, entry, pub_date):
         counter["n"] += 1
         return block
 
-    page, n = re.subn(r'    <script type="application/ld\+json">.*?</script>',
+    page, n = re.subn(r'<script type="application/ld\+json">.*?</script>',
                       _ld_repl, page, count=2, flags=re.S)
     if n != 2:
         fail("could not replace the JSON-LD blocks in the template")
@@ -178,8 +188,12 @@ def add_to_blog_index(root, entry, pub_date):
     if f"/blog/{slug}/" in text:
         print(f"blog/index.html already lists /blog/{slug}/ — skipped")
         return False
+    # Rotate the three VU card images so each post card has a picture.
+    # (zlib.crc32 is stable across runs, unlike hash().)
+    thumb = f"/assets/img/vu/{(zlib.crc32(slug.encode()) % 3) + 1}.webp"
     card = f"""                <div class="col-md-4 mb-4">
                     <div class="card h-100 shadow-sm">
+                        <div class="blog-thumb"><img src="{thumb}" alt="{html.escape(entry["title"], quote=True)}" loading="lazy"/><span class="cat-pill">Blog</span></div>
                         <div class="card-body">
                             <h3 class="card-title h5">{html.escape(entry["title"])}</h3>
                             <p class="text-muted small">{human_date(pub_date)}</p>
@@ -189,10 +203,10 @@ def add_to_blog_index(root, entry, pub_date):
                     </div>
                 </div>
 """
-    marker = '            <div class="row mt-4">\n'
+    marker = '<div class="row mt-4">'
     if marker not in text:
         fail("could not locate the posts row in blog/index.html")
-    text = text.replace(marker, marker + card, 1)
+    text = text.replace(marker, marker + "\n" + card, 1)
     index_path.write_text(text, encoding="utf-8")
     print(f"Added card to blog/index.html: /blog/{slug}/")
     return True
