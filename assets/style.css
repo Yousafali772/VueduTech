@@ -1598,8 +1598,9 @@ section{padding:62px 0}
 .preview-bar .dim{opacity:.8}
 .preview-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-right:8px;vertical-align:middle}
 
-/* Header: single clean row, sticky at top. Logo left, nav in the middle,
-   search + dark-mode toggle + gold GPA Calculator CTA on the right. */
+/* Header: single clean row, sticky at top. Logo left, nav in the middle
+   inside a contained pill box, search + dark-mode toggle + gold GPA
+   Calculator CTA on the right. */
 header{position:sticky;top:0;z-index:60;background:var(--header);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 header .wrap{max-width:1320px}
 .nav{display:flex;align-items:center;gap:10px;padding:10px 0;flex-wrap:nowrap}
@@ -1614,7 +1615,9 @@ header .wrap{max-width:1320px}
 .logo-text{line-height:1.12}
 .logo-text b{font-family:"Plus Jakarta Sans";font-size:19px;font-weight:800;color:var(--ink);display:block}
 .logo-text span{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.03em}
-.nav-links{display:flex;align-items:center;gap:2px;flex-shrink:0}
+/* Nav in a distinct contained pill box: subtle background + border keep it
+   separate from the logo and the right-side controls, with space inside. */
+.nav-links{display:flex;align-items:center;gap:4px;flex-shrink:0;margin:0 auto;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:5px 8px}
 .nav-item{position:relative}
 .nav-btn{background:none;border:0;cursor:pointer;padding:9px 10px;font-size:13.5px;font-weight:700;color:var(--text);border-radius:999px;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
 .nav-btn:hover{background:var(--bg2);color:var(--ink)}
@@ -1628,7 +1631,6 @@ header .wrap{max-width:1320px}
 .icon-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;flex-shrink:0}
 .icon-btn:hover{border-color:var(--primary);color:var(--primary)}
 header .icon-btn{width:40px;height:40px}
-#searchBtn{margin-left:auto}
 .nav-cta{padding:9px 16px;font-size:13.5px;flex-shrink:0}
 .menu-btn{display:none}
 
@@ -1920,7 +1922,8 @@ footer ul a:hover{color:var(--gold)}
   .nav-cta{display:none}
 }
 @media(max-width:1080px){
-  .nav-links{display:none;position:absolute;top:100%;left:14px;right:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-lg);padding:10px;flex-direction:column;align-items:stretch;max-height:74vh;overflow:auto}
+  .nav-links{display:none;position:absolute;top:100%;left:14px;right:14px;margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-lg);padding:10px;flex-direction:column;align-items:stretch;gap:6px;max-height:74vh;overflow:auto}
+  #searchBtn{margin-left:auto}
   .nav-links.open{display:flex}
   .nav-btn{width:100%;justify-content:space-between;padding:13px 14px;font-size:14.5px}
   .dropdown{position:static;box-shadow:none;border:0;background:var(--bg2);margin:2px 0 8px}
