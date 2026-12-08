@@ -1,0 +1,402 @@
+/* VU Edu Tech theme JS, from the approved preview (light-theme-preview).
+   Null-guarded so it also runs on inner pages, which lack the homepage-only
+   sections (hero search, course codes, quiz, GPA calculator, Pro unlock, demo).
+   On inner pages only the header (dark mode, menu, dropdowns) is active. */
+
+(function(){
+  var HANDOUTS = "/handout-notes/handout/";
+  var COURSES = [["BIF101", "Introduction to Bioinformatics"], ["BIF401", "Bioinformatics I"], ["BIF501", "Introduction to Computational Biology"], ["BIO102", "Bio102"], ["BIO202", "Biochemistry-1"], ["BIO204", "Advances in Fermentation Technology"], ["BIO301", "Essentials of Genetics"], ["BIO302", "Bio302"], ["BIO303", "Biochemistry Ii"], ["BIO401", "Introduction to Biostatistics"], ["BIO503", "Physics in Biology and Medicine"], ["BIO732", "Gene Manipulation and Genetic Engineering"], ["BNK601", "Banking Laws and Practices"], ["BNK603", "Consumer Banking"], ["BNK604", "Management Of Financial Institutions"], ["BNK611", "Bnk611"], ["BT101", "Ecology, Biodiversity & Evolution"], ["BT201", "Microbiology BT"], ["BT301", "Introduction to Biotechnology"], ["BT302", "Essential Clinical Immunology"], ["BT401", "Genetic Resources And Conservation"], ["BT403", "Agricultural Biotechnology"], ["BT404", "Food Biotechnology"], ["BT503", "Environmental Biotechnology"], ["BT511", "Biotechnology"], ["BT605", "Boethics, Biosafety And Biosecurity"], ["BT733", "Boethics, Biosafety And Biosecurity"], ["CS001", "Computer Proficiency License"], ["CS101", "Introduction to Computing"], ["CS201", "Introduction to Programming"], ["CS202", "Fundamentals of Front End Development"], ["CS204", "Cyber Law"], ["CS205", "Information Security"], ["CS206", "Introduction To Network Design And Analysis"], ["CS301", "Data Structures"], ["CS302", "Digital Logic & Design"], ["CS304", "Object Oriented Programming"], ["CS311", "Introduction to Web Services Development"], ["CS312", "Database Modeling and Design"], ["CS401", "Assembly Language Programming"], ["CS402", "Theory of Automata"], ["CS403", "Database Management System"], ["CS405", "Database Programming using Oracle"], ["CS407", "Routing and Switching"], ["CS408", "Human-Computer Interaction"], ["CS411", "Visual Programming"], ["CS431", "Introduction to Wireless Networks Course"], ["CS432", "Booklet of Network Modeling and Simulation"], ["CS435", "Cloud Computing"], ["CS501", "Advance Computer Architecture"], ["CS502", "Fundamentals of Algorithms"], ["CS504", "Software Engineering I"], ["CS506", "Web Design and Development"], ["CS507", "Information System"], ["CS508", "Modern Programming Languages"], ["CS601", "Introduction to Database Management"], ["CS602", "Computer Graphics"], ["CS603", "Software Architecture and Design"], ["CS604", "Operating System"], ["CS605", "Software Engineering II"], ["CS606", "Compiler Construction"], ["CS607", "Artificial Intelligence"], ["CS609", "System Programming"], ["CS610", "System Programming"], ["CS611", "Software Quality Engineering"], ["CS614", "Data Warehousing"], ["CS615", "Software Project Management"], ["CS701", "Theory of Computation"], ["CS702", "Advanced Algorithms Analysis and Design"], ["CS704", "Advance Computer Architecture II"], ["CS711", "Software Design"], ["ECO402", "Micro Economics"], ["ECO403", "Macroeconomics"], ["ECO404", "Managerial Economics"], ["ECO406", "Fundamental of Math Economics"], ["ECO501", "Development Economics"], ["ECO601", "Business Econometrics"], ["ECO606", "Mathematical Economics"], ["EDU201", "Learning Theories"], ["EDU302", "Human Development and Learning"], ["EDU303", "Child Development"], ["EDU304", "Introduction to Guidance and Counselling"], ["EDU305", "Classroom Management"], ["EDU401", "Contemporary Issues and Trends in Education"], ["EDU402", "Teaching Mathematics"], ["EDU403", "Art Craft and Calligraphy"], ["EDU405", "Classroom Assessment"], ["EDU406", "Critical Thinking and Reflective Practices"], ["EDU410", "Edu410"], ["EDU411", "Edu411"], ["EDU430", "Education"], ["EDU431", "Test Development and Evaluation"], ["EDU433", "Professionalism in Teaching"], ["EDU501", "School, Community and Teacher"], ["EDU505", "Educational Development in Pakistan"], ["EDU510", "Teaching Mathematics"], ["EDU512", "Teaching of Islamic Studies"], ["EDU514", "Edu514"], ["EDU515", "Teaching of Geography"], ["EDU516", "Teaching of English"], ["EDU601", "Philosophies of Education"], ["EDU602", "Educational Leadership and Management"], ["EDU603", "Edu603"], ["EDU604", "Comparative Education"], ["EDU654", "Technology"], ["ENG001", "Elementary English"], ["ENG101", "English Comprehension"], ["ENG201", "Business and Technical English"], ["ENG301", "Business Communication"], ["ENG401", "Poetry"], ["ENG501", "History of English Language"], ["ENG502", "Introduction to Linguistics"], ["ENG503", "Introduction to ELT"], ["ENG504", "Second Language Acquisition"], ["ENG505", "Language Learning Theories"], ["ENG506", "SWorld Englishes"], ["ENG507", "Phonetics and Phonology"], ["ENG508", "Semantics and Pragmatics"], ["ENG509", "Morphology and Syntax"], ["ENG510", "Sociolinguistics"], ["ENG511", "Psycholinguistics"], ["ENG512", "Bilingualism"], ["ENG513", "Language Teaching Methods"], ["ENG514", "Teaching Listening and Speaking Skills"], ["ENG515", "Teaching of Reading and Writing Skills"], ["ENG516", "Teaching of Business Communication"], ["ENG517", "Computer Assisted Language Learning"], ["ENG518", "Research Methodology"], ["ENG519", "Eng519"], ["ENG521", "Language Classroom Management"], ["ENG522", "Applied Linguistics"], ["ENG523", "Discourse Analysis"], ["ETH201", "Ethics for non muslim"], ["GSC101", "Gsc101"], ["GSC201", "General Science"], ["ISL202", "Islamic Studies"], ["MCM301", "Introduction to Mass Communication"], ["MCM304", "Mass Media in Pakistan"], ["MCM310", "Journalistic Writings"], ["MCM311", "Reporting and Sub editing"], ["MCM401", "Fundamentals of Public Relations"], ["MCM404", "Globalization of Media"], ["MCM411", "Introduction to Broadcasting"], ["MCM431", "Development Communication"], ["MCM501", "Advertising"], ["MCM511", "Theories of Communication"], ["MCM514", "Feature & Column Writing"], ["MCM515", "Radio News, Reporting and Production"], ["MCM516", "TV News Reporting and Production"], ["MCM517", "Online Journalism"], ["MCM520", "Contemporary Mass Media"], ["MCM531", "Banking Laws and Practices"], ["MCM532", "Magazine Journalism"], ["MGMT611", "Human Relations"], ["MGMT614", "Supply Chain Management"], ["MGMT617", "Production Planning and Inventory Control"], ["MGMT622", "Management Skills"], ["MGMT623", "Leadership & Team Management"], ["MGMT625", "Change Management"], ["MGMT627", "Project Management"], ["MGMT628", "Organization Development"], ["MGMT630", "Knowledge Management"], ["MGT101", "Basics of Financial Accounting"], ["MGT201", "Financial Management"], ["MGT211", "Introduction to Business"], ["MGT301", "Principal of Marketing"], ["MGT401", "Financial Accounting II"], ["MGT402", "Cost & Management Accounting"], ["MGT404", "Introduction to Managerial Accounting"], ["MGT411", "Money & Banking"], ["MGT501", "Human Resource Management"], ["MGT502", "Organizational Behavior"], ["MGT503", "Principles of Management"], ["MGT504", "Organization Theory and Design"], ["MGT510", "Total Quality Management"], ["MGT520", "International Business"], ["MGT601", "SME Management"], ["MGT603", "Strategic Management"], ["MGT604", "Management of Financial Institutions"], ["MGT610", "Business Ethics"], ["MGT611", "Business and Labour Laws"], ["MGT612", "Corporate Law"], ["MGT613", "Production and Operations Management"], ["MGT621", "Administrative Law & Accountability"], ["MTH001", "Elementary Mathematics"], ["MTH100", "General Mathematics"], ["MTH101", "Calculus And Analytical Geometry"], ["MTH102", "Basic Algebra and Trigonometry"], ["MTH104", "Sets and Logic"], ["MTH201", "Multivariable Calculus"], ["MTH202", "Discrete Mathematics"], ["MTH301", "Calculus II"], ["MTH302", "Business Mathematics & Statistics"], ["MTH303", "Mathematical Method"], ["MTH401", "Differential Equations"], ["MTH501", "Linear Algebra"], ["MTH601", "Operations Research"], ["MTH603", "Multivariable Calculus"], ["MTH621", "Real Analysis I"], ["MTH622", "Vectors And Classical Mechanics"], ["MTH631", "Real Analysis II"], ["MTH632", "Complex Variables And Applications"], ["MTH633", "Mth633"], ["MTH634", "General Topology"], ["MTH641", "Introduction to Functional Analysis"], ["PAK301", "Pakistan Studies"], ["PSY101", "Introduction to Psychology"], ["PSY401", "Clinical Psychology"], ["PSY402", "Experimental Psychology"], ["PSY403", "Social Psychology"], ["PSY404", "Abnormal Psychology"], ["PSY405", "Personality Psychology"], ["PSY406", "Sport Psychology"], ["PSY407", "Sport Psychology"], ["PSY408", "Health Psychology"], ["PSY409", "Positive Psychology"], ["PSY502", "History & Systems of Psychology"], ["PSY504", "Cognitive Psychology"], ["PSY505", "IDevelopmental Psychology"], ["PSY510", "Organizational Psychology"], ["PSY511", "Environmental Psychology"], ["PSY512", "Gender Issues in Psychology"], ["PSY513", "Psy513"], ["PSY514", "Consumer Psychology"], ["PSY515", "Cross-Cultural Psychology"], ["PSY516", "Statistics in Psychology"], ["PSY610", "Neurological Bases of Behavior"], ["PSY611", "Ethical Issues in Psychology"], ["PSY631", "Psychological Testing & Measurements"], ["PSY632", "Theory and Practice of Counseling"], ["STA301", "Statistics and Probability"], ["URD101", "Introduction to Urdu"], ["ZOO101", "Biological Techniques"], ["ZOO302", "Animal Form & Function II"], ["ZOO401", "Introduction to Limnology"], ["ZOO404", "General Themes In Physiology"], ["ZOO501", "Principles of development in biology"], ["ZOO503", "Zoogeography-and-Paleontolog"], ["ZOO506", "Applied Entomology & Pest Managment"], ["ZOO507", "General Ecology"], ["ZOO510", "Economic Zoology"]];
+
+  var NEW_COURSES = "BIF401P BIF601 BIF602 BIF604 BIF731 BIO504T BIO505T BIO506P BIO506T BIO5101 BIO731 BIO734 BIT701 BIT703 BIT710 BIT715 BNK610 BNK612 BT501 BT504 BT511T BT513T BT514T BT612T BT732 BT734 BT735 CS201P CS301P CS302P CS304P CS306 CS315 CS401P CS403P CS406 CS441 CS442 CS505P CS521 CS603P CS604P CS607P CS610P CS619 CS627 CS636 CS707 CS709 CS712 CS716 CS723 ECE101 ECE204 ECO603 ECO605 ECO607 ECO610 ECO613 ECO615 EDU306 EDU404 EDUA305 ENG527 ETH100 FIN704 HRM623 HRM625 HRM626 IT601 IT601P IT602 MB501T MB504 MB504T MCD403 MCD504 MGMT510 MGMT615 MGMT728 MGT513 MGT522 MGT605 MGT623 MGT703 MGT705 MGT713 MKT611 MKT625 MTH624 PAK522 PSC201 PSC401 PSYP402 PSYP610 PSYP631 SE601 SE601P SE602 SOC201 SOC509 SOC601 SOC603 SOC604 SOC605 SOC606 SOC607 SOC608 SOC610 SOC611 SOC612 SOC614 SOC617 STA631 STA643 STA644 VU001 ZOO501P ZOO501T ZOO511T ZOO512T".split(" ");
+  NEW_COURSES.forEach(function(code){
+    COURSES.push([code, "Newly added subject", "https://vubuddy.com/courses/" + code.toLowerCase()]);
+  });
+
+  /* Dark mode toggle (in-memory only) */
+  var themeBtn = document.getElementById('themeBtn');
+  if (themeBtn) themeBtn.addEventListener('click', function(){
+    var root = document.documentElement;
+    var dark = root.getAttribute('data-theme') !== 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    themeBtn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    document.getElementById('themeIcon').innerHTML = dark
+      ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'
+      : '<path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5Z"/>';
+  });
+
+  /* Mobile menu + dropdowns */
+  var menuBtn = document.getElementById('menuBtn'), navLinks = document.getElementById('navLinks');
+  if (menuBtn && navLinks) {
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  document.querySelectorAll('.nav-item').forEach(function(item){
+    var btn = item.querySelector('.nav-btn');
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.nav-item.open').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.nav-btn').setAttribute('aria-expanded','false');
+      });
+      if(!wasOpen){ item.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
+    });
+  });
+  document.addEventListener('click', function(){
+    document.querySelectorAll('.nav-item.open').forEach(function(i){ i.classList.remove('open'); });
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.closest('.dropdown a')) navLinks.classList.remove('open');
+  });
+  }
+
+  /* Hero search over real course codes */
+  var input = document.getElementById('heroSearchInput');
+  var results = document.getElementById('searchResults');
+  var searchBtn = document.getElementById('searchBtn');
+  if (input && results) {
+  function findCourses(q){
+    q = q.trim().toLowerCase();
+    if(!q) return [];
+    var starts = [], contains = [];
+    COURSES.forEach(function(c){
+      var code = c[0].toLowerCase(), name = c[1].toLowerCase();
+      if(code.indexOf(q) === 0) starts.push(c);
+      else if(code.indexOf(q) > -1 || name.indexOf(q) > -1) contains.push(c);
+    });
+    return starts.concat(contains).slice(0, 8);
+  }
+  function renderResults(){
+    var q = input.value;
+    if(!q.trim()){ results.classList.remove('show'); input.setAttribute('aria-expanded','false'); return; }
+    var found = findCourses(q);
+    if(!found.length){
+      results.innerHTML = '<div class="sr-empty">No course found for this search. Check the code, for example CS101.</div>';
+    } else {
+      results.innerHTML = found.map(function(c){
+        return '<a class="sr-item" role="option" href="' + (c[2] || HANDOUTS) + '"><span class="sr-code">' + c[0] + '</span><span><b>' + c[1] + '</b><span>' + (c[2] ? 'Verified course page' : 'Opens on the handouts page') + '</span></span><span class="go">Open →</span></a>';
+      }).join('');
+    }
+    results.classList.add('show');
+    input.setAttribute('aria-expanded','true');
+  }
+  input.addEventListener('input', renderResults);
+  input.addEventListener('focus', renderResults);
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-wrap')) results.classList.remove('show');
+  });
+  searchBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+    setTimeout(function(){ input.focus(); }, 350);
+  });
+  } else if (searchBtn) {
+    searchBtn.addEventListener('click', function(){ window.location.href = '/'; });
+  }
+
+  /* Browsable course codes */
+  var chipsBox = document.getElementById('codeChips');
+  var codeFilter = document.getElementById('codeFilter');
+  var showAllBtn = document.getElementById('showAllCodes');
+  var codeCount = document.getElementById('codeCount');
+  var showAll = false;
+  if (chipsBox && codeFilter && showAllBtn && codeCount) {
+  function renderCodes(){
+    var q = codeFilter.value.trim().toLowerCase();
+    var list = COURSES.filter(function(c){
+      return !q || c[0].toLowerCase().indexOf(q) > -1 || c[1].toLowerCase().indexOf(q) > -1;
+    });
+    var visible = (showAll || q) ? list : list.slice(0, 48);
+    chipsBox.innerHTML = visible.map(function(c){
+      return '<a class="code-chip" href="' + (c[2] || HANDOUTS) + '" title="' + c[1].replace(/"/g,'') + '">' + c[0] + '</a>';
+    }).join('') || '<span style="color:var(--muted);font-weight:700">No code found for this filter.</span>';
+    codeCount.textContent = visible.length + ' codes shown';
+    showAllBtn.style.display = (!q && !showAll && list.length > 48) ? '' : 'none';
+  }
+  codeFilter.addEventListener('input', renderCodes);
+  showAllBtn.addEventListener('click', function(){ showAll = true; renderCodes(); });
+  renderCodes();
+  }
+
+  /* Real STA301 midterm MCQs, lectures 1 to 22 */
+  var QUIZ = [
+    {q:'Statistics is a science that enables us to draw conclusions on the basis of:', opts:['Personal opinions','Real data collected on a sample basis','Guesswork','Individual feelings'], ans:1},
+    {q:'Statistics is also known as:', opts:['Qualitative Analysis','Political Analysis','Quantitative Analysis','Personal Analysis'], ans:2},
+    {q:'Which of the following is a major characteristic of Statistics?', opts:['It deals only with individual cases','It deals with aggregates or large groups of data','It avoids numerical information','It deals only with opinions'], ans:1},
+    {q:'In Statistics, an observation often means:', opts:['A numerical recording of information','A personal prediction','A random guess','A mathematical formula only'], ans:0},
+    {q:'A characteristic that varies with an individual or an object is called:', opts:['Constant','Variable','Sample','Population'], ans:1},
+    {q:'The given set of all possible values from which a variable takes a value is called:', opts:['Sample','Observation','Domain','Frequency'], ans:2},
+    {q:'A variable that can be expressed numerically is called:', opts:['Qualitative Variable','Quantitative Variable','Nominal Variable','Constant Variable'], ans:1},
+    {q:'Which of the following is an example of a qualitative variable?', opts:['Height','Weight','Eye Colour','Age'], ans:2},
+    {q:'A variable that can take only whole-number values is called:', opts:['Continuous Variable','Discrete Variable','Qualitative Variable','Constant Variable'], ans:1},
+    {q:'Which measurement scale is used to classify observations into categories without any particular order?', opts:['Ordinal Scale','Interval Scale','Ratio Scale','Nominal Scale'], ans:3}
+  ];
+  var quizBox = document.getElementById('quizBox');
+  if (quizBox) {
+  var qi = 0, score = 0, answered = false;
+  function renderQuiz(){
+    if(qi >= QUIZ.length){
+      quizBox.innerHTML =
+        '<div class="quiz-score"><span class="badge badge-gold">Real STA301 Midterm MCQs</span>' +
+        '<b style="margin-top:16px">' + score + ' / ' + QUIZ.length + '</b>' +
+        '<p>' + (score === QUIZ.length ? 'Excellent, all 10 correct!' : 'Keep practicing with the real STA301 midterm MCQs.') + '</p>' +
+        '<div class="related-links" style="justify-content:center;margin:0 0 18px"><a href="https://youtu.be/5hFuJ9LujFI">Watch STA301 MCQs Video</a><a href="/past-papers/midterm-pastpapers/">Midterm Past Papers</a></div>' +
+        '<button class="btn btn-primary" id="quizRestart" type="button">Try Again</button></div>';
+      document.getElementById('quizRestart').addEventListener('click', function(){
+        qi = 0; score = 0; renderQuiz();
+      });
+      return;
+    }
+    answered = false;
+    var item = QUIZ[qi];
+    quizBox.innerHTML =
+      '<div class="quiz-meta"><span class="badge badge-indigo">Real STA301 Midterm MCQs</span><span class="prog">Question ' + (qi+1) + ' / ' + QUIZ.length + ' · Score: ' + score + '</span></div>' +
+      '<div class="quiz-q">' + item.q + '</div>' +
+      '<div class="quiz-opts">' + item.opts.map(function(o, i){
+        return '<button class="quiz-opt" type="button" data-i="' + i + '"><span class="k">' + 'ABCD'[i] + '</span>' + o + '</button>';
+      }).join('') + '</div>' +
+      '<div class="quiz-foot"><span class="quiz-msg" id="quizMsg"></span>' +
+      '<button class="btn btn-gold" id="quizNext" type="button" style="display:none">' + (qi === QUIZ.length-1 ? 'See Score' : 'Next Question →') + '</button></div>';
+    quizBox.querySelectorAll('.quiz-opt').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        if(answered) return;
+        answered = true;
+        var picked = parseInt(btn.getAttribute('data-i'), 10);
+        var correct = picked === item.ans;
+        if(correct) score++;
+        quizBox.querySelectorAll('.quiz-opt').forEach(function(b, i){
+          b.disabled = true;
+          if(i === item.ans) b.classList.add('correct');
+          else if(i === picked) b.classList.add('wrong');
+        });
+        document.getElementById('quizMsg').textContent = correct ? '✓ Correct answer!' : '✗ Wrong. The correct answer is shown in green.';
+        document.getElementById('quizNext').style.display = '';
+      });
+    });
+    document.getElementById('quizNext').addEventListener('click', function(){ qi++; renderQuiz(); });
+  }
+  renderQuiz();
+  }
+
+  /* GPA / CGPA calculator */
+  var GRADES = [['A',4.0],['A-',3.7],['B+',3.3],['B',3.0],['B-',2.7],['C+',2.3],['C',2.0],['C-',1.7],['D+',1.3],['D',1.0],['F',0.0]];
+  var rowsBox = document.getElementById('gpaRows');
+  if (rowsBox) {
+  function gradeOptions(){
+    return '<option value="">Grade</option>' + GRADES.map(function(g){
+      return '<option value="' + g[1] + '">' + g[0] + ' (' + g[1].toFixed(1) + ')</option>';
+    }).join('');
+  }
+  function addRow(){
+    var row = document.createElement('div');
+    row.className = 'gpa-row';
+    row.innerHTML =
+      '<input type="text" placeholder="for example CS101" aria-label="Subject name" />' +
+      '<input type="number" class="gpa-credits" min="0" max="6" step="0.5" placeholder="3" aria-label="Credit hours" />' +
+      '<select class="gpa-grade" aria-label="Grade">' + gradeOptions() + '</select>' +
+      '<button class="gpa-del" type="button" aria-label="Remove subject">×</button>';
+    row.querySelector('.gpa-del').addEventListener('click', function(){
+      if(rowsBox.children.length > 1) row.remove();
+      calcGpa();
+    });
+    row.querySelectorAll('input,select').forEach(function(el){
+      el.addEventListener('input', calcGpa);
+      el.addEventListener('change', calcGpa);
+    });
+    rowsBox.appendChild(row);
+  }
+  function calcGpa(){
+    var points = 0, credits = 0, counted = 0;
+    rowsBox.querySelectorAll('.gpa-row').forEach(function(row){
+      var cr = parseFloat(row.querySelector('.gpa-credits').value);
+      var gr = row.querySelector('.gpa-grade').value;
+      if(cr > 0 && gr !== ''){
+        points += cr * parseFloat(gr);
+        credits += cr;
+        counted++;
+      }
+    });
+    var prevCgpa = parseFloat(document.getElementById('prevCgpa').value);
+    var prevCredits = parseFloat(document.getElementById('prevCredits').value);
+    var lbl = document.getElementById('gpaLbl');
+    var val = document.getElementById('gpaValue');
+    var detail = document.getElementById('gpaDetail');
+    if(!credits){
+      lbl.textContent = 'Semester GPA';
+      val.textContent = 'N/A';
+      detail.innerHTML = 'Enter your grades and credit hours.<br />Your result will appear here.';
+      return;
+    }
+    var semGpa = points / credits;
+    if(prevCgpa >= 0 && prevCgpa <= 4 && prevCredits > 0){
+      var cgpa = (prevCgpa * prevCredits + points) / (prevCredits + credits);
+      lbl.textContent = 'CGPA';
+      val.textContent = cgpa.toFixed(2);
+      detail.innerHTML = 'Semester GPA: <b>' + semGpa.toFixed(2) + '</b><br />' + counted + ' subjects · ' + credits + ' credit hours';
+    } else {
+      lbl.textContent = 'Semester GPA';
+      val.textContent = semGpa.toFixed(2);
+      detail.innerHTML = counted + ' subjects · ' + credits + ' credit hours<br />Enter your previous values for CGPA.';
+    }
+  }
+  document.getElementById('gpaAdd').addEventListener('click', addRow);
+  document.getElementById('prevCgpa').addEventListener('input', calcGpa);
+  document.getElementById('prevCredits').addEventListener('input', calcGpa);
+  addRow(); addRow(); addRow();
+  }
+
+  /* Newly added subjects filter */
+  var subjectFilter = document.getElementById('subjectFilter');
+  if(subjectFilter){
+    subjectFilter.addEventListener('input', function(){
+      var q = subjectFilter.value.trim().toUpperCase(), shown = 0;
+      document.querySelectorAll('#subjectGrid .subject-card').forEach(function(card){
+        var match = !q || card.getAttribute('data-code').indexOf(q) > -1;
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      document.getElementById('subjectCount').textContent = shown + ' new subjects shown';
+    });
+  }
+
+
+  /* Pro unlock: only SHA-256 hashes of valid codes are kept here, never a code itself.
+     This is a simple client-side unlock for this preview, not bank-grade security. */
+  var PRO_CODE_HASHES = ["4f71af5216548e42c83963c93955e6f0a93bb0c3d42a92cf7b7cae7636f655ee"];
+  var proUnlocked = false;
+  function sha256Hex(text){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(text)).then(function(buf){
+      return Array.prototype.map.call(new Uint8Array(buf), function(b){
+        return ('0' + b.toString(16)).slice(-2);
+      }).join('');
+    });
+  }
+  var unlockForm = document.getElementById('unlockForm');
+  if (unlockForm) unlockForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var code = document.getElementById('unlockCode').value.trim().toUpperCase();
+    var msg = document.getElementById('unlockMsg');
+    sha256Hex(code).then(function(hash){
+    var valid = PRO_CODE_HASHES.indexOf(hash) > -1;
+    if(valid){
+      proUnlocked = true;
+      var lib = document.getElementById('proLibrary');
+      lib.classList.remove('locked');
+      lib.querySelector('.pro-content').removeAttribute('aria-hidden');
+      msg.className = 'unlock-msg ok';
+      msg.textContent = 'Pro unlocked. Your Pro library is open below.';
+      lib.scrollIntoView({behavior:'smooth', block:'start'});
+    } else {
+      msg.className = 'unlock-msg err';
+      msg.innerHTML = 'That code did not work. Please check the code and try again, or contact WhatsApp support at <a href="https://wa.me/923078757000" style="color:var(--primary)">wa.me/923078757000</a>.';
+    }
+    }).catch(function(){
+      msg.className = 'unlock-msg err';
+      msg.innerHTML = 'That code did not work. Please check the code and try again, or contact WhatsApp support at <a href="https://wa.me/923078757000" style="color:var(--primary)">wa.me/923078757000</a>.';
+    });
+  });
+  var copyBtn = document.getElementById('copyEasypaisa');
+  if (copyBtn) copyBtn.addEventListener('click', function(){
+    var num = document.getElementById('easypaisaNum').textContent.trim();
+    var done = function(){ document.getElementById('copyMsg').textContent = 'Copied.'; };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(num).then(done, done);
+    } else { done(); }
+  });
+
+  /* Demo preview for every subject: real study files, real past-paper links,
+     real STA301 MCQs, and a video only where a verified video exists. */
+  var SUBJECT_VIDEOS = {
+    "CS101":[["CS101 1 Hour Guide","https://youtu.be/gKNzXaYBXUk"],["CS101 30 Minute Guide","https://youtu.be/tXj66pbo-3U"]],
+    "CS204":[["Watch CS204 Video","https://youtu.be/CXRTuHC74hs"]],
+    "STA301":[["STA301 1 Hour Guide","https://youtu.be/8am5HwNNXDM"],["STA301 MCQs Video","https://youtu.be/5hFuJ9LujFI"]],
+    "ENG101":[["Watch ENG101 Video","https://youtu.be/uUWVfPrAf-8"]],
+    "PHY101":[["Watch PHY101 Video","https://youtu.be/iZAdJyy4KFQ"]],
+    "MTH101":[["Watch MTH101 Video","https://youtu.be/-VKT-qWXxFo"]],
+    "MGT101":[["Watch MGT101 Video","https://youtu.be/8dVb9a1QnfY"]],
+    "MGT301":[["Watch MGT301 Video","https://youtu.be/PECd0T7KP5k"]],
+    "ISL202":[["ISL202 Islamic Studies Video","https://youtu.be/pZy6Wat0PJ0"]],
+    "PAK301":[["Watch PAK301 Video","https://youtu.be/7MQt_x363NY"]],
+    "SOC101":[["Watch SOC101 Video","https://youtu.be/iIXkTwgJq1Q"]],
+    "ACC501":[["Watch ACC501 Video","https://youtu.be/2BKRne2HOV4"]],
+    "EDU101":[["Watch EDU101 Video","https://youtu.be/UG9II9dusZE"]],
+    "ENG301":[["Watch ENG301 Video","https://youtu.be/n8UEKRlRtw8"]]
+  };
+  var SUBJECT_NAMES = {
+    "ISL202":"Islamic Studies"
+  };
+  var demoSelect = document.getElementById('demoSubject');
+  if (demoSelect) {
+  var demoCodes = [];
+  COURSES.forEach(function(c){ if(demoCodes.indexOf(c[0]) === -1) demoCodes.push(c[0]); });
+  ["PHY101","SOC101","ACC501","EDU101"].forEach(function(code){
+    if(demoCodes.indexOf(code) === -1) demoCodes.push(code);
+  });
+  demoCodes.sort();
+  function courseName(code){
+    if(SUBJECT_NAMES[code]) return SUBJECT_NAMES[code];
+    var course = COURSES.filter(function(c){ return c[0] === code; })[0];
+    if(course && course[1] && course[1] !== 'Newly added subject') return course[1];
+    return '';
+  }
+  demoSelect.innerHTML = demoCodes.map(function(code){
+    var name = courseName(code);
+    return '<option value="' + code + '"' + (code === 'CS101' ? ' selected' : '') + '>' + code + (name ? ' ' + name : '') + '</option>';
+  }).join('');
+  function renderDemo(){
+    var code = demoSelect.value;
+    var course = COURSES.filter(function(c){ return c[0] === code; })[0] || [code, code];
+    var name = courseName(code);
+    var title = code + (name ? ' ' + name : '');
+    var boxes = '';
+    if(code === 'STA301'){
+      boxes += '<div class="demo-box"><h4>Real STA301 Midterm MCQs</h4>' +
+        '<p><span class="badge badge-gold">Real STA301 midterm MCQs</span></p>' +
+        '<ul style="margin-top:11px">' + QUIZ.slice(0, 3).map(function(item){
+          return '<li>' + item.q + '<br /><span class="answer">Correct answer: ' + 'ABCD'[item.ans] + '. ' + item.opts[item.ans] + '</span></li>';
+        }).join('') + '</ul>' +
+        '<div class="related-links"><a href="#mcqs">Practice All 10 MCQs</a><a href="https://youtu.be/5hFuJ9LujFI">STA301 MCQs Video</a></div></div>';
+    }
+    var fileText, fileLinks;
+    if(course[2]){
+      fileText = 'Real study files for ' + title + ', plus the highlighted handouts for quick revision.';
+      fileLinks = '<a href="' + course[2] + '">Open ' + code + ' Files</a>' +
+        '<a href="/handout-notes/highlight-handout/">Highlighted Handouts</a>';
+    } else {
+      fileText = 'Real study files for ' + title + '. Open the handouts page and the highlighted handouts for this subject.';
+      fileLinks = '<a href="/handout-notes/handout/">Open Handouts Page</a>' +
+        '<a href="/handout-notes/highlight-handout/">Highlighted Handouts</a>';
+    }
+    boxes += '<div class="demo-box"><h4>' + title + ' Study Files</h4>' +
+      '<p>' + fileText + '</p>' +
+      '<div class="related-links">' + fileLinks + '</div></div>';
+    boxes += '<div class="demo-box"><h4>' + title + ' Past Papers</h4>' +
+      '<p>Real past-paper collections and preparation videos on this site: midterm past papers with 225 files and finalterm past papers with 282 files.</p>' +
+      '<div class="related-links"><a href="/past-papers/midterm-pastpapers/">Midterm Past Papers</a>' +
+      '<a href="/past-papers/finalterm-pastpapers/">Finalterm Past Papers</a>' +
+      '<a href="/past-papers/midterm-Preparation-video/">Midterm Preparation Videos</a>' +
+      '<a href="/past-papers/finalterm-Preparation-video/">Finalterm Preparation Videos</a>' +
+      '<a href="/midterm-revision/">Midterm Revision Hub</a></div></div>';
+    var videos = SUBJECT_VIDEOS[code];
+    if(videos && videos.length){
+      boxes += '<div class="demo-box"><h4>' + title + ' Video</h4>' +
+        '<p>Verified video from the VU Edu Tech YouTube channel for this subject.</p>' +
+        '<div class="related-links">' + videos.map(function(v){
+          return '<a href="' + v[1] + '">' + v[0] + '</a>';
+        }).join('') + '<a href="#videos">All Videos</a></div></div>';
+    }
+    document.getElementById('demoPanel').innerHTML = boxes;
+  }
+  demoSelect.addEventListener('change', renderDemo);
+  renderDemo();
+  }
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+})();
