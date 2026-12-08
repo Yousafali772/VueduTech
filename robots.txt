@@ -1,4 +1,63 @@
+# VU Edu Tech — robots.txt
+# Search engines and AI search/answer systems are welcome here.
+# AI systems may crawl this site to index it and to answer user questions
+# with citations (retrieval-augmented generation and AI search results).
+
 User-agent: *
 Allow: /
 
+# AI search and answer crawlers — explicitly allowed so they can index
+# the site and cite it in AI search results and answers.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://vuedutech.com/sitemap_index.xml
+Sitemap: https://vuedutech.com/page-sitemap.xml

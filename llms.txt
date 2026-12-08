@@ -1,0 +1,33 @@
+# VU Edu Tech
+
+> VU Edu Tech (vuedutech.com) is a free resource website for students of the Virtual University of Pakistan (VU). It provides VU handouts, highlighted handouts, short video lectures, midterm and final term past papers, most repeated MCQs, a midterm revision hub, a GPA/CGPA calculator, VU Helper (passing marks and grading scheme), and textbooks for classes 9th to 12th. Most study material is free to download. An optional Pro plan (Rs. 1000) adds the Pro Bookshelf, the VU LMS hub and priority support.
+
+## Key pages
+
+- [Home](https://vuedutech.com/)
+- [Handouts](https://vuedutech.com/handout-notes/handout/)
+- [Highlighted Handouts](https://vuedutech.com/handout-notes/highlight-handout/)
+- [Short Video Lectures](https://vuedutech.com/handout-notes/short-vedio-lecture/)
+- [Midterm Past Papers](https://vuedutech.com/past-papers/midterm-pastpapers/)
+- [Final Term Past Papers](https://vuedutech.com/past-papers/finalterm-pastpapers/)
+- [Midterm Revision](https://vuedutech.com/midterm-revision/)
+- [Current Papers](https://vuedutech.com/current-papers/)
+- [Most Repeated MCQs](https://vuedutech.com/mcqs/)
+- [GPA / CGPA Calculator](https://vuedutech.com/gpa-calculator/)
+- [Videos](https://vuedutech.com/videos/)
+- [Pricing and Pro](https://vuedutech.com/pricing/)
+- [FAQ](https://vuedutech.com/faq/)
+- [Blog and Guides](https://vuedutech.com/blog/)
+- [VU Helper](https://vuedutech.com/vuhelper/)
+- [Newly Added Subjects](https://vuedutech.com/subjects/newly-added/)
+- [All Subject Files](https://vuedutech.com/files/)
+- [Class 9th Books](https://vuedutech.com/classes/9th/)
+- [Class 10th Books](https://vuedutech.com/classes/10th/)
+- [Class 11th Books](https://vuedutech.com/classes/11th/)
+- [Class 12th Books](https://vuedutech.com/classes/12th/)
+
+## Notes
+
+- The site is an independent student resource. It is not affiliated with Virtual University of Pakistan.
+- Subject files are hosted on the site under /files/<SUBJECT-CODE>/ (for example /files/CS101/).
+- The official VU date sheet is at https://datesheet.vu.edu.pk/ and the official VU website is https://vu.edu.pk/.
