@@ -1640,11 +1640,12 @@ header .wrap{max-width:1320px}
 .nav-btn:hover{background:var(--bg2);color:var(--ink)}
 .nav-btn .caret{font-size:10px;opacity:.6;transition:.15s}
 .nav-item.open .caret{transform:rotate(180deg)}
-.dropdown{position:absolute;top:calc(100% + 8px);left:0;min-width:250px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);padding:8px;display:none;z-index:70}
+.dropdown{position:absolute;top:calc(100% + 8px);left:0;min-width:250px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);padding:8px;display:none;z-index:70;max-height:70vh;overflow-y:auto}
 .nav-item.open .dropdown{display:block}
 .dropdown a{display:block;padding:10px 12px;border-radius:10px;font-size:14px;font-weight:700;color:var(--text)}
 .dropdown a small{display:block;font-weight:600;color:var(--muted);font-size:12.5px}
 .dropdown a:hover{background:var(--bg2);color:var(--ink)}
+.dropdown .drop-head{display:block;padding:10px 12px 2px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .icon-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;flex-shrink:0}
 .icon-btn:hover{border-color:var(--primary);color:var(--primary)}
 header .icon-btn{width:40px;height:40px}

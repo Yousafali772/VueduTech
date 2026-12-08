@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/assets/img/logo.jpeg" rel="shortcut icon" type="image/x-icon"/>
+<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" rel="stylesheet"/>
+<link href="/assets/style.css?v=20261214" rel="stylesheet"/>
+<title>Study Planner: Build Your Exam Timetable | VU Edu Tech</title>
+<meta content="Build a free day by day study timetable for your board exams. Enter your exam date, subjects and daily hours, and get a plan with revision days built in." name="description"/>
+<meta content="study planner, exam timetable, study timetable maker, board exam planner, revision plan, study schedule" name="keywords"/>
+<meta content="index, follow" name="robots"/>
+<meta content="VueduTech" name="author"/>
+<meta content="VueduTech" name="publisher"/>
+<link href="https://vuedutech.com/study-planner/" rel="canonical"/>
+<meta content="Study Planner: Build Your Exam Timetable | VU Edu Tech" property="og:title"/>
+<meta content="Build a free day by day study timetable for your board exams. Enter your exam date, subjects and daily hours, and get a plan with revision days built in." property="og:description"/>
+<meta content="https://vuedutech.com/study-planner/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Study Planner: Build Your Exam Timetable | VU Edu Tech" name="twitter:title"/>
+<meta content="Build a free day by day study timetable for your board exams. Enter your exam date, subjects and daily hours, and get a plan with revision days built in." name="twitter:description"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Study Planner: Build Your Exam Timetable",
+  "url": "https://vuedutech.com/study-planner/",
+  "description": "Build a free day by day study timetable for your board exams. Enter your exam date, subjects and daily hours, and get a plan with revision days built in.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "VU Edu Tech",
+    "url": "https://vuedutech.com/"
+  }
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="/">
+        <img class="logo-img" src="/assets/img/logo.png" alt="VU Edu Tech logo" width="1024" height="1024" />
+        <span class="logo-text"><b>VU Edu Tech</b><span>vuedutech.com</span></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <div class="nav-item">
+          <button class="nav-btn" aria-expanded="false">Study Material <span class="caret">▼</span></button>
+          <div class="dropdown">
+            <a href="/handout-notes/handout/">Handouts<small>242 courses with handouts</small></a>
+            <a href="/handout-notes/highlight-handout/">Highlighted Handouts<small>Key points for quick revision</small></a>
+            <a href="/handout-notes/short-vedio-lecture/">Short Video Lectures<small>Topic-wise short lectures</small></a>
+            <a href="/blog/">Blog &amp; Guides<small>Latest VU guides</small></a>
+            <a href="/notes/">Chapter Notes<small>9th to 12th class chapter notes</small></a>
+            <a href="/solved-papers/">Solved Past Papers<small>Solved papers with answers</small></a>
+            <a href="/model-papers/">Model Papers<small>Board model papers 9th to 12th</small></a>
+            <a href="/essays/">Essays<small>English essays and letters</small></a>
+            <a href="/practicals/">Practical Notebooks<small>Science practicals 9th to 12th</small></a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button class="nav-btn" aria-expanded="false">Matric &amp; Inter <span class="caret">▼</span></button>
+          <div class="dropdown">
+            <span class="drop-head">9th Class</span>
+            <a href="/classes/9th/">9th Books<small>Matric Part 1 textbooks</small></a>
+            <a href="/classes/9th/?cat=guess">9th Guess Papers<small>Important questions</small></a>
+            <a href="/classes/9th/?cat=scheme">9th Pairing Scheme<small>Paper pattern 2027</small></a>
+            <span class="drop-head">10th Class</span>
+            <a href="/classes/10th/">10th Books<small>Matric Part 2 textbooks</small></a>
+            <a href="/classes/10th/?cat=guess">10th Guess Papers<small>Important questions</small></a>
+            <a href="/classes/10th/?cat=scheme">10th Pairing Scheme<small>Paper pattern 2027</small></a>
+            <span class="drop-head">11th Class</span>
+            <a href="/classes/11th/">11th Books<small>Inter Part 1 textbooks</small></a>
+            <a href="/classes/11th/?cat=guess">11th Guess Papers<small>Important questions</small></a>
+            <a href="/classes/11th/?cat=scheme">11th Pairing Scheme<small>Paper pattern</small></a>
+            <span class="drop-head">12th Class</span>
+            <a href="/classes/12th/">12th Books<small>Inter Part 2 textbooks</small></a>
+            <a href="/classes/12th/?cat=guess">12th Guess Papers<small>Important questions</small></a>
+            <a href="/classes/12th/?cat=scheme">12th Pairing Scheme<small>Paper pattern 2025</small></a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button class="nav-btn" aria-expanded="false">Exam Preparation <span class="caret">▼</span></button>
+          <div class="dropdown">
+            <a href="/midterm-revision/">Midterm Revision 2026<small>1-hour revision guides</small></a>
+            <a href="/past-papers/midterm-pastpapers/">Midterm Past Papers<small>Paper pattern and repeated questions</small></a>
+            <a href="/past-papers/finalterm-pastpapers/">Finalterm Past Papers<small>Final term preparation</small></a>
+            <a href="/mcqs/">Most Repeated MCQs<small>Real STA301 midterm MCQs</small></a>
+            <a href="/date-sheets/">BISE Date Sheets<small>9th to 12th board date sheets</small></a>
+            <a href="/results/">BISE Results<small>Check board results</small></a>
+            <a href="/entry-test/">Entry Test Prep<small>MDCAT and ECAT preparation</small></a>
+            <a href="/vu-assignments/">VU Assignments<small>Assignments and GDB guides</small></a>
+            <a href="/cs619/">CS619 Project<small>Final year project guide</small></a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button class="nav-btn" aria-expanded="false">Current Papers <span class="caret">▼</span></button>
+          <div class="dropdown">
+            <a href="/current-papers/">Current Papers<small>Papers shared by students</small></a>
+            <a href="https://chat.whatsapp.com/HM2VwZeerwVAsUmk0vb72C">Share Your Paper<small>Send it on WhatsApp</small></a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button class="nav-btn" aria-expanded="false">Free Tools <span class="caret">▼</span></button>
+          <div class="dropdown">
+            <a href="/gpa-calculator/">GPA / CGPA Calculator<small>Calculate your GPA instantly</small></a>
+            <a href="/vuhelper/">VU Helper<small>Passing marks, grading scheme</small></a>
+            <a href="https://datesheet.vu.edu.pk/">Date Sheet<small>Official VU date sheet</small></a>
+            <a href="https://vu.edu.pk/StudentServices/AcademicCalendar">Academic Calendar<small>Official VU calendar</small></a>
+            <a href="/blog/">Guides<small>Midterm tips and study guides</small></a>
+            <a href="/mcq-test/">MCQ Test<small>Timed MCQ test with score</small></a>
+            <a href="/flashcards/">Flashcards<small>Flip cards for quick revision</small></a>
+            <a href="/study-planner/">Study Planner<small>Build your study timetable</small></a>
+            <a href="/scholarships/">Scholarships<small>Scholarships for Pakistani students</small></a>
+            <a href="/career-guidance/">Career Guidance<small>What to do after Matric, Inter or VU</small></a>
+          </div>
+        </div>
+        <div><a class="nav-btn" href="/videos/">Videos</a></div>
+        <div><a class="nav-btn" href="/pricing/">Pricing</a></div>
+      </div>
+      <button class="icon-btn" id="searchBtn" aria-label="Search for a course">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      </button>
+      <button class="icon-btn" id="themeBtn" aria-label="Turn dark mode on or off" aria-pressed="false">
+        <svg id="themeIcon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5Z"/></svg>
+      </button>
+      <a href="/gpa-calculator/" class="btn btn-gold nav-cta">GPA Calculator</a>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+<main>
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Free Study Planner</div>
+      <h2>Study Planner: Build Your Exam Timetable</h2>
+      <p>Tell the planner your exam date, your subjects and how many hours you can study each day, and it will build a day by day timetable for you, with a revision day every week and a full revision day before the exam.</p>
+    </div>
+    <div class="panel" style="margin-bottom:18px">
+  <h3>Build your timetable</h3>
+  <p class="sub">Fill in the three steps below, then press the button. Everything runs in your browser, and nothing you type is sent anywhere.</p>
+  <form id="plannerForm">
+    <div style="margin-bottom:16px">
+      <label for="examDate" style="font-weight:700;display:block;margin-bottom:6px">1. When is your exam?</label>
+      <input type="date" id="examDate" class="form-control" style="max-width:280px" />
+    </div>
+    <div style="margin-bottom:16px">
+      <span style="font-weight:700;display:block;margin-bottom:6px">2. Which subjects do you need to study?</span>
+      <div style="display:flex;flex-wrap:wrap;gap:10px 18px">
+        <label><input type="checkbox" name="subject" value="English" /> English</label>
+        <label><input type="checkbox" name="subject" value="Urdu" /> Urdu</label>
+        <label><input type="checkbox" name="subject" value="Mathematics" /> Mathematics</label>
+        <label><input type="checkbox" name="subject" value="Physics" /> Physics</label>
+        <label><input type="checkbox" name="subject" value="Chemistry" /> Chemistry</label>
+        <label><input type="checkbox" name="subject" value="Biology" /> Biology</label>
+        <label><input type="checkbox" name="subject" value="Computer Science" /> Computer Science</label>
+        <label><input type="checkbox" name="subject" value="Islamiat" /> Islamiat</label>
+        <label><input type="checkbox" name="subject" value="Pakistan Studies" /> Pakistan Studies</label>
+      </div>
+      <label for="extraSubjects" style="font-weight:700;display:block;margin-top:12px;margin-bottom:6px">Other subjects (one per line)</label>
+      <textarea id="extraSubjects" class="form-control" rows="3" style="max-width:420px" placeholder="Example: Statistics&#10;Example: Economics"></textarea>
+    </div>
+    <div style="margin-bottom:16px">
+      <label for="hoursPerDay" style="font-weight:700;display:block;margin-bottom:6px">3. How many hours can you study each day? (1 to 12)</label>
+      <input type="number" id="hoursPerDay" class="form-control" style="max-width:140px" min="1" max="12" value="4" />
+    </div>
+    <button type="submit" class="btn btn-gold">Build my timetable</button>
+  </form>
+  <div id="plannerMsg" role="alert" style="display:none;margin-top:16px;padding:12px 16px;border:1px solid #d33;border-radius:10px;background:#fdecea;color:#8f1d1d;font-weight:600"></div>
+  <div id="plannerResult"></div>
+</div>
+<div class="panel" style="margin-bottom:18px">
+  <h3>How the planner builds your timetable</h3>
+  <ul>
+    <li>It counts every day from today until the day before your exam. That is your study time.</li>
+    <li>It gives you one main subject per day, cycling through your subjects so every subject gets equal days.</li>
+    <li>Every 7th day is a revision day, so you go back over what you studied that week instead of starting something new.</li>
+    <li>The last day before the exam is always a full revision day, so you walk into the exam fresh.</li>
+    <li>If you have very few days left, the planner skips the weekly revision days and uses every day for study, except the last day.</li>
+  </ul>
+</div>
+<div class="demo-box" style="margin-bottom:18px">
+  <h4>Tips for following your timetable</h4>
+  <ul>
+    <li>Study in blocks of 50 minutes with a 10 minute break. Four hours a day in blocks beats eight hours in one sitting.</li>
+    <li>On a subject day, spend the first half on new topics and the second half on past paper questions.</li>
+    <li>On a revision day, close the book and write down everything you remember, then check what you missed.</li>
+    <li>If you miss a day, do not try to catch up by doubling the next day. Just continue from where the plan is.</li>
+  </ul>
+</div>
+<div class="related-links">
+  <span class="lbl">Related:</span>
+  <a href="/model-papers/">Model Papers</a>
+  <a href="/practicals/">Practicals</a>
+  <a href="/notes/">Chapter Notes</a>
+  <a href="/date-sheets/">BISE Date Sheets</a>
+  <a href="/classes/9th/">9th Class</a>
+  <a href="/classes/10th/">10th Class</a>
+</div>
+  </div>
+<script>
+(function () {
+  var form = document.getElementById('plannerForm');
+  var msg = document.getElementById('plannerMsg');
+  var out = document.getElementById('plannerResult');
+  var common = ['English', 'Urdu', 'Mathematics', 'Physics', 'Chemistry', 'Biology', 'Computer Science', 'Islamiat', 'Pakistan Studies'];
+
+  function esc(s) {
+    return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function showMsg(text) {
+    msg.textContent = text;
+    msg.style.display = 'block';
+    out.innerHTML = '';
+  }
+
+  function build(e) {
+    if (e) { e.preventDefault(); }
+    msg.style.display = 'none';
+    var dateVal = document.getElementById('examDate').value;
+    var hoursVal = parseInt(document.getElementById('hoursPerDay').value, 10);
+    var subjects = [];
+    common.forEach(function (name) {
+      var box = document.querySelector('input[name="subject"][value="' + name + '"]');
+      if (box && box.checked) { subjects.push(name); }
+    });
+    var extra = document.getElementById('extraSubjects').value.split('\n');
+    extra.forEach(function (line) {
+      var s = line.trim();
+      if (s && subjects.indexOf(s) === -1) { subjects.push(s); }
+    });
+
+    if (!dateVal) { showMsg('Please choose your exam date.'); return; }
+    var parts = dateVal.split('-');
+    var exam = new Date(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10));
+    var today = new Date();
+    today.setHours(0, 0, 0, 0);
+    if (exam.getTime() <= today.getTime()) { showMsg('Your exam date must be in the future. Please pick a date after today.'); return; }
+    if (subjects.length === 0) { showMsg('Please choose at least one subject, or type a subject in the box.'); return; }
+    if (isNaN(hoursVal) || hoursVal < 1 || hoursVal > 12) { showMsg('Hours per day must be a number from 1 to 12.'); return; }
+
+    var dayMs = 24 * 60 * 60 * 1000;
+    var totalDays = Math.round((exam.getTime() - today.getTime()) / dayMs);
+    var revisionDays = 0;
+    var rows = [];
+    var idx = 0;
+    var fmt = function (d) {
+      return d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+    };
+    for (var n = 1; n <= totalDays; n++) {
+      var d = new Date(today.getTime() + (n - 1) * dayMs);
+      var isRevision = (n % 7 === 0) || (n === totalDays && totalDays >= 3);
+      if (isRevision) {
+        revisionDays++;
+        var focus = (n === totalDays) ? 'Full revision of everything before the exam' : 'Revise everything you studied this week';
+        rows.push('<tr><td>' + n + '</td><td>' + fmt(d) + '</td><td>Revision day</td><td>' + focus + '</td><td>' + hoursVal + '</td></tr>');
+      } else {
+        var sub = subjects[idx % subjects.length];
+        idx++;
+        rows.push('<tr><td>' + n + '</td><td>' + fmt(d) + '</td><td>' + esc(sub) + '</td><td>Study and practise ' + esc(sub) + '</td><td>' + hoursVal + '</td></tr>');
+      }
+    }
+    var totalHours = totalDays * hoursVal;
+    var html = '<div class="panel" style="margin-top:18px"><h3>Your timetable is ready</h3>'
+      + '<p class="sub">Total days: <b>' + totalDays + '</b> | Total study hours: <b>' + totalHours + '</b> | Subjects: <b>' + subjects.length + '</b> | Revision days: <b>' + revisionDays + '</b></p>'
+      + '<div style="overflow-x:auto"><table class="table table-striped"><thead><tr><th>Day</th><th>Date</th><th>Subject</th><th>Focus</th><th>Hours</th></tr></thead><tbody>'
+      + rows.join('')
+      + '</tbody></table></div>'
+      + '<p style="margin-top:14px"><button type="button" class="btn btn-gold" onclick="window.print()">Print timetable</button></p></div>';
+    out.innerHTML = html;
+  }
+
+  form.addEventListener('submit', build);
+})();
+</script>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-logo" href="/">
+          <span class="footer-logo-chip"><img class="footer-logo-img" src="/assets/img/logo.png" alt="VU Edu Tech logo" width="1024" height="1024" /></span>
+          <span><b>VU Edu Tech</b><span>vuedutech.com</span></span>
+        </a>
+        <p class="footer-about">Handouts, past papers, video lectures and guidance for Virtual University students. All free.</p>
+        <div class="socials">
+          <a href="https://www.youtube.com/@VuEdutech">YouTube</a>
+          <a href="https://www.instagram.com/vuedutech/">Instagram</a>
+          <a href="https://www.tiktok.com/@vuupdatestech">TikTok</a>
+          <a href="https://chat.whatsapp.com/HM2VwZeerwVAsUmk0vb72C">WhatsApp</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">Study Material</h4>
+        <ul>
+          <li><a href="/handout-notes/handout/">Handouts</a></li>
+          <li><a href="/handout-notes/highlight-handout/">Highlighted Handouts</a></li>
+          <li><a href="/handout-notes/short-vedio-lecture/">Short Video Lectures</a></li>
+          <li><a href="/past-papers/midterm-pastpapers/">Midterm Past Papers</a></li>
+          <li><a href="/past-papers/finalterm-pastpapers/">Finalterm Past Papers</a></li>
+          <li><a href="/midterm-revision/">Midterm Revision</a></li>
+          <li><a href="/notes/">Chapter Notes</a></li>
+          <li><a href="/date-sheets/">BISE Date Sheets</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-heading">Matric &amp; Inter</h4>
+        <ul>
+          <li><a href="/classes/9th/">9th Class</a></li>
+          <li><a href="/classes/10th/">10th Class</a></li>
+          <li><a href="/classes/11th/">11th Class</a></li>
+          <li><a href="/classes/12th/">12th Class</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-heading">Tools</h4>
+        <ul>
+          <li><a href="/gpa-calculator/">GPA Calculator</a></li>
+          <li><a href="/vuhelper/">VU Helper</a></li>
+          <li><a href="/videos/">Videos</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/faq/">FAQs</a></li>
+          <li><a href="/mcq-test/">MCQ Test</a></li>
+          <li><a href="/study-planner/">Study Planner</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-heading">About</h4>
+        <ul>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/contact/">Contact Us</a></li>
+          <li><a href="/terms/">Terms</a></li>
+          <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">Independent student resource. Not affiliated with Virtual University of Pakistan.</p>
+    <div class="footer-bottom">
+      <span>© VU Edu Tech · vuedutech.com</span>
+    </div>
+  </div>
+</footer>
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/6acbdd80d7936f34cdcb79aa/1k4m5igbh';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+<!--End of Tawk.to Script-->
+<a aria-label="WhatsApp par rabta karein" class="whatsapp-float" href="https://chat.whatsapp.com/HM2VwZeerwVAsUmk0vb72C" rel="noopener" target="_blank"><img alt="WhatsApp" src="/assets/img/whatsapp.svg"/></a>
+<script src="/assets/theme.js?v=20261211"></script>
+</body>
+</html>
