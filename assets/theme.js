@@ -120,16 +120,16 @@
 
   /* Real STA301 midterm MCQs, lectures 1 to 22 */
   var QUIZ = [
-    {q:'Statistics is a science that enables us to draw conclusions on the basis of:', opts:['Personal opinions','Real data collected on a sample basis','Guesswork','Individual feelings'], ans:1},
-    {q:'Statistics is also known as:', opts:['Qualitative Analysis','Political Analysis','Quantitative Analysis','Personal Analysis'], ans:2},
-    {q:'Which of the following is a major characteristic of Statistics?', opts:['It deals only with individual cases','It deals with aggregates or large groups of data','It avoids numerical information','It deals only with opinions'], ans:1},
-    {q:'In Statistics, an observation often means:', opts:['A numerical recording of information','A personal prediction','A random guess','A mathematical formula only'], ans:0},
-    {q:'A characteristic that varies with an individual or an object is called:', opts:['Constant','Variable','Sample','Population'], ans:1},
-    {q:'The given set of all possible values from which a variable takes a value is called:', opts:['Sample','Observation','Domain','Frequency'], ans:2},
-    {q:'A variable that can be expressed numerically is called:', opts:['Qualitative Variable','Quantitative Variable','Nominal Variable','Constant Variable'], ans:1},
-    {q:'Which of the following is an example of a qualitative variable?', opts:['Height','Weight','Eye Colour','Age'], ans:2},
-    {q:'A variable that can take only whole-number values is called:', opts:['Continuous Variable','Discrete Variable','Qualitative Variable','Constant Variable'], ans:1},
-    {q:'Which measurement scale is used to classify observations into categories without any particular order?', opts:['Ordinal Scale','Interval Scale','Ratio Scale','Nominal Scale'], ans:3}
+    {q:'Statistics is a science that enables us to draw conclusions on the basis of:', opts:['Personal opinions','Real data collected on a sample basis','Guesswork','Individual feelings'], ans:1, exp:'Statistics works with data collected from a sample, not with personal opinions or guesswork.'},
+    {q:'Statistics is also known as:', opts:['Qualitative Analysis','Political Analysis','Quantitative Analysis','Personal Analysis'], ans:2, exp:'Statistics deals with numerical facts, so it is called quantitative analysis.'},
+    {q:'Which of the following is a major characteristic of Statistics?', opts:['It deals only with individual cases','It deals with aggregates or large groups of data','It avoids numerical information','It deals only with opinions'], ans:1, exp:'Statistics studies groups of data as a whole, not single cases on their own.'},
+    {q:'In Statistics, an observation often means:', opts:['A numerical recording of information','A personal prediction','A random guess','A mathematical formula only'], ans:0, exp:'An observation is the recorded value of a variable, usually a number.'},
+    {q:'A characteristic that varies with an individual or an object is called:', opts:['Constant','Variable','Sample','Population'], ans:1, exp:'A variable changes from one person or object to another, while a constant stays the same.'},
+    {q:'The given set of all possible values from which a variable takes a value is called:', opts:['Sample','Observation','Domain','Frequency'], ans:2, exp:'The domain lists every value a variable can take.'},
+    {q:'A variable that can be expressed numerically is called:', opts:['Qualitative Variable','Quantitative Variable','Nominal Variable','Constant Variable'], ans:1, exp:'Quantitative variables are measured in numbers, such as height, weight or marks.'},
+    {q:'Which of the following is an example of a qualitative variable?', opts:['Height','Weight','Eye Colour','Age'], ans:2, exp:'Eye colour is a quality, not a number, so it is a qualitative variable.'},
+    {q:'A variable that can take only whole-number values is called:', opts:['Continuous Variable','Discrete Variable','Qualitative Variable','Constant Variable'], ans:1, exp:'A discrete variable takes separate whole values, such as the number of students in a class.'},
+    {q:'Which measurement scale is used to classify observations into categories without any particular order?', opts:['Ordinal Scale','Interval Scale','Ratio Scale','Nominal Scale'], ans:3, exp:'A nominal scale only names categories, such as gender or blood group, with no ranking.'}
   ];
   var quizBox = document.getElementById('quizBox');
   if (quizBox) {
@@ -169,7 +169,7 @@
           if(i === item.ans) b.classList.add('correct');
           else if(i === picked) b.classList.add('wrong');
         });
-        document.getElementById('quizMsg').textContent = correct ? '✓ Correct answer!' : '✗ Wrong. The correct answer is shown in green.';
+        document.getElementById('quizMsg').textContent = (correct ? 'Correct answer! ' : 'Wrong. The correct answer is shown in green. ') + (item.exp || '');
         document.getElementById('quizNext').style.display = '';
       });
     });
