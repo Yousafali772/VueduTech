@@ -264,6 +264,41 @@
      This is a simple client-side unlock for this preview, not bank-grade security. */
   var PRO_CODE_HASHES = ["4f71af5216548e42c83963c93955e6f0a93bb0c3d42a92cf7b7cae7636f655ee", "0f2ee8c077bc462886c427959fc3c5937edb88c1381c0493c2d37ef490fbdee9"];
   var proUnlocked = false;
+  /* Pro paper file map: listings are visible to everyone (and to Google) but the
+     PDF URLs are kept here in JS, never in the page HTML. A Download button only
+     gets its real PDF link after a valid Pro code unlocks it. */
+  var PRO_PDF_MAP = {
+    "9th-english-2026": "/classes/9th/past-papers/9th-english-2026.pdf",
+    "9th-urdu-2026": "/classes/9th/past-papers/9th-urdu-2026.pdf",
+    "9th-mathematics-2026": "/classes/9th/past-papers/9th-mathematics-2026.pdf",
+    "9th-physics-2026": "/classes/9th/past-papers/9th-physics-2026.pdf",
+    "9th-chemistry-2026": "/classes/9th/past-papers/9th-chemistry-2026.pdf",
+    "9th-biology-2026": "/classes/9th/past-papers/9th-biology-2026.pdf",
+    "9th-pakistan-studies-2024": "/classes/9th/past-papers/9th-pakistan-studies-2024.pdf",
+    "9th-islamiat-2026": "/classes/9th/past-papers/9th-islamiat-2026.pdf",
+    "10th-english-2025": "/classes/10th/past-papers/10th-english-2025.pdf",
+    "10th-urdu-2025": "/classes/10th/past-papers/10th-urdu-2025.pdf",
+    "10th-mathematics-2025": "/classes/10th/past-papers/10th-mathematics-2025.pdf",
+    "10th-physics-2025": "/classes/10th/past-papers/10th-physics-2025.pdf",
+    "10th-chemistry-2025": "/classes/10th/past-papers/10th-chemistry-2025.pdf",
+    "10th-biology-2025": "/classes/10th/past-papers/10th-biology-2025.pdf",
+    "10th-pakistan-studies-2025": "/classes/10th/past-papers/10th-pakistan-studies-2025.pdf",
+    "10th-islamiat-2025": "/classes/10th/past-papers/10th-islamiat-2025.pdf",
+    "11th-english-2026": "/classes/11th/past-papers/11th-english-2026.pdf",
+    "11th-urdu-2026": "/classes/11th/past-papers/11th-urdu-2026.pdf",
+    "11th-mathematics-2024": "/classes/11th/past-papers/11th-mathematics-2024.pdf",
+    "11th-physics-2024": "/classes/11th/past-papers/11th-physics-2024.pdf",
+    "11th-chemistry-2024": "/classes/11th/past-papers/11th-chemistry-2024.pdf",
+    "11th-biology-2024": "/classes/11th/past-papers/11th-biology-2024.pdf",
+    "11th-computer-science-2024": "/classes/11th/past-papers/11th-computer-science-2024.pdf",
+    "12th-english-2025": "/classes/12th/past-papers/12th-english-2025.pdf",
+    "12th-urdu-2025": "/classes/12th/past-papers/12th-urdu-2025.pdf",
+    "12th-mathematics-2024": "/classes/12th/past-papers/12th-mathematics-2024.pdf",
+    "12th-physics-2025": "/classes/12th/past-papers/12th-physics-2025.pdf",
+    "12th-chemistry-2025": "/classes/12th/past-papers/12th-chemistry-2025.pdf",
+    "12th-biology-2024": "/classes/12th/past-papers/12th-biology-2024.pdf",
+    "12th-computer-science-2024": "/classes/12th/past-papers/12th-computer-science-2024.pdf"
+  };
   function sha256Hex(text){
     return crypto.subtle.digest('SHA-256', new TextEncoder().encode(text)).then(function(buf){
       return Array.prototype.map.call(new Uint8Array(buf), function(b){
@@ -283,6 +318,11 @@
       var lib = document.getElementById('proLibrary');
       lib.classList.remove('locked');
       lib.querySelector('.pro-content').removeAttribute('aria-hidden');
+      /* Reveal the real PDF links now that Pro is unlocked. */
+      document.querySelectorAll('.pro-download').forEach(function(btn){
+        var url = PRO_PDF_MAP[btn.getAttribute('data-paper')];
+        if(url) btn.setAttribute('href', url);
+      });
       msg.className = 'unlock-msg ok';
       msg.textContent = 'Pro unlocked. Your Pro library is open below.';
       lib.scrollIntoView({behavior:'smooth', block:'start'});
@@ -294,6 +334,21 @@
       msg.className = 'unlock-msg err';
       msg.innerHTML = 'That code did not work. Please check the code and try again, or contact WhatsApp support at <a href="https://wa.me/923078757000" style="color:var(--primary)">wa.me/923078757000</a>.';
     });
+  });
+  /* Pro paper downloads: the listing is visible to everyone, but a Download
+     click stays locked until a valid Pro code unlocks it. */
+  var proLib = document.getElementById('proLibrary');
+  if (proLib) proLib.addEventListener('click', function(e){
+    var btn = e.target && e.target.closest ? e.target.closest('.pro-download') : null;
+    if(!btn) return;
+    if(proUnlocked) return; /* href already set to the real PDF by the unlock handler */
+    e.preventDefault();
+    var panel = document.getElementById('pro-unlock');
+    if(panel) panel.scrollIntoView({behavior:'smooth', block:'start'});
+    var codeInput = document.getElementById('unlockCode');
+    if(codeInput) codeInput.focus({preventScroll:true});
+    var msg = document.getElementById('unlockMsg');
+    if(msg){ msg.className = 'unlock-msg err'; msg.textContent = 'This past paper is Pro. Enter your Pro code below to download it.'; }
   });
   var copyBtn = document.getElementById('copyEasypaisa');
   if (copyBtn) copyBtn.addEventListener('click', function(){
