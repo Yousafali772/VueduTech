@@ -2,7 +2,6 @@
    Part 1: legacy compatibility layer. Previous stylesheet with the green accent
    recoloured to the new indigo, so inner pages keep their components (tables, FAQ,
    page heroes, forms). Part 2 wins on any conflict. */
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 /* ==========================================================================
    VU Edu Tech — full light theme redesign (approved preview design)
