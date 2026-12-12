@@ -11,6 +11,8 @@
   NEW_COURSES.forEach(function(code){
     COURSES.push([code, "Newly added subject", "/files/" + code + "/"]);
   });
+  var PAGE_CODES = "BIF401P BIF601 BIF602 BIF604 BIF731 BIO504T BIO505T BIO506P BIO506T BIO5101 BIO731 BIO734 BIT701 BIT703 BIT710 BIT715 BNK610 BNK612 BT501 BT504 BT511T BT513T BT514T BT612T BT732 BT734 BT735 CS001 CS101 CS201 CS201P CS202 CS204 CS205 CS206 CS301 CS301P CS302 CS302P CS304 CS304P CS306 CS311 CS312 CS315 CS401 CS401P CS402 CS403 CS403P CS405 CS406 CS407 CS408 CS411 CS431 CS432 CS435 CS441 CS442 CS501 CS502 CS504 CS505P CS506 CS507 CS508 CS521 CS601 CS602 CS603 CS603P CS604 CS604P CS605 CS606 CS607 CS607P CS608 CS610P CS619 CS627 CS636 CS707 CS709 CS712 CS716 CS723 ECE101 ECE204 ECO603 ECO605 ECO607 ECO610 ECO613 ECO614 ECO615 EDU306 EDU404 EDUA305 ENG527 ETH100 ETH202 FIN704 HRM623 HRM625 HRM626 ISL3563 IT601 IT601P IT602 MB501T MB504 MB504T MCD403 MCD504 MGMT510 MGMT615 MGMT728 MGT513 MGT522 MGT605 MGT623 MGT703 MGT705 MGT713 MKT611 MKT625 MTH624 PAK522 PSC201 PSC401 PSYP402 PSYP610 PSYP631 SE601 SE601P SE602 SOC201 SOC509 SOC601 SOC603 SOC604 SOC605 SOC606 SOC607 SOC608 SOC610 SOC611 SOC612 SOC614 SOC617 STA631 STA643 STA644 VU001 ZOO501P ZOO501T ZOO511T ZOO512T".split(" ");
+  function courseUrl(c){ return c[2] || (PAGE_CODES.indexOf(c[0]) > -1 ? "/files/" + c[0] + "/" : HANDOUTS); }
 
   /* Dark mode toggle (in-memory only) */
   var themeBtn = document.getElementById('themeBtn');
@@ -75,7 +77,7 @@
       results.innerHTML = '<div class="sr-empty">No course found for this search. Check the code, for example CS101.</div>';
     } else {
       results.innerHTML = found.map(function(c){
-        return '<a class="sr-item" role="option" href="' + (c[2] || HANDOUTS) + '"><span class="sr-code">' + c[0] + '</span><span><b>' + c[1] + '</b><span>' + (c[2] ? 'Verified course page' : 'Opens on the handouts page') + '</span></span><span class="go">Open →</span></a>';
+        return '<a class="sr-item" role="option" href="' + courseUrl(c) + '"><span class="sr-code">' + c[0] + '</span><span><b>' + c[1] + '</b><span>' + (courseUrl(c) !== HANDOUTS ? 'Handout notes, midterm and final files' : 'Opens on the handouts page') + '</span></span><span class="go">Open →</span></a>';
       }).join('');
     }
     results.classList.add('show');
@@ -108,7 +110,7 @@
     });
     var visible = (showAll || q) ? list : list.slice(0, 48);
     chipsBox.innerHTML = visible.map(function(c){
-      return '<a class="code-chip" href="' + (c[2] || HANDOUTS) + '" title="' + c[1].replace(/"/g,'') + '">' + c[0] + '</a>';
+      return '<a class="code-chip" href="' + courseUrl(c) + '" title="' + c[1].replace(/"/g,'') + '">' + c[0] + '</a>';
     }).join('') || '<span style="color:var(--muted);font-weight:700">No code found for this filter.</span>';
     codeCount.textContent = visible.length + ' codes shown';
     showAllBtn.style.display = (!q && !showAll && list.length > 48) ? '' : 'none';
