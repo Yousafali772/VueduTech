@@ -500,3 +500,17 @@
     }
   }catch(e){}
 })();
+
+/* Keep # out of the URL: in-page anchors scroll without adding a hash,
+   and any hash already in the address bar is removed. */
+(function cleanHash(){
+  function strip(){ if(location.hash){ history.replaceState(null,'',location.pathname+location.search); } }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest && e.target.closest('a[href^="#"]');
+    if(!a) return;
+    var id=a.getAttribute('href').slice(1);
+    var el=id && document.getElementById(id);
+    if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth',block:'start'}); strip(); }
+  });
+  window.addEventListener('load',function(){ setTimeout(strip,50); });
+})();
