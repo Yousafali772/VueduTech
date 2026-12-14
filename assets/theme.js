@@ -254,8 +254,8 @@
   if(subjectFilter){
     subjectFilter.addEventListener('input', function(){
       var q = subjectFilter.value.trim().toUpperCase(), shown = 0;
-      document.querySelectorAll('#subjectGrid .subject-card').forEach(function(card){
-        var match = !q || card.getAttribute('data-code').indexOf(q) > -1;
+      document.querySelectorAll('#subjectGrid .subject-card').forEach(function(card, idx){
+        var match = q ? card.getAttribute('data-code').indexOf(q) > -1 : idx < 4;
         card.style.display = match ? '' : 'none';
         if(match) shown++;
       });
