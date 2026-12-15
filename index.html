@@ -590,25 +590,14 @@ if ('serviceWorker' in navigator) {
     <div class="sec-head">
       <div class="eyebrow">Free Tools &amp; Guides</div>
       <h2>Tools you will use every semester</h2>
-      <p>Calculate your GPA here. Links to the official date sheet and calendar are here too.</p>
+      <p>Quick links to the GPA calculator, official date sheet, calendar and guides.</p>
     </div>
     <div class="tools-grid">
-      <div class="gpa-box" id="gpa-calculator">
-        <h3>GPA / CGPA Calculator</h3>
-        <p class="sub">Enter the grade and credit hours for each subject. For CGPA, also enter your previous CGPA and credit hours below (optional).</p>
-        <div class="gpa-labels"><span>Subject (optional)</span><span>Credit Hrs</span><span>Grade</span><span></span></div>
-        <div id="gpaRows"></div>
-        <button class="btn btn-outline" id="gpaAdd" type="button" style="margin-top:6px">+ Add a Subject</button>
-        <div class="gpa-prev">
-          <label>Previous CGPA (optional)<input type="number" id="prevCgpa" min="0" max="4" step="0.01" placeholder="for example 3.25" /></label>
-          <label>Previous Credit Hours (optional)<input type="number" id="prevCredits" min="0" step="1" placeholder="for example 60" /></label>
-        </div>
-        <div class="gpa-result">
-          <div><span class="lbl" id="gpaLbl">Semester GPA</span><b id="gpaValue">N/A</b></div>
-          <div class="detail" id="gpaDetail">Enter your grades and credit hours.<br />Your result will appear here.</div>
-        </div>
-      </div>
       <div class="tool-list">
+        <a class="tool-card" href="/gpa-calculator/">
+          <div><h3>GPA / CGPA Calculator</h3><p>Calculate your semester GPA and CGPA instantly.</p></div>
+          <span class="arr">→</span>
+        </a>
         <a class="tool-card" href="/midterm-revision/">
           <span class="task-ic" style="background:var(--gold-bg);margin:0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b97e00" stroke-width="2.1" stroke-linecap="round"><path d="M12 3v18M5 7l7-4 7 4M3 13l2-6 2 6a3.5 3.5 0 0 1-4 0ZM17 13l2-6 2 6a3.5 3.5 0 0 1-4 0Z"/></svg></span>
           <div><h3>Passing Marks &amp; Grading Scheme</h3><p>See passing criteria and grade points on the midterm revision hub.</p></div>
@@ -673,124 +662,31 @@ if ('serviceWorker' in navigator) {
     <div class="sec-head">
       <div class="eyebrow">Pricing</div>
       <h2>Free for everyone. Pro for serious preparation.</h2>
-      <p>The Free plan keeps all current free content exactly as it is today. Pro adds the full library, demos, bookshelf, LMS hub and priority support in one place.</p>
     </div>
-    <div class="pricing-grid">
-      <div class="plan-card">
-        <span class="badge badge-indigo">Free</span>
-        <h3 style="margin-top:12px">Free Plan</h3>
-        <div class="price-row"><span class="price-now">Rs. 0</span></div>
-        <p style="color:var(--muted)">All current free content on the site, free for every student.</p>
-        <ul class="plan-list">
-          <li><span class="tick">✓</span> All handouts on the site</li>
-          <li><span class="tick">✓</span> All past papers and preparation videos</li>
-          <li><span class="tick">✓</span> MCQs practice and most repeated MCQs</li>
-          <li><span class="tick">✓</span> Short video lectures and YouTube videos</li>
-          <li><span class="tick">✓</span> GPA calculator, VU Helper and all tools</li>
-          <li><span class="tick">✓</span> Blog guides and FAQs</li>
-        </ul>
-        <p style="margin-top:22px"><a class="btn btn-outline" href="#courses">Browse Free Courses</a></p>
-      </div>
-      <div class="plan-card pro">
-        <span class="badge badge-gold">Limited Offer</span>
-        <h3 style="margin-top:12px">Pro Plan</h3>
-        <div class="price-row"><span class="price-now">Rs. 1000</span><span class="price-old">Rs. 2000</span><span class="badge badge-soft">Limited offer</span></div>
-        <p style="color:var(--muted)">One payment by Easypaisa. Send the screenshot on WhatsApp and receive your Pro access code.</p>
-        <ul class="plan-list">
-          <li><span class="tick">✓</span> Full library access: 496 study resources in total, made up of 375 courses covered across the site plus 121 newly added subjects, with handouts, past papers and MCQs</li>
-          <li><span class="tick">✓</span> A short demo preview for every subject, with real study files, past-paper links, real STA301 midterm MCQs, and the subject video where a verified video exists</li>
-          <li><span class="tick">✓</span> Pro Bookshelf: highlighted handouts and solved past papers, plus request any Pro book on WhatsApp</li>
-          <li><span class="tick">✓</span> VU LMS hub inside Pro: official VULMS login, date sheet and academic calendar links with a short VULMS guide</li>
-          <li><span class="tick">✓</span> Premium files in one Pro library view: highlighted handouts, solved past papers and most repeated MCQs</li>
-          <li><span class="tick">✓</span> Priority WhatsApp support and priority file requests, so any file a Pro member requests is found first</li>
-          <li><span class="tick">✓</span> New files first: new handouts, past papers and videos before they appear on the free pages</li>
-        </ul>
-        <p style="margin-top:22px"><a class="btn btn-gold" href="/pro-unlock/">Get Pro for Rs. 1000</a></p>
-      </div>
-    </div>
-
-    <div class="panel demo-panel" id="subject-demo">
-      <h3>Demo Preview for Every Subject</h3>
-      <p class="sub">Choose any subject from the course list to see its demo preview: real study files and past-paper links, real STA301 midterm MCQs for STA301, and the subject video where a verified video exists.</p>
-      <select class="demo-select" id="demoSubject" aria-label="Choose a subject for the demo preview"></select>
-      <div class="demo-grid" id="demoPanel" aria-live="polite"></div>
-    </div>
-
-    <div class="pay-grid">
+    <div class="browse-grid">
       <div class="panel">
-        <h3>How to Pay with Easypaisa</h3>
-        <p class="sub">Pay Rs. 1000 to this Easypaisa number:</p>
-        <div class="easypaisa-num" id="easypaisaNum">03441163937</div>
-        <p><button class="btn btn-outline" id="copyEasypaisa" type="button">Copy Easypaisa Number</button> <span id="copyMsg" style="font-weight:800;color:var(--green)"></span></p>
-        <ol class="pay-steps">
-          <li>Open Easypaisa and send Rs. 1000 to 03441163937.</li>
-          <li>Take a screenshot of the payment confirmation.</li>
-          <li>Send that screenshot on WhatsApp to <a href="https://wa.me/923078757000" style="color:var(--primary);font-weight:800">wa.me/923078757000</a>.</li>
-          <li>Receive a Pro access code on WhatsApp.</li>
-          <li>Enter the code in the Pro unlock section to unlock Pro content.</li>
-        </ol>
+        <h3>Free Plan</h3>
+        <div class="price-row"><span class="price-now">Rs. 0</span></div>
+        <ul class="feature-list">
+          <li><span class="tick">✓</span> Handouts and preparation files for every subject</li>
+          <li><span class="tick">✓</span> Past papers and MCQ practice tests</li>
+          <li><span class="tick">✓</span> Revision videos and student guides</li>
+        </ul>
       </div>
-      <div class="panel" id="pro-unlock">
-        <h3>Pro Unlock</h3>
-        <p class="sub">Enter the access code you received on WhatsApp to unlock Pro content on this page.</p>
-        <form class="unlock-form" id="unlockForm">
-          <input type="text" id="unlockCode" placeholder="Enter your Pro access code" aria-label="Pro access code" autocomplete="off" />
-          <button class="btn btn-primary" type="submit">Unlock Pro</button>
-        </form>
-        <p class="unlock-msg" id="unlockMsg" aria-live="polite"></p>
-      </div>
-    </div>
-
-    <div class="pro-library locked" id="proLibrary">
-      <div class="lock-overlay">
-        <div class="lock-card">
-          <span class="badge badge-gold">Pro</span>
-          <h3 style="margin:12px 0 8px">Pro content is locked</h3>
-          <p style="color:var(--muted);font-size:14.5px">Enter your Pro access code above to unlock the Pro Bookshelf, VU LMS hub and premium files.</p>
-          <p style="margin-top:16px"><a class="btn btn-gold" href="/pro-unlock/">Go to Pro Unlock</a></p>
-        </div>
-      </div>
-      <div class="pro-content" aria-hidden="true">
-        <div class="sec-head" style="margin-bottom:22px">
-          <div class="eyebrow">Pro Library</div>
-          <h2>Your Pro library</h2>
-          <p>Premium files, the Pro Bookshelf and the VU LMS hub, all in one view.</p>
-        </div>
-        <div class="pro-grid">
-          <div class="demo-box">
-            <h4>Pro Bookshelf</h4>
-            <p>Curated from the site highlighted handouts and solved past papers.</p>
-            <div class="related-links">
-              <a href="/handout-notes/highlight-handout/">Highlighted Handouts</a>
-              <a href="/past-papers/midterm-pastpapers/">Midterm Past Papers</a>
-              <a href="/past-papers/finalterm-pastpapers/">Finalterm Past Papers</a>
-              <a href="https://chat.whatsapp.com/HM2VwZeerwVAsUmk0vb72C">Request any Pro book</a>
-            </div>
-          </div>
-          <div class="demo-box">
-            <h4>VU LMS Hub</h4>
-            <p>Quick links to the official VU services. You sign in with your own VULMS account. This site links to the official LMS and does not log into VULMS or provide LMS access itself.</p>
-            <div class="related-links">
-              <a href="https://vulms.vu.edu.pk/">Official VULMS Login</a>
-              <a href="https://datesheet.vu.edu.pk/">Date Sheet</a>
-              <a href="https://vu.edu.pk/StudentServices/AcademicCalendar">Academic Calendar</a>
-            </div>
-            <p style="margin-top:13px">Short VULMS guide: open the official VULMS login, sign in with your student ID and password, then check your courses, assignments, quizzes and announcements from your own account.</p>
-          </div>
-          <div class="demo-box">
-            <h4>Premium Files and Priority Support</h4>
-            <p>Highlighted handouts, solved past papers and most repeated MCQs in one Pro library view. Pro members also get new files first and priority file requests.</p>
-            <div class="related-links">
-              <a href="/handout-notes/highlight-handout/">Highlighted Handouts</a>
-              <a href="#past-papers">Past Papers</a>
-              <a href="https://chat.whatsapp.com/HM2VwZeerwVAsUmk0vb72C">Priority WhatsApp Support</a>
-            </div>
-          </div>
-        </div>
+      <div class="panel">
+        <h3>Pro Plan</h3>
+        <div class="price-row"><span class="price-now">Rs. 1000</span><span class="price-old">Rs. 2000</span><span class="badge badge-soft">Limited offer</span></div>
+        <ul class="feature-list">
+          <li><span class="tick">✓</span> Highlighted handouts and solved past papers</li>
+          <li><span class="tick">✓</span> Most repeated MCQs in one Pro library</li>
+          <li><span class="tick">✓</span> New files first and priority file requests</li>
+        </ul>
+        <p style="margin-top:22px"><a class="btn btn-gold" href="/pricing/">Get Pro for Rs. 1000</a></p>
       </div>
     </div>
   </div>
 </section>
+
 
 <!-- 9. FAQ -->
 <section style="padding-top:0">
@@ -804,27 +700,6 @@ if ('serviceWorker' in navigator) {
 </div>
 </section>
 
-<section id="faq">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">FAQ</div>
-      <h2>Common questions, straight answers</h2>
-      <p>The most frequently asked questions about admission, VULMS, exams and degrees.</p>
-    </div>
-    <div class="faq-list" id="faqList">
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">Is a Virtual University degree recognized?<span class="plus">+</span></button><div class="faq-a">Yes. Virtual University of Pakistan is a federal government university and its degrees are recognized by the Higher Education Commission (HEC) of Pakistan, like other chartered universities.</div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">How to apply for Virtual University admission 2026?<span class="plus">+</span></button><div class="faq-a">Admission is online through the official VU website <a href="https://www.vu.edu.pk/">vu.edu.pk</a>. Choose your program, fill in the online form, upload your documents and submit the fee voucher. Dates and eligibility are given in each semester's admission announcement, so always read the official announcement before applying.</div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">How to log in to VULMS?<span class="plus">+</span></button><div class="faq-a">Log in to VULMS with the student ID and password the university gives you after admission. If you forget your password, reset it with “Forgot Password” on the login page, or contact your campus or VU support. For common problems, see <a href="/vuhelper/">VU Helper</a>.</div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">What is Associate Degree?<span class="plus">+</span></button><div class="faq-a">An Associate Degree is a two year (4 semester) program. After it, you can take admission in the 5th semester of the relevant BS program and complete your degree, according to university policy.</div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">Does Virtual University offer physical classes?<span class="plus">+</span></button><div class="faq-a">VU study is online, through video lectures, <a href="/handout-notes/handout/">handouts</a> and VULMS. There are no physical classes. Exams are held at the university's designated exam centers.</div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">Is BS Computer Science difficult?<span class="plus">+</span></button><div class="faq-a">BS Computer Science has programming and math subjects, so regular practice is essential. Whether it feels difficult or easy depends on your effort. With <a href="/handout-notes/handout/">handouts</a>, <a href="/past-papers/midterm-pastpapers/">past papers</a> and a little daily practice, this program can be completed well.</div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">When do Fall 2026 midterm exams start?<span class="plus">+</span></button><div class="faq-a">Fall 2026 midterm exams have started from Monday, 7 December 2026. Check the exact dates of your papers on the <a href="https://datesheet.vu.edu.pk/">official date sheet</a>, and revise with the <a href="/midterm-revision/">midterm revision hub</a>.</div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">How do I check my exam date sheet?<span class="plus">+</span></button><div class="faq-a">The official date sheet is at <a href="https://datesheet.vu.edu.pk/">datesheet.vu.edu.pk</a>. There, check the dates, time and exam center of your papers with your student ID. For details, read our <a href="/blog/vu-date-sheet-2026-how-to-check/">date sheet guide</a>.</div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">What should I revise in the last week before midterms?<span class="plus">+</span></button><div class="faq-a">In the last week, revise key points from the <a href="/handout-notes/highlight-handout/">highlighted handouts</a>, practice repeated MCQs from <a href="/past-papers/midterm-pastpapers/">past papers</a>, and watch the <a href="/midterm-revision/">1-hour revision guide</a> for each subject. Instead of starting a new topic, make what you have studied solid.</div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">I am an overseas student. How do I take the exam?<span class="plus">+</span></button><div class="faq-a">The exam arrangement for overseas students follows university policy. To confirm the right method for your situation, check VULMS announcements and contact VU support. Confirming this before the exam is essential.</div></div>
-    </div>
-  </div>
-</section>
 
 <!-- CLASSES STRIP -->
 <section style="padding-top:0">
@@ -864,6 +739,28 @@ if ('serviceWorker' in navigator) {
         <a href="/gpa-calculator/">GPA Calculator <span>Free tool</span></a>
         <div>App / Extension <span>Available now</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap" style="max-width:860px;margin:0 auto">
+    <div class="sec-head" style="text-align:center">
+      <div class="eyebrow">FAQ</div>
+      <h2>Common questions, straight answers</h2>
+      <p>The most frequently asked questions about admission, VULMS, exams and degrees.</p>
+    </div>
+    <div class="faq-list" id="faqList" style="max-width:760px;margin:0 auto;text-align:left">
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Is a Virtual University degree recognized?<span class="plus">+</span></button><div class="faq-a">Yes. Virtual University of Pakistan is a federal government university and its degrees are recognized by the Higher Education Commission (HEC) of Pakistan, like other chartered universities.</div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">How to apply for Virtual University admission 2026?<span class="plus">+</span></button><div class="faq-a">Admission is online through the official VU website <a href="https://www.vu.edu.pk/">vu.edu.pk</a>. Choose your program, fill in the online form, upload your documents and submit the fee voucher. Dates and eligibility are given in each semester's admission announcement, so always read the official announcement before applying.</div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">How to log in to VULMS?<span class="plus">+</span></button><div class="faq-a">Log in to VULMS with the student ID and password the university gives you after admission. If you forget your password, reset it with “Forgot Password” on the login page, or contact your campus or VU support. For common problems, see <a href="/vuhelper/">VU Helper</a>.</div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">What is Associate Degree?<span class="plus">+</span></button><div class="faq-a">An Associate Degree is a two year (4 semester) program. After it, you can take admission in the 5th semester of the relevant BS program and complete your degree, according to university policy.</div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Does Virtual University offer physical classes?<span class="plus">+</span></button><div class="faq-a">VU study is online, through video lectures, <a href="/handout-notes/handout/">handouts</a> and VULMS. There are no physical classes. Exams are held at the university's designated exam centers.</div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Is BS Computer Science difficult?<span class="plus">+</span></button><div class="faq-a">BS Computer Science has programming and math subjects, so regular practice is essential. Whether it feels difficult or easy depends on your effort. With <a href="/handout-notes/handout/">handouts</a>, <a href="/past-papers/midterm-pastpapers/">past papers</a> and a little daily practice, this program can be completed well.</div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">When do Fall 2026 midterm exams start?<span class="plus">+</span></button><div class="faq-a">Fall 2026 midterm exams have started from Monday, 7 December 2026. Check the exact dates of your papers on the <a href="https://datesheet.vu.edu.pk/">official date sheet</a>, and revise with the <a href="/midterm-revision/">midterm revision hub</a>.</div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">How do I check my exam date sheet?<span class="plus">+</span></button><div class="faq-a">The official date sheet is at <a href="https://datesheet.vu.edu.pk/">datesheet.vu.edu.pk</a>. There, check the dates, time and exam center of your papers with your student ID. For details, read our <a href="/blog/vu-date-sheet-2026-how-to-check/">date sheet guide</a>.</div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">What should I revise in the last week before midterms?<span class="plus">+</span></button><div class="faq-a">In the last week, revise key points from the <a href="/handout-notes/highlight-handout/">highlighted handouts</a>, practice repeated MCQs from <a href="/past-papers/midterm-pastpapers/">past papers</a>, and watch the <a href="/midterm-revision/">1-hour revision guide</a> for each subject. Instead of starting a new topic, make what you have studied solid.</div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">I am an overseas student. How do I take the exam?<span class="plus">+</span></button><div class="faq-a">The exam arrangement for overseas students follows university policy. To confirm the right method for your situation, check VULMS announcements and contact VU support. Confirming this before the exam is essential.</div></div>
     </div>
   </div>
 </section>
