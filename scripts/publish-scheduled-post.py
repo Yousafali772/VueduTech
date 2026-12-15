@@ -92,11 +92,13 @@ def build_page(template, entry, pub_date):
     page = page.replace(
         f"{SITE}/blog/{TEMPLATE_SLUG}/", url)
 
-    # Published date line
-    page = re.sub(
-        r'<p class="mt-4 text-muted">Published .*? · VU Edu Tech</p>',
-        f'<p class="mt-4 text-muted">Published {date_human} · VU Edu Tech</p>',
+    # Published date line (preserve the author byline after the date)
+    page, n = re.subn(
+        r'(<p class="mt-4 text-muted">Published )[^·<]+?( ·.*?</p>)',
+        rf'\g<1>{date_human}\g<2>',
         page, count=1)
+    if n != 1:
+        fail("could not locate the published date line in the template")
 
     # H1 (any class)
     page = re.sub(r'(<h1[^>]*>).*?(</h1>)',
@@ -104,10 +106,11 @@ def build_page(template, entry, pub_date):
                   page, count=1, flags=re.S)
 
     # Article body: everything between </h1> and the closing
-    # </div></section></main> of the last section.
+    # </div></section> before the author box (older templates closed
+    # with </div></section></main>).
     body = entry["body"].strip()
     new_main, n = re.subn(
-        r'(</h1>).*?(</div></section></main>)',
+        r'(</h1>).*?(</div></section>(?:<aside|</main>))',
         lambda m: m.group(1) + "\n" + body + "\n" + m.group(2),
         page, count=1, flags=re.S)
     if n != 1:
