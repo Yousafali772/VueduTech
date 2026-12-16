@@ -47,7 +47,132 @@
 <li><a href="/midterm-revision/">Midterm Revision Hub</a></li>
 </ul>
 </section>
-<section id="prepare"><h2>How to Prepare for CS701 Theory of Computation</h2><p>Students often ask how to cover CS701 Theory of Computation in limited time. The honest answer is a simple order: understand the topics first, then practise questions, then revise only your weak areas.</p><p>In CS701, reading alone is not enough. After each topic, close the notes and explain the concept in your own words, then test it against the practice MCQs. Computing subjects reward students who can apply a concept to a new situation, not only those who memorise definitions, so always ask yourself where each idea is used in a real system.</p><p>This is a graduate level subject, so expect analytical questions that ask you to evaluate, compare and justify, not only to define.</p><h3>A simple study plan</h3><ol><li>Read the handout notes topic by topic and underline key terms and definitions.</li><li>Attempt the 30 practice MCQs in the preparation file without checking the key.</li><li>Mark every wrong answer, revisit that topic in the notes, and note the correct concept.</li><li>Write short answers to the important questions by hand, in your own words.</li><li>In the final two days, revise only your marked weak topics and key definitions.</li></ol></section><section id="faq" class="faq"><h2>CS701 Preparation Questions</h2><h3>Are these official Virtual University past papers?</h3><p>No. These are preparation files written by VU Edu Tech from the course topics. They contain notes, key terms, practice MCQs with an answer key and important short questions. We label them honestly so you always know what you are downloading.</p><h3>Where can I find more material for CS701?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p><h3>Are these CS701 files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p></section><section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS435/">CS435 Cloud Computing</a></li><li><a href="/files/CS441/">CS441 Files</a></li><li><a href="/files/CS442/">CS442 Files</a></li><li><a href="/files/CS501/">CS501 Advance Computer Architecture</a></li><li><a href="/files/CS502/">CS502 Fundamentals of Algorithms</a></li><li><a href="/files/CS504/">CS504 Software Engineering I</a></li></ul></section>
+<section id="prepare"><h2>How to Prepare for CS701 Theory of Computation</h2><p>Students often ask how to cover CS701 Theory of Computation in limited time. The honest answer is a simple order: understand the topics first, then practise questions, then revise only your weak areas.</p><p>In CS701, reading alone is not enough. After each topic, close the notes and explain the concept in your own words, then test it against the practice MCQs. Computing subjects reward students who can apply a concept to a new situation, not only those who memorise definitions, so always ask yourself where each idea is used in a real system.</p><p>This is a graduate level subject, so expect analytical questions that ask you to evaluate, compare and justify, not only to define.</p><h3>A simple study plan</h3><ol><li>Read the handout notes topic by topic and underline key terms and definitions.</li><li>Attempt the 30 practice MCQs in the preparation file without checking the key.</li><li>Mark every wrong answer, revisit that topic in the notes, and note the correct concept.</li><li>Write short answers to the important questions by hand, in your own words.</li><li>In the final two days, revise only your marked weak topics and key definitions.</li></ol></section><section id="faq" class="faq"><h2>CS701 Preparation Questions</h2><h3>Are these official Virtual University past papers?</h3><p>No. These are preparation files written by VU Edu Tech from the course topics. They contain notes, key terms, practice MCQs with an answer key and important short questions. We label them honestly so you always know what you are downloading.</p><h3>Where can I find more material for CS701?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p><h3>Are these CS701 files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p></section><section id="course-content-guide">
+<h2>CS701 Theory of Computation: Course Overview and Topics</h2>
+<p>CS701 is a graduate course on the theory of computation, covering what machines can compute and at what cost. The first half studies finite automata, regular expressions, context-free grammars and pushdown automata. The second half covers Turing machines, decidability, reductions and complexity classes such as P, NP and PSPACE. It is taken by MS computer science students.</p>
+<p>The summary below is taken from the CS701 Complete Handout Notes prepared by VU Edu Tech on this page. Use it to see the shape of the whole course before you download the files, and to check which topics you still cannot explain in your own words.</p>
+<h3>Topics covered in CS701</h3><ol>
+<li>Languages, Alphabets and Strings</li>
+<li>Deterministic Finite Automata</li>
+<li>Nondeterministic Finite Automata</li>
+<li>Regular Expressions</li>
+<li>Closure Properties of Regular Languages</li>
+<li>Pumping Lemma for Regular Languages</li>
+<li>Minimisation and DFA Equivalence</li>
+<li>Context-Free Grammars</li>
+<li>Ambiguity and Normal Forms</li>
+<li>Pushdown Automata</li>
+<li>Pumping Lemma for CFLs and Closure</li>
+<li>Turing Machines</li>
+<li>Variants of Turing Machines</li>
+<li>Decidability and the Halting Problem</li>
+<li>Reductions and Undecidability</li>
+<li>Time Complexity and Class P</li>
+<li>Class NP and Verifiers</li>
+<li>NP-Completeness and Cook-Levin</li>
+<li>Space Complexity and PSPACE</li>
+<li>Hierarchy, Intractability and Approximation</li>
+</ol>
+<h3>Key ideas in each CS701 topic</h3>
+<h4>1. Languages, Alphabets and Strings</h4><ul>
+<li>An alphabet is a finite non-empty set of symbols, such as {0,1}.</li>
+<li>A string is a finite sequence of symbols; the empty string is epsilon.</li>
+</ul>
+<h4>2. Deterministic Finite Automata</h4><ul>
+<li>A DFA is a 5-tuple (Q, Sigma, delta, q0, F): states, alphabet, transition function, start state, accept states.</li>
+<li>Delta maps each state and symbol to exactly one next state.</li>
+</ul>
+<h4>3. Nondeterministic Finite Automata</h4><ul>
+<li>An NFA may have several, one, or no transitions on a symbol, plus epsilon transitions.</li>
+<li>An NFA accepts if at least one computation path ends in an accept state.</li>
+</ul>
+<h4>4. Regular Expressions</h4><ul>
+<li>Regular expressions use union +, concatenation, and Kleene star *.</li>
+<li>Star means zero or more repetitions; plus as superscript means one or more.</li>
+</ul>
+<h4>5. Closure Properties of Regular Languages</h4><ul>
+<li>Regular languages are closed under union, concatenation and star.</li>
+<li>They are also closed under complement, intersection and reversal.</li>
+</ul>
+<h4>6. Pumping Lemma for Regular Languages</h4><ul>
+<li>If L is regular, there is a pumping length p such that long strings split as xyz.</li>
+<li>Conditions: |xy| &lt;= p, |y| &gt; 0, and xy^i z is in L for all i &gt;= 0.</li>
+</ul>
+<h4>7. Minimisation and DFA Equivalence</h4><ul>
+<li>Equivalent states behave identically on all future input strings.</li>
+<li>Table-filling marks distinguishable state pairs starting from accept vs non-accept.</li>
+</ul>
+<h4>8. Context-Free Grammars</h4><ul>
+<li>A CFG has variables, terminals, production rules and a start variable.</li>
+<li>Derivations replace variables using productions until only terminals remain.</li>
+</ul>
+<h4>9. Ambiguity and Normal Forms</h4><ul>
+<li>A grammar is ambiguous if some string has two different parse trees.</li>
+<li>Ambiguity matters in programming language grammars, for example dangling else.</li>
+</ul>
+<h4>10. Pushdown Automata</h4><ul>
+<li>A PDA is a finite automaton with a stack, giving it unbounded memory of a restricted kind.</li>
+<li>Transitions can push, pop, or read the top stack symbol.</li>
+</ul>
+<h4>11. Pumping Lemma for CFLs and Closure</h4><ul>
+<li>CFL pumping: s = uvxyz with |vxy| &lt;= p, |vy| &gt; 0, uv^i xy^i z in L.</li>
+<li>It proves languages like {a^n b^n c^n} are not context-free.</li>
+</ul>
+<h4>12. Turing Machines</h4><ul>
+<li>A TM has a finite control, an infinite tape, and a head that reads, writes and moves.</li>
+<li>It can accept, reject, or loop forever on an input.</li>
+</ul>
+<h4>13. Variants of Turing Machines</h4><ul>
+<li>Multitape, nondeterministic and enumerator TMs are equivalent in power to basic TMs.</li>
+<li>A nondeterministic TM accepts if some branch accepts; it can be simulated deterministically.</li>
+</ul>
+<h4>14. Decidability and the Halting Problem</h4><ul>
+<li>The halting problem asks whether a TM halts on a given input; it is undecidable.</li>
+<li>Proof is by diagonalisation: assume a decider H and build a contradictory machine D.</li>
+</ul>
+<h4>15. Reductions and Undecidability</h4><ul>
+<li>A mapping reduction A &lt;=m B converts instances of A to instances of B preserving yes/no.</li>
+<li>If A is undecidable and A reduces to B, then B is undecidable.</li>
+</ul>
+<h4>16. Time Complexity and Class P</h4><ul>
+<li>Time complexity counts steps as a function of input length.</li>
+<li>Big-O notation describes asymptotic upper bounds ignoring constants.</li>
+</ul>
+<h4>17. Class NP and Verifiers</h4><ul>
+<li>NP languages have polynomial-time verifiers using a certificate or witness.</li>
+<li>Equivalently, NP is solvable in polynomial time by a nondeterministic TM.</li>
+</ul>
+<h4>18. NP-Completeness and Cook-Levin</h4><ul>
+<li>A language is NP-complete if it is in NP and every NP language reduces to it.</li>
+<li>3SAT, clique, vertex cover and Hamiltonian path are NP-complete.</li>
+</ul>
+<h4>19. Space Complexity and PSPACE</h4><ul>
+<li>SPACE(f(n)) bounds tape cells used; PSPACE allows polynomial space.</li>
+<li>Savitch theorem: NSPACE(f(n)) is within SPACE(f(n)^2).</li>
+</ul>
+<h4>20. Hierarchy, Intractability and Approximation</h4><ul>
+<li>Time and space hierarchy theorems give strictly larger classes with more resources.</li>
+<li>EXPTIME contains PSPACE and problems needing exponential time.</li>
+</ul>
+<h3>Key terms in CS701</h3><dl>
+<dt>Alphabet</dt><dd>Finite non-empty set of symbols.</dd>
+<dt>Language</dt><dd>Set of strings over an alphabet.</dd>
+<dt>DFA</dt><dd>Finite automaton with exactly one transition per state and symbol.</dd>
+<dt>NFA</dt><dd>Finite automaton allowing multiple or epsilon transitions.</dd>
+<dt>Regular language</dt><dd>Language recognised by a finite automaton.</dd>
+<dt>Kleene star</dt><dd>Zero or more repetitions of a pattern.</dd>
+<dt>Pumping lemma</dt><dd>Tool to prove a language is not regular or not context-free.</dd>
+<dt>Context-free grammar</dt><dd>Grammar with productions A -&gt; alpha where A is a variable.</dd>
+<dt>Parse tree</dt><dd>Tree showing derivation structure of a string.</dd>
+<dt>Pushdown automaton</dt><dd>Finite automaton with a stack; recognises CFLs.</dd>
+<dt>Turing machine</dt><dd>Model with finite control and infinite tape.</dd>
+<dt>Decidable language</dt><dd>Language for which a TM always halts with correct answer.</dd>
+<dt>Recognisable language</dt><dd>Language accepted by some TM, possibly looping on non-members.</dd>
+<dt>Halting problem</dt><dd>Undecidable problem of whether a TM halts on input.</dd>
+</dl>
+<p>For full revision, download the CS701 handout notes above, then attempt the midterm and final preparation files for their practice MCQs, answer keys and important short questions. These are VU Edu Tech preparation files written from the course topics, not official Virtual University past papers.</p>
+</section>
+<section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS435/">CS435 Cloud Computing</a></li><li><a href="/files/CS441/">CS441 Files</a></li><li><a href="/files/CS442/">CS442 Files</a></li><li><a href="/files/CS501/">CS501 Advance Computer Architecture</a></li><li><a href="/files/CS502/">CS502 Fundamentals of Algorithms</a></li><li><a href="/files/CS504/">CS504 Software Engineering I</a></li></ul></section>
 <p class="back"><a href="/">Back to VU Edu Tech</a></p>
 <footer class="site-foot"><p>VU Edu Tech provides free handouts, past papers and preparation material for Virtual University of Pakistan students, plus Matric and Inter resources for school and college students.</p><p><a href="/about/">About</a> | <a href="/contact/">Contact</a> | <a href="/privacy-policy/">Privacy Policy</a> | <a href="/terms/">Terms</a> | <a href="/disclaimer/">Disclaimer</a> | <a href="/editorial-policy/">Editorial Policy</a> | <a href="/founder/">Founder</a> | <a href="/blog/">Blog</a></p></footer>
 </body>

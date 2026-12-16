@@ -56,6 +56,131 @@
 <p>Use the CS606 Complete Handout Notes to rebuild the pipeline phase by phase, then test yourself. The CS606 Midterm Preparation file covers the first-half topics with key terms, 30 practice MCQs with an answer key and important short questions. The CS606 Final Term Preparation file covers the second half in the same format, where worked examples through the later phases matter most. All three files are preparation material by VU Edu Tech, not official Virtual University past papers, so their value is in checking understanding, not predicting questions.</p>
 </section>
 
+<section id="course-content-guide">
+<h2>CS606 Compiler Construction: Course Overview and Topics</h2>
+<p>This course explains how a compiler translates a high level language program into machine code. It covers lexical analysis, syntax analysis, semantic analysis, intermediate code, optimization and code generation. Students learn grammars, parsing techniques, symbol tables and run time environments. The course is essential for understanding programming languages and building language tools.</p>
+<p>The summary below is taken from the CS606 Complete Handout Notes prepared by VU Edu Tech on this page. Use it to see the shape of the whole course before you download the files, and to check which topics you still cannot explain in your own words.</p>
+<h3>Topics covered in CS606</h3><ol>
+<li>Introduction to Compilers</li>
+<li>Lexical Analysis and Tokens</li>
+<li>Regular Expressions and Finite Automata</li>
+<li>Lex Tool and Scanner Generation</li>
+<li>Context Free Grammars</li>
+<li>Top Down Parsing</li>
+<li>LL(1) Parsing and Left Recursion</li>
+<li>Bottom Up Parsing and Shift Reduce</li>
+<li>LR Parsing</li>
+<li>Syntax Directed Translation</li>
+<li>Semantic Analysis and Type Checking</li>
+<li>Symbol Table</li>
+<li>Intermediate Code Generation</li>
+<li>Translation of Expressions and Control Flow</li>
+<li>Run Time Environment</li>
+<li>Code Generation</li>
+<li>Code Optimization Basics</li>
+<li>Data Flow Analysis</li>
+<li>Loop Optimization</li>
+<li>Error Detection and Recovery</li>
+</ol>
+<h3>Key ideas in each CS606 topic</h3>
+<h4>1. Introduction to Compilers</h4><ul>
+<li>A compiler translates source program into target program, usually machine code, reporting errors.</li>
+<li>Phases are lexical, syntax, semantic analysis, intermediate code generation, optimization and code generation.</li>
+</ul>
+<h4>2. Lexical Analysis and Tokens</h4><ul>
+<li>Lexical analyzer reads characters and groups them into tokens such as identifiers, numbers and keywords.</li>
+<li>A token has a name and an attribute value, for example id with pointer to symbol table entry.</li>
+</ul>
+<h4>3. Regular Expressions and Finite Automata</h4><ul>
+<li>Regular expressions define token patterns using union, concatenation and Kleene star.</li>
+<li>A deterministic finite automaton has exactly one transition per symbol from each state.</li>
+</ul>
+<h4>4. Lex Tool and Scanner Generation</h4><ul>
+<li>Lex and Flex generate lexical analyzers from regular expression rules and actions.</li>
+<li>Rules are tried in order, longest match wins, and ties go to the earlier rule.</li>
+</ul>
+<h4>5. Context Free Grammars</h4><ul>
+<li>A context free grammar has terminals, nonterminals, productions and a start symbol.</li>
+<li>A derivation replaces nonterminals using productions; leftmost and rightmost derivations are standard.</li>
+</ul>
+<h4>6. Top Down Parsing</h4><ul>
+<li>Recursive descent parsing uses a procedure for each nonterminal.</li>
+<li>Predictive parsing uses FIRST and FOLLOW sets to choose productions without backtracking.</li>
+</ul>
+<h4>7. LL(1) Parsing and Left Recursion</h4><ul>
+<li>LL(1) means left to right scan, leftmost derivation, one lookahead symbol.</li>
+<li>Left recursion A goes to A alpha causes infinite recursion in top down parsing and must be eliminated.</li>
+</ul>
+<h4>8. Bottom Up Parsing and Shift Reduce</h4><ul>
+<li>Bottom up parsing reduces input string to the start symbol by reversing derivations.</li>
+<li>Shift moves input symbol to stack, reduce replaces a handle on stack by a nonterminal.</li>
+</ul>
+<h4>9. LR Parsing</h4><ul>
+<li>LR parsers are bottom up parsers using states, action and goto tables.</li>
+<li>SLR uses FOLLOW sets, canonical LR(1) uses lookahead items, LALR merges LR(1) states with same core.</li>
+</ul>
+<h4>10. Syntax Directed Translation</h4><ul>
+<li>Syntax directed definitions attach attributes and semantic rules to grammar productions.</li>
+<li>Synthesized attributes are computed from children, inherited attributes from parent or siblings.</li>
+</ul>
+<h4>11. Semantic Analysis and Type Checking</h4><ul>
+<li>Semantic analysis checks type compatibility, declaration before use and scope rules.</li>
+<li>Type checking can be static at compile time or dynamic at run time.</li>
+</ul>
+<h4>12. Symbol Table</h4><ul>
+<li>Symbol table stores identifiers with type, scope, address and other attributes.</li>
+<li>Hash tables give fast lookup; separate tables or chaining handle nested scopes.</li>
+</ul>
+<h4>13. Intermediate Code Generation</h4><ul>
+<li>Three address code instructions have at most three addresses, such as x = y + z.</li>
+<li>Quadruples have operator, arg1, arg2 and result fields; triples use position references.</li>
+</ul>
+<h4>14. Translation of Expressions and Control Flow</h4><ul>
+<li>Boolean expressions can be translated by numeric representation or jumping code with true and false lists.</li>
+<li>Backpatching fills jump target addresses when they become known.</li>
+</ul>
+<h4>15. Run Time Environment</h4><ul>
+<li>Activation record stores parameters, return address, local variables and saved registers for a call.</li>
+<li>Stack allocation suits recursive procedures, heap allocation suits dynamic data with unknown lifetime.</li>
+</ul>
+<h4>16. Code Generation</h4><ul>
+<li>Code generator maps intermediate code to target machine instructions and registers.</li>
+<li>Instruction selection, register allocation and instruction ordering are main tasks.</li>
+</ul>
+<h4>17. Code Optimization Basics</h4><ul>
+<li>Optimization improves code speed or size without changing program meaning.</li>
+<li>Constant folding evaluates constant expressions at compile time, such as 2 plus 3 to 5.</li>
+</ul>
+<h4>18. Data Flow Analysis</h4><ul>
+<li>Data flow analysis gathers information about possible values at program points.</li>
+<li>Reaching definitions, live variable analysis and available expressions are classic problems.</li>
+</ul>
+<h4>19. Loop Optimization</h4><ul>
+<li>Loops are important because most execution time is spent in them.</li>
+<li>Code motion moves loop invariant computations outside the loop.</li>
+</ul>
+<h4>20. Error Detection and Recovery</h4><ul>
+<li>Lexical errors include illegal characters; syntax errors include missing semicolons or brackets.</li>
+<li>Semantic errors include type mismatch and undeclared identifier use.</li>
+</ul>
+<h3>Key terms in CS606</h3><dl>
+<dt>Token</dt><dd>Lexical unit such as identifier, keyword or operator.</dd>
+<dt>Lexeme</dt><dd>Actual character sequence matching a token pattern.</dd>
+<dt>DFA</dt><dd>Finite automaton with one transition per symbol per state.</dd>
+<dt>Grammar</dt><dd>Set of productions defining a language syntax.</dd>
+<dt>Parse Tree</dt><dd>Tree showing derivation structure of a sentence.</dd>
+<dt>FIRST Set</dt><dd>Terminals that can begin strings derived from a symbol.</dd>
+<dt>FOLLOW Set</dt><dd>Terminals that can appear after a nonterminal.</dd>
+<dt>Handle</dt><dd>Substring whose reduction is a correct reverse derivation step.</dd>
+<dt>LR Parser</dt><dd>Bottom up parser using action and goto tables.</dd>
+<dt>Synthesized Attribute</dt><dd>Attribute computed from children in parse tree.</dd>
+<dt>Symbol Table</dt><dd>Data structure storing identifier information.</dd>
+<dt>Three Address Code</dt><dd>Intermediate code with at most three addresses per instruction.</dd>
+<dt>Backpatching</dt><dd>Filling jump targets when addresses become known.</dd>
+<dt>Activation Record</dt><dd>Stack frame for one procedure call.</dd>
+</dl>
+<p>For full revision, download the CS606 handout notes above, then attempt the midterm and final preparation files for their practice MCQs, answer keys and important short questions. These are VU Edu Tech preparation files written from the course topics, not official Virtual University past papers.</p>
+</section>
 <section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS304P/">CS304P Files</a></li><li><a href="/files/CS306/">CS306 Files</a></li><li><a href="/files/CS306P/">CS306P Introduction to Python (Practical)</a></li><li><a href="/files/CS310/">CS310 Open Source Web Application Development</a></li><li><a href="/files/CS311/">CS311 Introduction to Web Services Development</a></li><li><a href="/files/CS312/">CS312 Database Modeling and Design</a></li></ul></section>
 <p class="back"><a href="/">Back to VU Edu Tech</a></p>
 <footer class="site-foot"><p>VU Edu Tech provides free handouts, past papers and preparation material for Virtual University of Pakistan students, plus Matric and Inter resources for school and college students.</p><p><a href="/about/">About</a> | <a href="/contact/">Contact</a> | <a href="/privacy-policy/">Privacy Policy</a> | <a href="/terms/">Terms</a> | <a href="/disclaimer/">Disclaimer</a> | <a href="/editorial-policy/">Editorial Policy</a> | <a href="/founder/">Founder</a> | <a href="/blog/">Blog</a></p></footer>

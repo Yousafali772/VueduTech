@@ -47,7 +47,142 @@
 <li><a href="/midterm-revision/">Midterm Revision Hub</a></li>
 </ul>
 </section>
-<section id="prepare"><h2>How to Prepare for CS407 Routing and Switching</h2><p>Students often ask how to cover CS407 Routing and Switching in limited time. The honest answer is a simple order: understand the topics first, then practise questions, then revise only your weak areas.</p><p>In CS407, reading alone is not enough. After each topic, close the notes and explain the concept in your own words, then test it against the practice MCQs. Computing subjects reward students who can apply a concept to a new situation, not only those who memorise definitions, so always ask yourself where each idea is used in a real system.</p><p>This is an advanced subject in the programme. Expect questions that combine topics, so revise the course as a connected whole rather than isolated chapters.</p><h3>A simple study plan</h3><ol><li>Start with the handout notes and make a one line summary of each topic.</li><li>Solve the practice MCQs and record your score honestly.</li><li>For each mistake, find the exact concept in the notes and revise it the same day.</li><li>Practise the important short questions with a timer so you learn exam speed.</li><li>Repeat the MCQ set after a few days and check that your score has improved.</li></ol></section><section id="faq" class="faq"><h2>CS407 Preparation Questions</h2><h3>Which file should I use for the midterm and which for the final term?</h3><p>Use the midterm preparation file for the first half of the course before your midterm exam, and the final term preparation file for the second half before the final exam. The handout notes file covers the complete course and is useful in both terms.</p><h3>Where can I find more material for CS407?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p><h3>How should I revise CS407 in the last week?</h3><p>Stop reading new material and switch to testing yourself. Attempt the practice MCQs, revise the topics you get wrong, and read your key terms and definitions daily. Written practice for short questions matters as much as MCQ practice.</p></section><section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS505/">CS505 Virtual Systems and Services</a></li><li><a href="/files/CS505P/">CS505P Files</a></li><li><a href="/files/CS506/">CS506 Web Design and Development</a></li><li><a href="/files/CS507/">CS507 Information System</a></li><li><a href="/files/CS508/">CS508 Modern Programming Languages</a></li><li><a href="/files/CS510/">CS510 Software Requirements and Specifications</a></li></ul></section>
+<section id="prepare"><h2>How to Prepare for CS407 Routing and Switching</h2><p>Students often ask how to cover CS407 Routing and Switching in limited time. The honest answer is a simple order: understand the topics first, then practise questions, then revise only your weak areas.</p><p>In CS407, reading alone is not enough. After each topic, close the notes and explain the concept in your own words, then test it against the practice MCQs. Computing subjects reward students who can apply a concept to a new situation, not only those who memorise definitions, so always ask yourself where each idea is used in a real system.</p><p>This is an advanced subject in the programme. Expect questions that combine topics, so revise the course as a connected whole rather than isolated chapters.</p><h3>A simple study plan</h3><ol><li>Start with the handout notes and make a one line summary of each topic.</li><li>Solve the practice MCQs and record your score honestly.</li><li>For each mistake, find the exact concept in the notes and revise it the same day.</li><li>Practise the important short questions with a timer so you learn exam speed.</li><li>Repeat the MCQ set after a few days and check that your score has improved.</li></ol></section><section id="faq" class="faq"><h2>CS407 Preparation Questions</h2><h3>Which file should I use for the midterm and which for the final term?</h3><p>Use the midterm preparation file for the first half of the course before your midterm exam, and the final term preparation file for the second half before the final exam. The handout notes file covers the complete course and is useful in both terms.</p><h3>Where can I find more material for CS407?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p><h3>How should I revise CS407 in the last week?</h3><p>Stop reading new material and switch to testing yourself. Attempt the practice MCQs, revise the topics you get wrong, and read your key terms and definitions daily. Written practice for short questions matters as much as MCQ practice.</p></section><section id="course-content-guide">
+<h2>CS407 Routing and Switching: Course Overview and Topics</h2>
+<p>This course covers how routers and switches forward traffic in modern IP networks. It includes LAN switching, VLANs, spanning tree, inter-VLAN routing, static and dynamic routing, OSPF, EIGRP, route redistribution, access control lists and NAT. It is taken by BS Computer Science and BS Information Technology students preparing for network administration roles.</p>
+<p>The summary below is taken from the CS407 Complete Handout Notes prepared by VU Edu Tech on this page. Use it to see the shape of the whole course before you download the files, and to check which topics you still cannot explain in your own words.</p>
+<h3>Topics covered in CS407</h3><ol>
+<li>Network Devices and OSI Layers</li>
+<li>Ethernet and Switching Methods</li>
+<li>Switch Configuration Basics</li>
+<li>VLANs and Trunking</li>
+<li>VLAN Trunking Protocol and Management</li>
+<li>Spanning Tree Protocol</li>
+<li>Rapid STP and PortFast</li>
+<li>EtherChannel</li>
+<li>Inter-VLAN Routing</li>
+<li>IP Addressing, Subnetting and VLSM</li>
+<li>Router Configuration and Static Routing</li>
+<li>Routing Table and Packet Forwarding</li>
+<li>Distance Vector Routing and RIP</li>
+<li>Link-State Routing and OSPF Basics</li>
+<li>OSPF Areas and Configuration</li>
+<li>EIGRP</li>
+<li>Route Redistribution and Summarization</li>
+<li>Access Control Lists</li>
+<li>NAT and PAT</li>
+<li>DHCP, DNS and First Hop Redundancy</li>
+<li>WAN Technologies and PPP</li>
+<li>Network Security and Troubleshooting</li>
+</ol>
+<h3>Key ideas in each CS407 topic</h3>
+<h4>1. Network Devices and OSI Layers</h4><ul>
+<li>A hub repeats bits to all ports at Layer 1, a switch forwards frames by MAC address at Layer 2, and a router forwards packets by IP address at Layer 3.</li>
+<li>A switch learns source MAC addresses into its MAC address table with the incoming port.</li>
+</ul>
+<h4>2. Ethernet and Switching Methods</h4><ul>
+<li>Ethernet uses CSMA/CD on half-duplex shared media and needs no collision detection on full-duplex links.</li>
+<li>Store-and-forward switching checks the FCS before forwarding, cut-through forwards after reading the destination MAC, and fragment-free reads the first 64 bytes.</li>
+</ul>
+<h4>3. Switch Configuration Basics</h4><ul>
+<li>Cisco IOS modes are user EXEC, privileged EXEC with enable, global configuration, and interface or line configuration.</li>
+<li>Hostname, enable secret, console password, VTY password and service password-encryption are basic hardening steps.</li>
+</ul>
+<h4>4. VLANs and Trunking</h4><ul>
+<li>A VLAN logically segments a switch into separate broadcast domains even on the same physical switch.</li>
+<li>Access ports belong to one VLAN, trunk ports carry multiple VLANs using IEEE 802.1Q tagging.</li>
+</ul>
+<h4>5. VLAN Trunking Protocol and Management</h4><ul>
+<li>VTP propagates VLAN information from a VTP server to clients in the same VTP domain.</li>
+<li>VTP modes are server, client and transparent; transparent switches forward but do not apply VTP updates.</li>
+</ul>
+<h4>6. Spanning Tree Protocol</h4><ul>
+<li>STP IEEE 802.1D prevents Layer 2 loops by blocking redundant ports while keeping a backup path.</li>
+<li>The root bridge is elected by lowest bridge ID, which is priority (default 32768) plus MAC address.</li>
+</ul>
+<h4>7. Rapid STP and PortFast</h4><ul>
+<li>RSTP IEEE 802.1w converges in seconds using proposal and agreement handshake on point-to-point links.</li>
+<li>RSTP port roles add alternate and backup roles and merge blocking, listening and disabled into discarding.</li>
+</ul>
+<h4>8. EtherChannel</h4><ul>
+<li>EtherChannel bundles 2 to 8 physical links into one logical link for bandwidth and redundancy.</li>
+<li>LACP IEEE 802.3ad is open standard, PAgP is Cisco proprietary; static mode uses no negotiation.</li>
+</ul>
+<h4>9. Inter-VLAN Routing</h4><ul>
+<li>Hosts in different VLANs need a Layer 3 device to communicate.</li>
+<li>Router-on-a-stick uses one router interface with 802.1Q subinterfaces, one per VLAN, each with its own IP as gateway.</li>
+</ul>
+<h4>10. IP Addressing, Subnetting and VLSM</h4><ul>
+<li>An IPv4 address is 32 bits, written in dotted decimal, with network and host portions defined by the subnet mask.</li>
+<li>Usable hosts per subnet equal 2 to the power h minus 2, where h is host bits; subnets equal 2 to the power s.</li>
+</ul>
+<h4>11. Router Configuration and Static Routing</h4><ul>
+<li>A static route is configured with ip route destination-network mask next-hop or exit-interface.</li>
+<li>A default static route 0.0.0.0 0.0.0.0 points to a gateway of last resort for unknown destinations.</li>
+</ul>
+<h4>12. Routing Table and Packet Forwarding</h4><ul>
+<li>The routing table lists destination network, administrative distance and metric, next hop, age and exit interface.</li>
+<li>Longest prefix match wins when multiple routes match a destination IP.</li>
+</ul>
+<h4>13. Distance Vector Routing and RIP</h4><ul>
+<li>Distance vector protocols advertise routes to neighbours and judge best path by hop count or similar metric.</li>
+<li>RIP v1 is classful without subnet masks, RIP v2 is classless, uses multicast 224.0.0.9 and supports VLSM.</li>
+</ul>
+<h4>14. Link-State Routing and OSPF Basics</h4><ul>
+<li>Link-state routers build a full topology map using Link State Advertisements flooded in an area.</li>
+<li>OSPF uses cost based on bandwidth, reference bandwidth divided by interface bandwidth, default 100 Mbps reference.</li>
+</ul>
+<h4>15. OSPF Areas and Configuration</h4><ul>
+<li>Area 0 is the backbone area and all other areas must connect to it directly or through a virtual link.</li>
+<li>An ABR connects areas and an ASBR connects OSPF to another routing protocol or static routes.</li>
+</ul>
+<h4>16. EIGRP</h4><ul>
+<li>EIGRP is an advanced distance vector protocol using DUAL to maintain loop-free backup routes.</li>
+<li>Its composite metric by default uses bandwidth and delay; reliability, load and MTU can be included.</li>
+</ul>
+<h4>17. Route Redistribution and Summarization</h4><ul>
+<li>Redistribution injects routes from one protocol into another, for example OSPF into EIGRP.</li>
+<li>Seed metrics must be set when redistributing into protocols that need a metric, such as OSPF cost or EIGRP bandwidth and delay.</li>
+</ul>
+<h4>18. Access Control Lists</h4><ul>
+<li>Standard ACLs 1 to 99 filter by source IP only and are placed close to the destination.</li>
+<li>Extended ACLs 100 to 199 filter by source, destination, protocol and port and are placed close to the source.</li>
+</ul>
+<h4>19. NAT and PAT</h4><ul>
+<li>NAT translates private inside local addresses to public inside global addresses for Internet access.</li>
+<li>Static NAT maps one private to one public address permanently, useful for servers.</li>
+</ul>
+<h4>20. DHCP, DNS and First Hop Redundancy</h4><ul>
+<li>DHCP DORA process is Discover, Offer, Request and Acknowledge, using UDP ports 67 and 68.</li>
+<li>A DHCP relay agent with ip helper-address forwards broadcasts to a server on another subnet.</li>
+</ul>
+<h4>21. WAN Technologies and PPP</h4><ul>
+<li>WAN links include leased lines, Frame Relay historically, MPLS, Metro Ethernet and broadband VPNs.</li>
+<li>PPP provides authentication with PAP in clear text or CHAP with hashed challenge-response, plus multilink and compression.</li>
+</ul>
+<h4>22. Network Security and Troubleshooting</h4><ul>
+<li>Port security limits MAC addresses on a port and can shut down, restrict or protect on violation.</li>
+<li>DHCP snooping trusts only authorised ports for DHCP server messages and builds a binding table.</li>
+</ul>
+<h3>Key terms in CS407</h3><dl>
+<dt>VLAN</dt><dd>Logical broadcast domain created on a switch</dd>
+<dt>Trunk</dt><dd>Link carrying multiple VLANs with 802.1Q tags</dd>
+<dt>Native VLAN</dt><dd>VLAN sent untagged on an 802.1Q trunk</dd>
+<dt>Root Bridge</dt><dd>STP reference switch with lowest bridge ID</dd>
+<dt>EtherChannel</dt><dd>Bundle of physical links acting as one logical link</dd>
+<dt>SVI</dt><dd>Switched Virtual Interface, Layer 3 interface for a VLAN</dd>
+<dt>Administrative Distance</dt><dd>Trust ranking of a route source, lower is better</dd>
+<dt>Metric</dt><dd>Cost value a protocol uses to choose best path</dd>
+<dt>LSA</dt><dd>Link State Advertisement flooded by OSPF routers</dd>
+<dt>ABR</dt><dd>Area Border Router connecting OSPF areas</dd>
+<dt>Feasible Successor</dt><dd>EIGRP loop-free backup route</dd>
+<dt>ACL</dt><dd>Access Control List filtering packets by rules</dd>
+<dt>PAT</dt><dd>Port Address Translation sharing one public IP by ports</dd>
+<dt>HSRP</dt><dd>Cisco protocol for redundant default gateway</dd>
+</dl>
+<p>For full revision, download the CS407 handout notes above, then attempt the midterm and final preparation files for their practice MCQs, answer keys and important short questions. These are VU Edu Tech preparation files written from the course topics, not official Virtual University past papers.</p>
+</section>
+<section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS505/">CS505 Virtual Systems and Services</a></li><li><a href="/files/CS505P/">CS505P Files</a></li><li><a href="/files/CS506/">CS506 Web Design and Development</a></li><li><a href="/files/CS507/">CS507 Information System</a></li><li><a href="/files/CS508/">CS508 Modern Programming Languages</a></li><li><a href="/files/CS510/">CS510 Software Requirements and Specifications</a></li></ul></section>
 <p class="back"><a href="/">Back to VU Edu Tech</a></p>
 <footer class="site-foot"><p>VU Edu Tech provides free handouts, past papers and preparation material for Virtual University of Pakistan students, plus Matric and Inter resources for school and college students.</p><p><a href="/about/">About</a> | <a href="/contact/">Contact</a> | <a href="/privacy-policy/">Privacy Policy</a> | <a href="/terms/">Terms</a> | <a href="/disclaimer/">Disclaimer</a> | <a href="/editorial-policy/">Editorial Policy</a> | <a href="/founder/">Founder</a> | <a href="/blog/">Blog</a></p></footer>
 </body>

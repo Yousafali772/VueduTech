@@ -217,7 +217,132 @@
 </ul>
 </section>
 <!-- /vu-prep-files -->
-<section id="prepare"><h2>How to Prepare for CS401P</h2><p>Students often ask how to cover CS401P in limited time. The honest answer is a simple order: understand the topics first, then practise questions, then revise only your weak areas.</p><p>In CS401P, reading alone is not enough. After each topic, close the notes and explain the concept in your own words, then test it against the practice MCQs. Computing subjects reward students who can apply a concept to a new situation, not only those who memorise definitions, so always ask yourself where each idea is used in a real system.</p><p>This is an advanced subject in the programme. Expect questions that combine topics, so revise the course as a connected whole rather than isolated chapters.</p><h3>A simple study plan</h3><ol><li>Divide the course into the midterm half and the final term half before you begin.</li><li>For the coming exam, revise only its half from the handout notes first.</li><li>Use the matching preparation file for MCQs, key terms and short questions.</li><li>Keep a small notebook of formulas, definitions and points you keep forgetting.</li><li>Sleep well before the paper and revise your notebook, not the whole course, on the last day.</li></ol></section><section id="faq" class="faq"><h2>CS401P Preparation Questions</h2><h3>Are these official Virtual University past papers?</h3><p>No. These are preparation files written by VU Edu Tech from the course topics. They contain notes, key terms, practice MCQs with an answer key and important short questions. We label them honestly so you always know what you are downloading.</p><h3>Where can I find more material for CS401P?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p><h3>Are these CS401P files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p></section><section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS205/">CS205 Information Security</a></li><li><a href="/files/CS206/">CS206 Introduction To Network Design And Analysis</a></li><li><a href="/files/CS301/">CS301 Data Structures</a></li><li><a href="/files/CS301P/">CS301P Files</a></li><li><a href="/files/CS302/">CS302 Digital Logic &amp; Design</a></li><li><a href="/files/CS302P/">CS302P Files</a></li></ul></section>
+<section id="prepare"><h2>How to Prepare for CS401P</h2><p>Students often ask how to cover CS401P in limited time. The honest answer is a simple order: understand the topics first, then practise questions, then revise only your weak areas.</p><p>In CS401P, reading alone is not enough. After each topic, close the notes and explain the concept in your own words, then test it against the practice MCQs. Computing subjects reward students who can apply a concept to a new situation, not only those who memorise definitions, so always ask yourself where each idea is used in a real system.</p><p>This is an advanced subject in the programme. Expect questions that combine topics, so revise the course as a connected whole rather than isolated chapters.</p><h3>A simple study plan</h3><ol><li>Divide the course into the midterm half and the final term half before you begin.</li><li>For the coming exam, revise only its half from the handout notes first.</li><li>Use the matching preparation file for MCQs, key terms and short questions.</li><li>Keep a small notebook of formulas, definitions and points you keep forgetting.</li><li>Sleep well before the paper and revise your notebook, not the whole course, on the last day.</li></ol></section><section id="faq" class="faq"><h2>CS401P Preparation Questions</h2><h3>Are these official Virtual University past papers?</h3><p>No. These are preparation files written by VU Edu Tech from the course topics. They contain notes, key terms, practice MCQs with an answer key and important short questions. We label them honestly so you always know what you are downloading.</p><h3>Where can I find more material for CS401P?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p><h3>Are these CS401P files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p></section><section id="course-content-guide">
+<h2>CS401P Assembly Language Programming (Practical): Course Overview and Topics</h2>
+<p>CS401P is the practical lab companion to CS401 Assembly Language Programming, where students write, assemble, link and debug x86 assembly programs. Lab work covers the assembler and debugger tools, registers and memory inspection, arithmetic and logic programs, loops, stack and procedures, string handling and DOS and BIOS interrupt based input and output. It builds hands-on skill in tracing low level code and understanding machine behavior.</p>
+<p>The summary below is taken from the CS401P Complete Handout Notes prepared by VU Edu Tech on this page. Use it to see the shape of the whole course before you download the files, and to check which topics you still cannot explain in your own words.</p>
+<h3>Topics covered in CS401P</h3><ol>
+<li>Lab Setup: Assembler, Linker and Emulator</li>
+<li>Writing and Running a First Program</li>
+<li>Inspecting Registers in the Debugger</li>
+<li>Memory, Segments and Addressing in Practice</li>
+<li>Data Definition Lab</li>
+<li>Data Movement Programs</li>
+<li>Arithmetic Programs</li>
+<li>Logic, Masking and Shifts Lab</li>
+<li>Comparison and Conditional Jumps Lab</li>
+<li>Loops and Arrays Lab</li>
+<li>Stack Operations Lab</li>
+<li>Procedures Lab</li>
+<li>DOS Character and String I/O Lab</li>
+<li>BIOS Video and Keyboard Lab</li>
+<li>String Instructions Lab</li>
+<li>Macros Lab</li>
+<li>Number Conversion Programs</li>
+<li>File Handling Lab</li>
+<li>Debugging and Tracing Lab</li>
+<li>Mini Project: Menu Driven Assembly Program</li>
+</ol>
+<h3>Key ideas in each CS401P topic</h3>
+<h4>1. Lab Setup: Assembler, Linker and Emulator</h4><ul>
+<li>Install and configure the assembler (MASM or NASM) and, where used, the emu8086 emulator.</li>
+<li>The workflow is edit source, assemble to object code, link to executable, then run or debug.</li>
+</ul>
+<h4>2. Writing and Running a First Program</h4><ul>
+<li>A minimal program sets up data and code segments, loads DS, does work and exits with INT 21h AH=4Ch.</li>
+<li>In emu8086, ORG 100h starts a COM style program and RET can return to the emulator.</li>
+</ul>
+<h4>3. Inspecting Registers in the Debugger</h4><ul>
+<li>Single-step instructions and watch AX, BX, CX, DX change after each MOV or arithmetic instruction.</li>
+<li>Observe AH and AL as halves of AX when byte instructions execute.</li>
+</ul>
+<h4>4. Memory, Segments and Addressing in Practice</h4><ul>
+<li>Use the debugger memory window to view data segment bytes and words.</li>
+<li>Verify little-endian storage by defining a word value and inspecting its two bytes.</li>
+</ul>
+<h4>5. Data Definition Lab</h4><ul>
+<li>Define bytes, words and strings with DB and DW and inspect them in memory.</li>
+<li>Use DUP to create arrays and ? for uninitialized buffers.</li>
+</ul>
+<h4>6. Data Movement Programs</h4><ul>
+<li>Swap two variables using a register or XCHG and verify results in memory.</li>
+<li>Copy a block of bytes using a loop with SI and DI pointers.</li>
+</ul>
+<h4>7. Arithmetic Programs</h4><ul>
+<li>Add and subtract bytes and words and observe CF, ZF, SF and OF after each operation.</li>
+<li>Multiply two numbers with MUL and check the double-width result in AX or DX:AX.</li>
+</ul>
+<h4>8. Logic, Masking and Shifts Lab</h4><ul>
+<li>Use AND to mask the low nibble of a byte and OR to set selected bits.</li>
+<li>Use XOR to toggle bits and to clear a register to zero.</li>
+</ul>
+<h4>9. Comparison and Conditional Jumps Lab</h4><ul>
+<li>Compare two numbers with CMP and branch with JE, JA or JG as appropriate.</li>
+<li>Write a program to find the larger of two numbers and store it in memory.</li>
+</ul>
+<h4>10. Loops and Arrays Lab</h4><ul>
+<li>Use LOOP with CX to sum the elements of an array.</li>
+<li>Find the maximum element in an array using a loop and conditional jumps.</li>
+</ul>
+<h4>11. Stack Operations Lab</h4><ul>
+<li>Push several registers and pop them in reverse order, verifying values are restored.</li>
+<li>Reverse a string by pushing its characters and popping them back.</li>
+</ul>
+<h4>12. Procedures Lab</h4><ul>
+<li>Write a near procedure to print a character and call it several times.</li>
+<li>Pass parameters in registers and return a result in AX.</li>
+</ul>
+<h4>13. DOS Character and String I/O Lab</h4><ul>
+<li>Read a character with INT 21h AH=01h and echo it back with AH=02h.</li>
+<li>Print a message with AH=09h using a dollar-terminated string.</li>
+</ul>
+<h4>14. BIOS Video and Keyboard Lab</h4><ul>
+<li>Set video mode and cursor position with INT 10h.</li>
+<li>Write characters with INT 10h AH=0Eh teletype function.</li>
+</ul>
+<h4>15. String Instructions Lab</h4><ul>
+<li>Copy a string with REP MOVSB after setting SI, DI, CX and clearing DF.</li>
+<li>Compare two strings with REPE CMPSB and report equal or not equal.</li>
+</ul>
+<h4>16. Macros Lab</h4><ul>
+<li>Define a macro to print a string and invoke it for several messages.</li>
+<li>Pass parameters to a macro, such as the string label.</li>
+</ul>
+<h4>17. Number Conversion Programs</h4><ul>
+<li>Convert a two-digit ASCII input into a binary number.</li>
+<li>Display a binary number in hexadecimal by masking nibbles and converting each.</li>
+</ul>
+<h4>18. File Handling Lab</h4><ul>
+<li>Create a file with INT 21h AH=3Ch and write text with AH=40h using the returned handle.</li>
+<li>Open an existing file with AH=3Dh, read with AH=3Fh and display its contents.</li>
+</ul>
+<h4>19. Debugging and Tracing Lab</h4><ul>
+<li>Set breakpoints and single-step through a buggy program to find where a register goes wrong.</li>
+<li>Inspect flags after CMP to predict which conditional jump will be taken.</li>
+</ul>
+<h4>20. Mini Project: Menu Driven Assembly Program</h4><ul>
+<li>Combine input, comparison and procedures into a small menu driven program.</li>
+<li>Offer options such as add two numbers, print a string and exit, looping until exit is chosen.</li>
+</ul>
+<h3>Key terms in CS401P</h3><dl>
+<dt>Assembler</dt><dd>Tool translating .asm source into object code.</dd>
+<dt>Linker</dt><dd>Tool combining object files into an executable.</dd>
+<dt>Debugger</dt><dd>Tool to single-step code and inspect registers, flags and memory.</dd>
+<dt>emu8086</dt><dd>Emulator and assembler environment commonly used for 8086 lab work.</dd>
+<dt>Single Step</dt><dd>Executing one instruction at a time in a debugger.</dd>
+<dt>Breakpoint</dt><dd>Marked instruction where the debugger pauses execution.</dd>
+<dt>ORG 100h</dt><dd>Directive setting program start offset for COM style programs.</dd>
+<dt>Register Window</dt><dd>Debugger pane showing current CPU register values.</dd>
+<dt>Memory Dump</dt><dd>Display of raw bytes at a segment:offset address.</dd>
+<dt>Handle</dt><dd>Number returned by DOS identifying an open file.</dd>
+<dt>ASCIIZ</dt><dd>String ending with a zero byte, used for DOS file names.</dd>
+<dt>Buffered Input</dt><dd>DOS AH=0Ah service reading a whole line into a buffer.</dd>
+<dt>Attribute Byte</dt><dd>Second byte of a text screen cell controlling foreground and background color.</dd>
+<dt>Listing File</dt><dd>Assembler output showing source with generated machine code bytes.</dd>
+</dl>
+<p>For full revision, download the CS401P handout notes above, then attempt the midterm and final preparation files for their practice MCQs, answer keys and important short questions. These are VU Edu Tech preparation files written from the course topics, not official Virtual University past papers.</p>
+</section>
+<section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS205/">CS205 Information Security</a></li><li><a href="/files/CS206/">CS206 Introduction To Network Design And Analysis</a></li><li><a href="/files/CS301/">CS301 Data Structures</a></li><li><a href="/files/CS301P/">CS301P Files</a></li><li><a href="/files/CS302/">CS302 Digital Logic &amp; Design</a></li><li><a href="/files/CS302P/">CS302P Files</a></li></ul></section>
 <p class="back"><a href="/">Back to VU Edu Tech</a></p>
 <footer class="site-foot"><p>VU Edu Tech provides free handouts, past papers and preparation material for Virtual University of Pakistan students, plus Matric and Inter resources for school and college students.</p><p><a href="/about/">About</a> | <a href="/contact/">Contact</a> | <a href="/privacy-policy/">Privacy Policy</a> | <a href="/terms/">Terms</a> | <a href="/disclaimer/">Disclaimer</a> | <a href="/editorial-policy/">Editorial Policy</a> | <a href="/founder/">Founder</a> | <a href="/blog/">Blog</a></p></footer>
 </body>

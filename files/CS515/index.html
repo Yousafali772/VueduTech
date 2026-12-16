@@ -47,7 +47,132 @@
 <li><a href="/midterm-revision/">Midterm Revision Hub</a></li>
 </ul>
 </section>
-<section id="prepare"><h2>How to Prepare for CS515 Advanced Database Management System</h2><p>A good preparation routine for CS515 Advanced Database Management System has three stages. Learn the concepts from the notes, check yourself with MCQs, and finish with written practice for short questions.</p><p>Work through CS515 topic by topic and keep a small glossary of technical terms as you go. Most objective questions in computing subjects check whether you can tell similar terms apart, and most short questions ask you to compare, list steps, or give an example. Writing one example of your own for every major concept is the fastest way to fix it in memory.</p><p>This is a graduate level subject, so expect analytical questions that ask you to evaluate, compare and justify, not only to define.</p><h3>A simple study plan</h3><ol><li>Read the handout notes topic by topic and underline key terms and definitions.</li><li>Attempt the 30 practice MCQs in the preparation file without checking the key.</li><li>Mark every wrong answer, revisit that topic in the notes, and note the correct concept.</li><li>Write short answers to the important questions by hand, in your own words.</li><li>In the final two days, revise only your marked weak topics and key definitions.</li></ol></section><section id="faq" class="faq"><h2>CS515 Preparation Questions</h2><h3>Are these official Virtual University past papers?</h3><p>No. These are preparation files written by VU Edu Tech from the course topics. They contain notes, key terms, practice MCQs with an answer key and important short questions. We label them honestly so you always know what you are downloading.</p><h3>How should I revise CS515 in the last week?</h3><p>Stop reading new material and switch to testing yourself. Attempt the practice MCQs, revise the topics you get wrong, and read your key terms and definitions daily. Written practice for short questions matters as much as MCQ practice.</p><h3>Where can I find more material for CS515?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p></section><section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS314/">CS314 Introduction to Cellular Networks</a></li><li><a href="/files/CS315/">CS315 Files</a></li><li><a href="/files/CS401/">CS401 Assembly Language Programming</a></li><li><a href="/files/CS401P/">CS401P Files</a></li><li><a href="/files/CS402/">CS402 Theory of Automata</a></li><li><a href="/files/CS403/">CS403 Database Management System</a></li></ul></section>
+<section id="prepare"><h2>How to Prepare for CS515 Advanced Database Management System</h2><p>A good preparation routine for CS515 Advanced Database Management System has three stages. Learn the concepts from the notes, check yourself with MCQs, and finish with written practice for short questions.</p><p>Work through CS515 topic by topic and keep a small glossary of technical terms as you go. Most objective questions in computing subjects check whether you can tell similar terms apart, and most short questions ask you to compare, list steps, or give an example. Writing one example of your own for every major concept is the fastest way to fix it in memory.</p><p>This is a graduate level subject, so expect analytical questions that ask you to evaluate, compare and justify, not only to define.</p><h3>A simple study plan</h3><ol><li>Read the handout notes topic by topic and underline key terms and definitions.</li><li>Attempt the 30 practice MCQs in the preparation file without checking the key.</li><li>Mark every wrong answer, revisit that topic in the notes, and note the correct concept.</li><li>Write short answers to the important questions by hand, in your own words.</li><li>In the final two days, revise only your marked weak topics and key definitions.</li></ol></section><section id="faq" class="faq"><h2>CS515 Preparation Questions</h2><h3>Are these official Virtual University past papers?</h3><p>No. These are preparation files written by VU Edu Tech from the course topics. They contain notes, key terms, practice MCQs with an answer key and important short questions. We label them honestly so you always know what you are downloading.</p><h3>How should I revise CS515 in the last week?</h3><p>Stop reading new material and switch to testing yourself. Attempt the practice MCQs, revise the topics you get wrong, and read your key terms and definitions daily. Written practice for short questions matters as much as MCQ practice.</p><h3>Where can I find more material for CS515?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p></section><section id="course-content-guide">
+<h2>CS515 Advanced Database Management System: Course Overview and Topics</h2>
+<p>This course goes beyond basic SQL into transaction processing, concurrency control, recovery, query optimisation, distributed and parallel databases, and NoSQL systems. Students learn how DBMS engines guarantee ACID properties, use indexes and execution plans, and scale data across machines. It prepares computer science students for database administration, backend engineering and data platform roles.</p>
+<p>The summary below is taken from the CS515 Complete Handout Notes prepared by VU Edu Tech on this page. Use it to see the shape of the whole course before you download the files, and to check which topics you still cannot explain in your own words.</p>
+<h3>Topics covered in CS515</h3><ol>
+<li>DBMS Architecture and Storage</li>
+<li>Indexing B+ Trees and Hashing</li>
+<li>Relational Algebra and SQL Advanced</li>
+<li>Query Processing and Optimisation</li>
+<li>Transactions and ACID</li>
+<li>Concurrency Control Locking</li>
+<li>Timestamp, MVCC and Isolation Levels</li>
+<li>Recovery and Logging</li>
+<li>Database Design Normalisation Advanced</li>
+<li>Integrity, Triggers and Stored Procedures</li>
+<li>Distributed Databases</li>
+<li>Replication and Consistency Models</li>
+<li>Parallel Databases and Partitioning</li>
+<li>NoSQL Data Models</li>
+<li>Object, XML and Semi-Structured Data</li>
+<li>Data Warehousing and OLAP in DBMS</li>
+<li>Database Security and Administration</li>
+<li>Performance Tuning</li>
+<li>Temporal, Spatial and Multimedia Databases</li>
+<li>NewSQL and Modern Trends</li>
+</ol>
+<h3>Key ideas in each CS515 topic</h3>
+<h4>1. DBMS Architecture and Storage</h4><ul>
+<li>Layers: query processor, transaction manager, buffer manager, file/access methods and disk manager.</li>
+<li>Data stored in pages/blocks; buffer pool caches pages in memory using replacement such as LRU or clock.</li>
+</ul>
+<h4>2. Indexing B+ Trees and Hashing</h4><ul>
+<li>B+ tree is balanced, keeps data in leaves linked for range scans, internal nodes guide search.</li>
+<li>Fanout is high so tree height is small; search, insert and delete are O(log n).</li>
+</ul>
+<h4>3. Relational Algebra and SQL Advanced</h4><ul>
+<li>Selection, projection, join, union, difference, intersection and division are core algebra operators.</li>
+<li>Outer joins keep unmatched rows with NULLs; semi-join returns matching left rows once.</li>
+</ul>
+<h4>4. Query Processing and Optimisation</h4><ul>
+<li>Parser to algebra tree, optimiser chooses plan using statistics and cost model, executor runs operators.</li>
+<li>Selection pushdown, projection pushdown and join ordering reduce intermediate size.</li>
+</ul>
+<h4>5. Transactions and ACID</h4><ul>
+<li>Transaction is logical unit of work; ACID: atomicity, consistency, isolation, durability.</li>
+<li>States: active, partially committed, committed, failed, aborted.</li>
+</ul>
+<h4>6. Concurrency Control Locking</h4><ul>
+<li>Shared lock for reading, exclusive lock for writing; two-phase locking grows then shrinks locks.</li>
+<li>Strict 2PL holds exclusive locks till commit, preventing cascading aborts.</li>
+</ul>
+<h4>7. Timestamp, MVCC and Isolation Levels</h4><ul>
+<li>Timestamp ordering assigns timestamps and rejects operations violating order, restarting transaction.</li>
+<li>MVCC keeps multiple versions so readers do not block writers and see snapshot as of start.</li>
+</ul>
+<h4>8. Recovery and Logging</h4><ul>
+<li>Write-ahead logging: log record reaches stable storage before data page change is flushed.</li>
+<li>ARIES recovery uses analysis, redo and undo phases with checkpoints.</li>
+</ul>
+<h4>9. Database Design Normalisation Advanced</h4><ul>
+<li>Functional dependency X -&gt; Y means X determines Y; candidate keys minimally determine all attributes.</li>
+<li>1NF atomic values, 2NF no partial dependency, 3NF no transitive dependency, BCNF every determinant is candidate key.</li>
+</ul>
+<h4>10. Integrity, Triggers and Stored Procedures</h4><ul>
+<li>Constraints: primary key, foreign key, unique, check, not null enforce integrity declaratively.</li>
+<li>Referential actions on delete/update: cascade, set null, set default, restrict/no action.</li>
+</ul>
+<h4>11. Distributed Databases</h4><ul>
+<li>Data distributed by fragmentation (horizontal rows, vertical columns) and replication across sites.</li>
+<li>Transparency goals: location, fragmentation and replication transparency for users.</li>
+</ul>
+<h4>12. Replication and Consistency Models</h4><ul>
+<li>Synchronous replication waits for replicas, strong consistency but slower; asynchronous is faster with lag.</li>
+<li>CAP theorem: under partition, choose consistency or availability, cannot guarantee both.</li>
+</ul>
+<h4>13. Parallel Databases and Partitioning</h4><ul>
+<li>Partitioning/sharding splits table by key range, hash or list across nodes for scale.</li>
+<li>Parallel query executes operators across nodes; data skew causes hot partitions and slow nodes.</li>
+</ul>
+<h4>14. NoSQL Data Models</h4><ul>
+<li>Key-value stores simple fast lookup; document stores JSON-like nested records; wide-column stores sparse columns; graph stores nodes/edges.</li>
+<li>BASE: basically available, soft state, eventual consistency contrasts ACID focus.</li>
+</ul>
+<h4>15. Object, XML and Semi-Structured Data</h4><ul>
+<li>Object-relational features: user defined types, nested tables, methods and inheritance.</li>
+<li>JSON in relational DBMS with JSONB and GIN index combines document flexibility with SQL.</li>
+</ul>
+<h4>16. Data Warehousing and OLAP in DBMS</h4><ul>
+<li>Warehouse separates analytical workload from OLTP to avoid slowing transactions.</li>
+<li>Star schema, bitmap indexes and materialised views speed aggregation queries.</li>
+</ul>
+<h4>17. Database Security and Administration</h4><ul>
+<li>Authentication verifies identity; authorisation grants privileges with GRANT/REVOKE and roles.</li>
+<li>Row level security and views restrict visible data; encryption at rest and in transit protects data.</li>
+</ul>
+<h4>18. Performance Tuning</h4><ul>
+<li>Tune by measuring: slow query log, execution plan, index usage, wait events and buffer hit ratio.</li>
+<li>Add index for frequent filter/join/order columns; too many indexes slow writes.</li>
+</ul>
+<h4>19. Temporal, Spatial and Multimedia Databases</h4><ul>
+<li>Temporal databases store valid time and transaction time for history and audit queries.</li>
+<li>Spatial indexes such as R-tree support range and nearest neighbour geographic queries.</li>
+</ul>
+<h4>20. NewSQL and Modern Trends</h4><ul>
+<li>NewSQL aims ACID transactions with horizontal scale of NoSQL using distributed consensus.</li>
+<li>Consensus protocols Paxos/Raft elect leader and replicate log for fault tolerance.</li>
+</ul>
+<h3>Key terms in CS515</h3><dl>
+<dt>ACID</dt><dd>Atomicity consistency isolation durability of transactions.</dd>
+<dt>B+ tree</dt><dd>Balanced index tree with data in linked leaves for range scans.</dd>
+<dt>Buffer pool</dt><dd>Memory cache of database pages managed by DBMS.</dd>
+<dt>Serializability</dt><dd>Interleaved execution equivalent to some serial order.</dd>
+<dt>Two-phase locking</dt><dd>Locking protocol with growing then shrinking phase.</dd>
+<dt>Deadlock</dt><dd>Cyclic waiting of transactions for each others locks.</dd>
+<dt>MVCC</dt><dd>Multiversion concurrency control keeping row versions for snapshot reads.</dd>
+<dt>WAL</dt><dd>Write-ahead logging before data page flush for recovery.</dd>
+<dt>ARIES</dt><dd>Recovery algorithm with analysis redo and undo phases.</dd>
+<dt>BCNF</dt><dd>Normal form where every determinant is a candidate key.</dd>
+<dt>Fragmentation</dt><dd>Splitting relation into pieces stored at different sites.</dd>
+<dt>Two-phase commit</dt><dd>Protocol for atomic commit across distributed participants.</dd>
+<dt>CAP theorem</dt><dd>Under partition choose consistency or availability.</dd>
+<dt>Sharding</dt><dd>Partitioning data across nodes by key for scale.</dd>
+</dl>
+<p>For full revision, download the CS515 handout notes above, then attempt the midterm and final preparation files for their practice MCQs, answer keys and important short questions. These are VU Edu Tech preparation files written from the course topics, not official Virtual University past papers.</p>
+</section>
+<section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS314/">CS314 Introduction to Cellular Networks</a></li><li><a href="/files/CS315/">CS315 Files</a></li><li><a href="/files/CS401/">CS401 Assembly Language Programming</a></li><li><a href="/files/CS401P/">CS401P Files</a></li><li><a href="/files/CS402/">CS402 Theory of Automata</a></li><li><a href="/files/CS403/">CS403 Database Management System</a></li></ul></section>
 <p class="back"><a href="/">Back to VU Edu Tech</a></p>
 <footer class="site-foot"><p>VU Edu Tech provides free handouts, past papers and preparation material for Virtual University of Pakistan students, plus Matric and Inter resources for school and college students.</p><p><a href="/about/">About</a> | <a href="/contact/">Contact</a> | <a href="/privacy-policy/">Privacy Policy</a> | <a href="/terms/">Terms</a> | <a href="/disclaimer/">Disclaimer</a> | <a href="/editorial-policy/">Editorial Policy</a> | <a href="/founder/">Founder</a> | <a href="/blog/">Blog</a></p></footer>
 </body>

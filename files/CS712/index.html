@@ -80,7 +80,132 @@
 </ul>
 </section>
 <!-- /vu-prep-files -->
-<section id="prepare"><h2>How to Prepare for CS712</h2><p>The students who score well in CS712 usually revise in short daily sessions and test themselves often. The files on this page are arranged to support exactly that routine.</p><p>Work through CS712 topic by topic and keep a small glossary of technical terms as you go. Most objective questions in computing subjects check whether you can tell similar terms apart, and most short questions ask you to compare, list steps, or give an example. Writing one example of your own for every major concept is the fastest way to fix it in memory.</p><p>This is a graduate level subject, so expect analytical questions that ask you to evaluate, compare and justify, not only to define.</p><h3>A simple study plan</h3><ol><li>Read the handout notes topic by topic and underline key terms and definitions.</li><li>Attempt the 30 practice MCQs in the preparation file without checking the key.</li><li>Mark every wrong answer, revisit that topic in the notes, and note the correct concept.</li><li>Write short answers to the important questions by hand, in your own words.</li><li>In the final two days, revise only your marked weak topics and key definitions.</li></ol></section><section id="faq" class="faq"><h2>CS712 Preparation Questions</h2><h3>Where can I find more material for CS712?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p><h3>Are these official Virtual University past papers?</h3><p>No. These are preparation files written by VU Edu Tech from the course topics. They contain notes, key terms, practice MCQs with an answer key and important short questions. We label them honestly so you always know what you are downloading.</p><h3>Are these CS712 files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p></section><section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS721/">CS721 Network Performance Evaluation</a></li><li><a href="/files/CS723/">CS723 Files</a></li><li><a href="/files/CS724/">CS724 Software Process Improvement</a></li><li><a href="/files/CS725/">CS725 Data Mining</a></li><li><a href="/files/CS726/">CS726 Information Retrieval Techniques</a></li><li><a href="/files/CS001/">CS001 Computer Proficiency License</a></li></ul></section>
+<section id="prepare"><h2>How to Prepare for CS712</h2><p>The students who score well in CS712 usually revise in short daily sessions and test themselves often. The files on this page are arranged to support exactly that routine.</p><p>Work through CS712 topic by topic and keep a small glossary of technical terms as you go. Most objective questions in computing subjects check whether you can tell similar terms apart, and most short questions ask you to compare, list steps, or give an example. Writing one example of your own for every major concept is the fastest way to fix it in memory.</p><p>This is a graduate level subject, so expect analytical questions that ask you to evaluate, compare and justify, not only to define.</p><h3>A simple study plan</h3><ol><li>Read the handout notes topic by topic and underline key terms and definitions.</li><li>Attempt the 30 practice MCQs in the preparation file without checking the key.</li><li>Mark every wrong answer, revisit that topic in the notes, and note the correct concept.</li><li>Write short answers to the important questions by hand, in your own words.</li><li>In the final two days, revise only your marked weak topics and key definitions.</li></ol></section><section id="faq" class="faq"><h2>CS712 Preparation Questions</h2><h3>Where can I find more material for CS712?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p><h3>Are these official Virtual University past papers?</h3><p>No. These are preparation files written by VU Edu Tech from the course topics. They contain notes, key terms, practice MCQs with an answer key and important short questions. We label them honestly so you always know what you are downloading.</p><h3>Are these CS712 files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p></section><section id="course-content-guide">
+<h2>CS712 Distributed DBMS: Course Overview and Topics</h2>
+<p>This advanced database course studies databases stored across multiple networked sites while appearing as one logical database. It covers fragmentation, allocation, replication, distributed query processing, transaction management, concurrency control and recovery. Later topics include heterogeneous systems, parallel databases, warehousing and cloud NoSQL consistency models. It builds on an earlier database management systems course for graduate computer science students.</p>
+<p>The summary below is taken from the CS712 Complete Handout Notes prepared by VU Edu Tech on this page. Use it to see the shape of the whole course before you download the files, and to check which topics you still cannot explain in your own words.</p>
+<h3>Topics covered in CS712</h3><ol>
+<li>Introduction to Distributed Databases</li>
+<li>Distributed DBMS Architecture</li>
+<li>Data Fragmentation</li>
+<li>Data Allocation and Replication</li>
+<li>Distributed Database Design</li>
+<li>Distributed Query Processing</li>
+<li>Query Optimisation and Joins</li>
+<li>Distributed Transaction Management</li>
+<li>Concurrency Control</li>
+<li>Deadlock Handling</li>
+<li>Recovery and Commit Protocols</li>
+<li>Distributed Security and Integrity</li>
+<li>Heterogeneous and Multidatabase Systems</li>
+<li>Parallel Database Systems</li>
+<li>Object and Object-Relational Distribution</li>
+<li>Data Warehousing and OLAP</li>
+<li>Replication Consistency Models</li>
+<li>Cloud and NoSQL Distributed Data</li>
+<li>Distributed Catalog and Transparency</li>
+<li>Performance, Reliability and Case Studies</li>
+</ol>
+<h3>Key ideas in each CS712 topic</h3>
+<h4>1. Introduction to Distributed Databases</h4><ul>
+<li>A distributed database is logically one database stored across multiple sites connected by a network.</li>
+<li>Distribution transparency hides location, fragmentation and replication from users.</li>
+</ul>
+<h4>2. Distributed DBMS Architecture</h4><ul>
+<li>Each site has local DBMS, local database and communication software.</li>
+<li>Global schema describes whole database; local schemas describe site data.</li>
+</ul>
+<h4>3. Data Fragmentation</h4><ul>
+<li>Horizontal fragmentation divides relation by rows using selection predicates.</li>
+<li>Vertical fragmentation divides by columns, usually repeating primary key in each fragment.</li>
+</ul>
+<h4>4. Data Allocation and Replication</h4><ul>
+<li>Allocation decides which sites store each fragment.</li>
+<li>Replication stores copies of data at multiple sites for availability and read speed.</li>
+</ul>
+<h4>5. Distributed Database Design</h4><ul>
+<li>Top-down design starts from global schema then fragments and allocates.</li>
+<li>Bottom-up design integrates existing local databases into global view.</li>
+</ul>
+<h4>6. Distributed Query Processing</h4><ul>
+<li>Query processing phases include decomposition, localisation, global optimisation and local execution.</li>
+<li>Decomposition rewrites global query into algebraic operations on global relations.</li>
+</ul>
+<h4>7. Query Optimisation and Joins</h4><ul>
+<li>Semijoin reduces data transfer by sending only joining values first.</li>
+<li>Join strategies include ship whole relation, ship smaller relation and semijoin.</li>
+</ul>
+<h4>8. Distributed Transaction Management</h4><ul>
+<li>A distributed transaction accesses data at more than one site.</li>
+<li>ACID properties must hold globally: atomicity, consistency, isolation, durability.</li>
+</ul>
+<h4>9. Concurrency Control</h4><ul>
+<li>Locking uses shared locks for reading and exclusive locks for writing.</li>
+<li>Two-phase locking acquires locks in growing phase and releases in shrinking phase.</li>
+</ul>
+<h4>10. Deadlock Handling</h4><ul>
+<li>Deadlock occurs when transactions wait cyclically for each other locks.</li>
+<li>Wait-for graph cycles indicate deadlock in distributed systems.</li>
+</ul>
+<h4>11. Recovery and Commit Protocols</h4><ul>
+<li>Two-phase commit has voting phase then decision phase by coordinator.</li>
+<li>In 2PC, participants vote yes or no; coordinator decides commit or abort.</li>
+</ul>
+<h4>12. Distributed Security and Integrity</h4><ul>
+<li>Authentication verifies identity; authorisation controls access rights.</li>
+<li>Views and access control lists restrict data visible to users.</li>
+</ul>
+<h4>13. Heterogeneous and Multidatabase Systems</h4><ul>
+<li>Heterogeneous systems differ in data model, query language or DBMS product.</li>
+<li>Multidatabase system integrates autonomous existing databases.</li>
+</ul>
+<h4>14. Parallel Database Systems</h4><ul>
+<li>Parallel databases use multiple processors and disks at one site for speed.</li>
+<li>Partitioning methods include round-robin, hash and range partitioning.</li>
+</ul>
+<h4>15. Object and Object-Relational Distribution</h4><ul>
+<li>Object databases store complex objects with identity and methods.</li>
+<li>Distributed object systems use object request brokers such as CORBA historically.</li>
+</ul>
+<h4>16. Data Warehousing and OLAP</h4><ul>
+<li>Data warehouse integrates historical data from operational sources for analysis.</li>
+<li>ETL extracts, transforms and loads data into warehouse.</li>
+</ul>
+<h4>17. Replication Consistency Models</h4><ul>
+<li>Strong consistency means all replicas appear as one copy.</li>
+<li>Eventual consistency allows temporary divergence, converging later.</li>
+</ul>
+<h4>18. Cloud and NoSQL Distributed Data</h4><ul>
+<li>NoSQL systems include key-value, document, column-family and graph stores.</li>
+<li>Sharding partitions data across nodes by key range or hash.</li>
+</ul>
+<h4>19. Distributed Catalog and Transparency</h4><ul>
+<li>Catalog stores global schema, fragment definitions and site locations.</li>
+<li>Location transparency means users need not know where data is stored.</li>
+</ul>
+<h4>20. Performance, Reliability and Case Studies</h4><ul>
+<li>Availability improves with replication but updates become costlier.</li>
+<li>Mean time to failure and recovery time affect reliability design.</li>
+</ul>
+<h3>Key terms in CS712</h3><dl>
+<dt>Distributed database</dt><dd>Logically single database stored across networked sites.</dd>
+<dt>Fragmentation</dt><dd>Dividing relation into horizontal or vertical parts.</dd>
+<dt>Horizontal fragmentation</dt><dd>Splitting relation by rows.</dd>
+<dt>Vertical fragmentation</dt><dd>Splitting relation by columns.</dd>
+<dt>Replication</dt><dd>Storing copies of data at multiple sites.</dd>
+<dt>Allocation</dt><dd>Deciding sites for fragments.</dd>
+<dt>Semijoin</dt><dd>Join reduction sending only joining values first.</dd>
+<dt>Two-phase locking</dt><dd>Locking protocol with growing and shrinking phases.</dd>
+<dt>Two-phase commit</dt><dd>Atomic commit protocol with voting and decision phases.</dd>
+<dt>Deadlock</dt><dd>Cyclic waiting among transactions.</dd>
+<dt>Local autonomy</dt><dd>Site control over its local data and operations.</dd>
+<dt>Transparency</dt><dd>Hiding distribution details from users.</dd>
+<dt>Quorum</dt><dd>Minimum votes needed for read or write.</dd>
+<dt>CAP theorem</dt><dd>Partition forces choice between consistency and availability.</dd>
+</dl>
+<p>For full revision, download the CS712 handout notes above, then attempt the midterm and final preparation files for their practice MCQs, answer keys and important short questions. These are VU Edu Tech preparation files written from the course topics, not official Virtual University past papers.</p>
+</section>
+<section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS721/">CS721 Network Performance Evaluation</a></li><li><a href="/files/CS723/">CS723 Files</a></li><li><a href="/files/CS724/">CS724 Software Process Improvement</a></li><li><a href="/files/CS725/">CS725 Data Mining</a></li><li><a href="/files/CS726/">CS726 Information Retrieval Techniques</a></li><li><a href="/files/CS001/">CS001 Computer Proficiency License</a></li></ul></section>
 <p class="back"><a href="/">Back to VU Edu Tech</a></p>
 <footer class="site-foot"><p>VU Edu Tech provides free handouts, past papers and preparation material for Virtual University of Pakistan students, plus Matric and Inter resources for school and college students.</p><p><a href="/about/">About</a> | <a href="/contact/">Contact</a> | <a href="/privacy-policy/">Privacy Policy</a> | <a href="/terms/">Terms</a> | <a href="/disclaimer/">Disclaimer</a> | <a href="/editorial-policy/">Editorial Policy</a> | <a href="/founder/">Founder</a> | <a href="/blog/">Blog</a></p></footer>
 </body>

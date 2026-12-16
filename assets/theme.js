@@ -414,7 +414,7 @@
         '<ul style="margin-top:11px">' + QUIZ.slice(0, 3).map(function(item){
           return '<li>' + item.q + '<br /><span class="answer">Correct answer: ' + 'ABCD'[item.ans] + '. ' + item.opts[item.ans] + '</span></li>';
         }).join('') + '</ul>' +
-        '<div class="related-links"><a href="#mcqs">Practice All 10 MCQs</a><a href="https://youtu.be/5hFuJ9LujFI">STA301 MCQs Video</a></div></div>';
+        '<div class="related-links"><a href="/mcq-practice/">Practice MCQ Tests</a><a href="https://youtu.be/5hFuJ9LujFI">STA301 MCQs Video</a></div></div>';
     }
     var fileText, fileLinks;
     if(course[2]){
@@ -442,7 +442,7 @@
         '<p>Verified video from the VU Edu Tech YouTube channel for this subject.</p>' +
         '<div class="related-links">' + videos.map(function(v){
           return '<a href="' + v[1] + '">' + v[0] + '</a>';
-        }).join('') + '<a href="#videos">All Videos</a></div></div>';
+        }).join('') + '<a href="/videos/">All Videos</a></div></div>';
     }
     document.getElementById('demoPanel').innerHTML = boxes;
   }

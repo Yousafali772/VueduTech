@@ -47,7 +47,132 @@
 <li><a href="/midterm-revision/">Midterm Revision Hub</a></li>
 </ul>
 </section>
-<section id="prepare"><h2>How to Prepare for CS704 Advance Computer Architecture II</h2><p>Students often ask how to cover CS704 Advance Computer Architecture II in limited time. The honest answer is a simple order: understand the topics first, then practise questions, then revise only your weak areas.</p><p>In CS704, reading alone is not enough. After each topic, close the notes and explain the concept in your own words, then test it against the practice MCQs. Computing subjects reward students who can apply a concept to a new situation, not only those who memorise definitions, so always ask yourself where each idea is used in a real system.</p><p>This is a graduate level subject, so expect analytical questions that ask you to evaluate, compare and justify, not only to define.</p><h3>A simple study plan</h3><ol><li>Divide the course into the midterm half and the final term half before you begin.</li><li>For the coming exam, revise only its half from the handout notes first.</li><li>Use the matching preparation file for MCQs, key terms and short questions.</li><li>Keep a small notebook of formulas, definitions and points you keep forgetting.</li><li>Sleep well before the paper and revise your notebook, not the whole course, on the last day.</li></ol></section><section id="faq" class="faq"><h2>CS704 Preparation Questions</h2><h3>Which file should I use for the midterm and which for the final term?</h3><p>Use the midterm preparation file for the first half of the course before your midterm exam, and the final term preparation file for the second half before the final exam. The handout notes file covers the complete course and is useful in both terms.</p><h3>Are these CS704 files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p><h3>How should I revise CS704 in the last week?</h3><p>Stop reading new material and switch to testing yourself. Attempt the practice MCQs, revise the topics you get wrong, and read your key terms and definitions daily. Written practice for short questions matters as much as MCQ practice.</p></section><section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS403P/">CS403P Files</a></li><li><a href="/files/CS405/">CS405 Database Programming using Oracle</a></li><li><a href="/files/CS406/">CS406 Files</a></li><li><a href="/files/CS407/">CS407 Routing and Switching</a></li><li><a href="/files/CS408/">CS408 Human-Computer Interaction</a></li><li><a href="/files/CS409/">CS409 Introduction to Database Administration</a></li></ul></section>
+<section id="prepare"><h2>How to Prepare for CS704 Advance Computer Architecture II</h2><p>Students often ask how to cover CS704 Advance Computer Architecture II in limited time. The honest answer is a simple order: understand the topics first, then practise questions, then revise only your weak areas.</p><p>In CS704, reading alone is not enough. After each topic, close the notes and explain the concept in your own words, then test it against the practice MCQs. Computing subjects reward students who can apply a concept to a new situation, not only those who memorise definitions, so always ask yourself where each idea is used in a real system.</p><p>This is a graduate level subject, so expect analytical questions that ask you to evaluate, compare and justify, not only to define.</p><h3>A simple study plan</h3><ol><li>Divide the course into the midterm half and the final term half before you begin.</li><li>For the coming exam, revise only its half from the handout notes first.</li><li>Use the matching preparation file for MCQs, key terms and short questions.</li><li>Keep a small notebook of formulas, definitions and points you keep forgetting.</li><li>Sleep well before the paper and revise your notebook, not the whole course, on the last day.</li></ol></section><section id="faq" class="faq"><h2>CS704 Preparation Questions</h2><h3>Which file should I use for the midterm and which for the final term?</h3><p>Use the midterm preparation file for the first half of the course before your midterm exam, and the final term preparation file for the second half before the final exam. The handout notes file covers the complete course and is useful in both terms.</p><h3>Are these CS704 files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p><h3>How should I revise CS704 in the last week?</h3><p>Stop reading new material and switch to testing yourself. Attempt the practice MCQs, revise the topics you get wrong, and read your key terms and definitions daily. Written practice for short questions matters as much as MCQ practice.</p></section><section id="course-content-guide">
+<h2>CS704 Advance Computer Architecture II: Course Overview and Topics</h2>
+<p>CS704 is a graduate computer architecture course building on basic organisation and design. The first half covers performance, pipelining, hazards, branch prediction and instruction-level parallelism including superscalar and VLIW designs. The second half covers memory hierarchy, caches, virtual memory, multiprocessors, coherence, interconnects and accelerators. It is taken by MS computer science students.</p>
+<p>The summary below is taken from the CS704 Complete Handout Notes prepared by VU Edu Tech on this page. Use it to see the shape of the whole course before you download the files, and to check which topics you still cannot explain in your own words.</p>
+<h3>Topics covered in CS704</h3><ol>
+<li>Performance Measurement and Benchmarks</li>
+<li>Instruction Set Architecture Review</li>
+<li>Pipelining Basics</li>
+<li>Pipeline Hazards</li>
+<li>Forwarding and Hazard Resolution</li>
+<li>Branch Prediction</li>
+<li>Instruction-Level Parallelism</li>
+<li>Superscalar and Out-of-Order Execution</li>
+<li>VLIW and EPIC Architectures</li>
+<li>Memory Hierarchy and Cache Basics</li>
+<li>Cache Organisation and Mapping</li>
+<li>Cache Misses and Replacement</li>
+<li>Virtual Memory and TLB</li>
+<li>Multiprocessors and Shared Memory</li>
+<li>Cache Coherence</li>
+<li>Synchronisation and Memory Consistency</li>
+<li>Interconnection Networks</li>
+<li>Vector, SIMD and GPU Architecture</li>
+<li>Storage, I/O and Reliability</li>
+<li>Power, Energy and Future Architectures</li>
+</ol>
+<h3>Key ideas in each CS704 topic</h3>
+<h4>1. Performance Measurement and Benchmarks</h4><ul>
+<li>CPU time = instruction count x CPI x clock cycle time.</li>
+<li>CPI is average cycles per instruction; IPC is its reciprocal.</li>
+</ul>
+<h4>2. Instruction Set Architecture Review</h4><ul>
+<li>ISA defines instructions, registers, addressing modes and data types visible to software.</li>
+<li>RISC designs use simple fixed-length instructions and load-store architecture.</li>
+</ul>
+<h4>3. Pipelining Basics</h4><ul>
+<li>Pipelining overlaps instruction stages: fetch, decode, execute, memory, writeback.</li>
+<li>Ideal speedup approaches number of stages for long instruction streams.</li>
+</ul>
+<h4>4. Pipeline Hazards</h4><ul>
+<li>Structural hazards arise from resource conflicts, solved by separate memories or stalls.</li>
+<li>Data hazards occur when an instruction needs a result not yet written.</li>
+</ul>
+<h4>5. Forwarding and Hazard Resolution</h4><ul>
+<li>Forwarding (bypassing) sends results directly from later stages to earlier ones.</li>
+<li>Load-use hazard still needs a one-cycle stall even with forwarding.</li>
+</ul>
+<h4>6. Branch Prediction</h4><ul>
+<li>Static prediction uses fixed rules such as predict not taken or backward taken.</li>
+<li>Dynamic predictors use history tables: 1-bit, 2-bit saturating counters, correlating predictors.</li>
+</ul>
+<h4>7. Instruction-Level Parallelism</h4><ul>
+<li>ILP is the amount of parallelism among instructions in a program.</li>
+<li>Data dependencies (RAW, WAR, WAW) limit ILP; true dependence is RAW.</li>
+</ul>
+<h4>8. Superscalar and Out-of-Order Execution</h4><ul>
+<li>Superscalar processors issue multiple instructions per cycle.</li>
+<li>Out-of-order execution issues ready instructions regardless of program order.</li>
+</ul>
+<h4>9. VLIW and EPIC Architectures</h4><ul>
+<li>VLIW packs several operations into one very long instruction word.</li>
+<li>Compiler schedules operations statically, simplifying hardware.</li>
+</ul>
+<h4>10. Memory Hierarchy and Cache Basics</h4><ul>
+<li>Locality of reference: temporal (reuse soon) and spatial (nearby addresses).</li>
+<li>Cache hit time is fast; miss penalty is the extra cost to fetch from lower level.</li>
+</ul>
+<h4>11. Cache Organisation and Mapping</h4><ul>
+<li>Direct-mapped cache: each block maps to exactly one line.</li>
+<li>Set-associative cache: block maps to a set, any way within the set.</li>
+</ul>
+<h4>12. Cache Misses and Replacement</h4><ul>
+<li>Compulsory, capacity and conflict misses are the three Cs.</li>
+<li>LRU replacement evicts least recently used block; approximations are common.</li>
+</ul>
+<h4>13. Virtual Memory and TLB</h4><ul>
+<li>Virtual memory gives each process a large private address space.</li>
+<li>Page tables map virtual pages to physical frames; page faults load from disk.</li>
+</ul>
+<h4>14. Multiprocessors and Shared Memory</h4><ul>
+<li>Multicore chips place several cores sharing caches and memory.</li>
+<li>Shared-memory systems communicate through loads and stores.</li>
+</ul>
+<h4>15. Cache Coherence</h4><ul>
+<li>Coherence ensures all cores see a consistent value for each address.</li>
+<li>Snooping protocols watch bus transactions; directory protocols track sharers.</li>
+</ul>
+<h4>16. Synchronisation and Memory Consistency</h4><ul>
+<li>Locks, barriers and atomic operations coordinate threads.</li>
+<li>Test-and-set and compare-and-swap are hardware atomic primitives.</li>
+</ul>
+<h4>17. Interconnection Networks</h4><ul>
+<li>Buses are simple but limited bandwidth; crossbars are fast but costly.</li>
+<li>Mesh and torus networks are common on-chip and in clusters.</li>
+</ul>
+<h4>18. Vector, SIMD and GPU Architecture</h4><ul>
+<li>SIMD applies one instruction to many data elements, as in AVX.</li>
+<li>Vector processors operate on long vectors with chaining and masking.</li>
+</ul>
+<h4>19. Storage, I/O and Reliability</h4><ul>
+<li>RAID levels trade capacity, performance and redundancy; RAID 1 mirrors, RAID 5 uses parity.</li>
+<li>SSD has no seek time but has write endurance and wear levelling.</li>
+</ul>
+<h4>20. Power, Energy and Future Architectures</h4><ul>
+<li>Dynamic power is proportional to capacitance x voltage squared x frequency.</li>
+<li>DVFS lowers voltage and frequency to save energy.</li>
+</ul>
+<h3>Key terms in CS704</h3><dl>
+<dt>CPI</dt><dd>Average clock cycles per instruction.</dd>
+<dt>Amdahl law</dt><dd>Speedup limited by the serial fraction of a program.</dd>
+<dt>Pipeline hazard</dt><dd>Condition preventing next instruction executing on schedule.</dd>
+<dt>Forwarding</dt><dd>Sending a result directly to a dependent instruction.</dd>
+<dt>Branch prediction</dt><dd>Guessing branch outcome to keep pipeline full.</dd>
+<dt>ILP</dt><dd>Instruction-level parallelism within a program.</dd>
+<dt>Superscalar</dt><dd>Issuing multiple instructions per cycle.</dd>
+<dt>Register renaming</dt><dd>Mapping architectural to physical registers to remove false dependencies.</dd>
+<dt>Reorder buffer</dt><dd>Structure committing out-of-order results in order.</dd>
+<dt>VLIW</dt><dd>Very long instruction word packing multiple operations.</dd>
+<dt>Locality of reference</dt><dd>Tendency to reuse recent or nearby data.</dd>
+<dt>Cache miss rate</dt><dd>Fraction of accesses not found in cache.</dd>
+<dt>Set associative</dt><dd>Cache where a block maps to a set of possible lines.</dd>
+<dt>TLB</dt><dd>Cache of virtual to physical page translations.</dd>
+</dl>
+<p>For full revision, download the CS704 handout notes above, then attempt the midterm and final preparation files for their practice MCQs, answer keys and important short questions. These are VU Edu Tech preparation files written from the course topics, not official Virtual University past papers.</p>
+</section>
+<section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS403P/">CS403P Files</a></li><li><a href="/files/CS405/">CS405 Database Programming using Oracle</a></li><li><a href="/files/CS406/">CS406 Files</a></li><li><a href="/files/CS407/">CS407 Routing and Switching</a></li><li><a href="/files/CS408/">CS408 Human-Computer Interaction</a></li><li><a href="/files/CS409/">CS409 Introduction to Database Administration</a></li></ul></section>
 <p class="back"><a href="/">Back to VU Edu Tech</a></p>
 <footer class="site-foot"><p>VU Edu Tech provides free handouts, past papers and preparation material for Virtual University of Pakistan students, plus Matric and Inter resources for school and college students.</p><p><a href="/about/">About</a> | <a href="/contact/">Contact</a> | <a href="/privacy-policy/">Privacy Policy</a> | <a href="/terms/">Terms</a> | <a href="/disclaimer/">Disclaimer</a> | <a href="/editorial-policy/">Editorial Policy</a> | <a href="/founder/">Founder</a> | <a href="/blog/">Blog</a></p></footer>
 </body>

@@ -47,7 +47,132 @@
 <li><a href="/midterm-revision/">Midterm Revision Hub</a></li>
 </ul>
 </section>
-<section id="prepare"><h2>How to Prepare for MTH718 Topics in Numerical Methods</h2><p>The students who score well in MTH718 Topics in Numerical Methods usually revise in short daily sessions and test themselves often. The files on this page are arranged to support exactly that routine.</p><p>Revise MTH718 with pen in hand. Reading solved examples feels easy but does not build exam speed, so cover the solution and try each question yourself first. Note the question types you get wrong and repeat those types until they feel routine.</p><p>This is a graduate level subject, so expect analytical questions that ask you to evaluate, compare and justify, not only to define.</p><h3>A simple study plan</h3><ol><li>Start with the handout notes and make a one line summary of each topic.</li><li>Solve the practice MCQs and record your score honestly.</li><li>For each mistake, find the exact concept in the notes and revise it the same day.</li><li>Practise the important short questions with a timer so you learn exam speed.</li><li>Repeat the MCQ set after a few days and check that your score has improved.</li></ol></section><section id="faq" class="faq"><h2>MTH718 Preparation Questions</h2><h3>Where can I find more material for MTH718?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p><h3>How should I revise MTH718 in the last week?</h3><p>Stop reading new material and switch to testing yourself. Attempt the practice MCQs, revise the topics you get wrong, and read your key terms and definitions daily. Written practice for short questions matters as much as MCQ practice.</p><h3>Where can I find more material for MTH718?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p></section><section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/MTH631/">MTH631 Real Analysis II</a></li><li><a href="/files/MTH632/">MTH632 Complex Variables and Applications</a></li><li><a href="/files/MTH633/">MTH633 Group Theory</a></li><li><a href="/files/MTH634/">MTH634 General Topology</a></li><li><a href="/files/MTH641/">MTH641 Introduction to Functional Analysis</a></li><li><a href="/files/MTH642/">MTH642 Fluid Mechanics</a></li></ul></section>
+<section id="prepare"><h2>How to Prepare for MTH718 Topics in Numerical Methods</h2><p>The students who score well in MTH718 Topics in Numerical Methods usually revise in short daily sessions and test themselves often. The files on this page are arranged to support exactly that routine.</p><p>Revise MTH718 with pen in hand. Reading solved examples feels easy but does not build exam speed, so cover the solution and try each question yourself first. Note the question types you get wrong and repeat those types until they feel routine.</p><p>This is a graduate level subject, so expect analytical questions that ask you to evaluate, compare and justify, not only to define.</p><h3>A simple study plan</h3><ol><li>Start with the handout notes and make a one line summary of each topic.</li><li>Solve the practice MCQs and record your score honestly.</li><li>For each mistake, find the exact concept in the notes and revise it the same day.</li><li>Practise the important short questions with a timer so you learn exam speed.</li><li>Repeat the MCQ set after a few days and check that your score has improved.</li></ol></section><section id="faq" class="faq"><h2>MTH718 Preparation Questions</h2><h3>Where can I find more material for MTH718?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p><h3>How should I revise MTH718 in the last week?</h3><p>Stop reading new material and switch to testing yourself. Attempt the practice MCQs, revise the topics you get wrong, and read your key terms and definitions daily. Written practice for short questions matters as much as MCQ practice.</p><h3>Where can I find more material for MTH718?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p></section><section id="course-content-guide">
+<h2>MTH718 Topics in Numerical Methods: Course Overview and Topics</h2>
+<p>Topics in Numerical Methods covers advanced algorithms for linear and nonlinear equations, eigenvalues, interpolation, integration, differential equations and optimization. Emphasis is on error, stability, convergence and efficient implementation. It is for postgraduate students who need reliable computation for scientific problems.</p>
+<p>The summary below is taken from the MTH718 Complete Handout Notes prepared by VU Edu Tech on this page. Use it to see the shape of the whole course before you download the files, and to check which topics you still cannot explain in your own words.</p>
+<h3>Topics covered in MTH718</h3><ol>
+<li>Errors, Floating Point and Conditioning</li>
+<li>Direct Methods for Linear Systems</li>
+<li>Iterative Methods: Jacobi, Gauss-Seidel and SOR</li>
+<li>Krylov Methods and Conjugate Gradient</li>
+<li>Eigenvalue Problems: Power and QR Methods</li>
+<li>Nonlinear Equations: Bisection and Fixed Point</li>
+<li>Newton and Secant Methods</li>
+<li>Polynomial Interpolation</li>
+<li>Spline Interpolation</li>
+<li>Numerical Differentiation and Richardson Extrapolation</li>
+<li>Numerical Integration: Newton-Cotes and Gauss Quadrature</li>
+<li>ODE Initial Value Problems: Euler and Runge-Kutta</li>
+<li>Multistep Methods and Stiffness</li>
+<li>Boundary Value Problems: Shooting and Finite Differences</li>
+<li>Finite Difference Methods for PDEs</li>
+<li>Finite Element Method Basics</li>
+<li>Least Squares and Data Fitting</li>
+<li>Optimization: Gradient and Newton Methods</li>
+<li>Fourier and Spectral Methods</li>
+<li>Monte Carlo and Advanced Topics</li>
+</ol>
+<h3>Key ideas in each MTH718 topic</h3>
+<h4>1. Errors, Floating Point and Conditioning</h4><ul>
+<li>Absolute error is |x - x_hat| and relative error divides by |x|.</li>
+<li>Floating point rounding gives unit roundoff about 2^-53 in double precision.</li>
+</ul>
+<h4>2. Direct Methods for Linear Systems</h4><ul>
+<li>Gaussian elimination reduces Ax=b to upper triangular form in O(n^3) operations.</li>
+<li>Partial pivoting chooses largest magnitude pivot in column to improve stability.</li>
+</ul>
+<h4>3. Iterative Methods: Jacobi, Gauss-Seidel and SOR</h4><ul>
+<li>Jacobi updates all components using previous iterate values only.</li>
+<li>Gauss-Seidel uses newest components as soon as available.</li>
+</ul>
+<h4>4. Krylov Methods and Conjugate Gradient</h4><ul>
+<li>Conjugate gradient solves symmetric positive definite systems using A-conjugate search directions.</li>
+<li>CG converges in at most n steps in exact arithmetic.</li>
+</ul>
+<h4>5. Eigenvalue Problems: Power and QR Methods</h4><ul>
+<li>Power method converges to dominant eigenvalue if |lambda1|&gt;|lambda2| and starting vector has component.</li>
+<li>Inverse iteration finds eigenvalue near a shift sigma.</li>
+</ul>
+<h4>6. Nonlinear Equations: Bisection and Fixed Point</h4><ul>
+<li>Bisection needs sign change and halves interval each iteration, linear convergence.</li>
+<li>Fixed point iteration x_{n+1}=g(x_n) converges locally if |g'(x*)|&lt;1.</li>
+</ul>
+<h4>7. Newton and Secant Methods</h4><ul>
+<li>Newton iteration x_{n+1}=x_n - f(x_n)/f'(x_n) has quadratic convergence near simple root.</li>
+<li>Newton may diverge if starting guess is far or derivative is near zero.</li>
+</ul>
+<h4>8. Polynomial Interpolation</h4><ul>
+<li>Lagrange form uses basis polynomials l_i(x_j)=delta_ij.</li>
+<li>Newton divided differences give coefficients and easy addition of points.</li>
+</ul>
+<h4>9. Spline Interpolation</h4><ul>
+<li>Cubic spline is piecewise cubic with continuous first and second derivatives at knots.</li>
+<li>Natural spline sets second derivative zero at endpoints.</li>
+</ul>
+<h4>10. Numerical Differentiation and Richardson Extrapolation</h4><ul>
+<li>Forward difference (f(x+h)-f(x))/h has error O(h).</li>
+<li>Central difference (f(x+h)-f(x-h))/(2h) has error O(h^2).</li>
+</ul>
+<h4>11. Numerical Integration: Newton-Cotes and Gauss Quadrature</h4><ul>
+<li>Trapezoidal rule error is O(h^2) globally for smooth functions.</li>
+<li>Simpson rule uses parabolas and has global error O(h^4).</li>
+</ul>
+<h4>12. ODE Initial Value Problems: Euler and Runge-Kutta</h4><ul>
+<li>Explicit Euler y_{n+1}=y_n+h f(x_n,y_n) is first order.</li>
+<li>Modified Euler and midpoint methods are second order.</li>
+</ul>
+<h4>13. Multistep Methods and Stiffness</h4><ul>
+<li>Adams-Bashforth methods are explicit multistep using previous derivative values.</li>
+<li>Adams-Moulton methods are implicit and generally more stable.</li>
+</ul>
+<h4>14. Boundary Value Problems: Shooting and Finite Differences</h4><ul>
+<li>Shooting converts BVP to IVP by guessing initial slope and correcting.</li>
+<li>Finite difference replaces derivatives by difference formulas giving linear system.</li>
+</ul>
+<h4>15. Finite Difference Methods for PDEs</h4><ul>
+<li>Explicit heat equation scheme requires r=alpha dt/dx^2 &lt;= 1/2 for stability in 1D.</li>
+<li>Crank-Nicolson is second order in time and unconditionally stable for heat equation.</li>
+</ul>
+<h4>16. Finite Element Method Basics</h4><ul>
+<li>FEM divides domain into elements and uses piecewise polynomial basis functions.</li>
+<li>Weak form is obtained multiplying by test function and integrating by parts.</li>
+</ul>
+<h4>17. Least Squares and Data Fitting</h4><ul>
+<li>Least squares minimizes sum of squared residuals ||Ax-b||^2.</li>
+<li>Normal equations are A^T A x = A^T b.</li>
+</ul>
+<h4>18. Optimization: Gradient and Newton Methods</h4><ul>
+<li>Gradient descent moves opposite gradient with step size chosen by line search.</li>
+<li>Newton method for optimization uses Hessian inverse times gradient.</li>
+</ul>
+<h4>19. Fourier and Spectral Methods</h4><ul>
+<li>DFT computes frequency components; FFT reduces cost to O(n log n).</li>
+<li>Spectral methods use global smooth basis such as Fourier or Chebyshev polynomials.</li>
+</ul>
+<h4>20. Monte Carlo and Advanced Topics</h4><ul>
+<li>Monte Carlo integration error decays as 1/sqrt(N) independent of dimension.</li>
+<li>Importance sampling samples more where integrand is large.</li>
+</ul>
+<h3>Key terms in MTH718</h3><dl>
+<dt>Condition number</dt><dd>Measure of sensitivity of solution to perturbations</dd>
+<dt>Partial pivoting</dt><dd>Choosing largest pivot in column during elimination</dd>
+<dt>Spectral radius</dt><dd>Largest absolute eigenvalue of a matrix</dd>
+<dt>Conjugate gradient</dt><dd>Krylov method for symmetric positive definite systems</dd>
+<dt>Preconditioner</dt><dd>Matrix approximating A to improve iterative convergence</dd>
+<dt>Fixed point iteration</dt><dd>Repeated application x=g(x) to find root</dd>
+<dt>Newton method</dt><dd>Root finding using tangent line, quadratic near simple root</dd>
+<dt>Runge phenomenon</dt><dd>Oscillation of high degree equally spaced interpolation</dd>
+<dt>Cubic spline</dt><dd>Piecewise cubic with continuous derivatives up to second</dd>
+<dt>Gauss quadrature</dt><dd>Quadrature exact for degree 2n-1 with n points</dd>
+<dt>Runge-Kutta method</dt><dd>One-step ODE method using weighted slope evaluations</dd>
+<dt>Stiff equation</dt><dd>ODE with widely separated time scales</dd>
+<dt>A-stable</dt><dd>Stability region contains left half plane</dd>
+<dt>Crank-Nicolson</dt><dd>Implicit second order scheme for heat equation</dd>
+</dl>
+<p>For full revision, download the MTH718 handout notes above, then attempt the midterm and final preparation files for their practice MCQs, answer keys and important short questions. These are VU Edu Tech preparation files written from the course topics, not official Virtual University past papers.</p>
+</section>
+<section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/MTH631/">MTH631 Real Analysis II</a></li><li><a href="/files/MTH632/">MTH632 Complex Variables and Applications</a></li><li><a href="/files/MTH633/">MTH633 Group Theory</a></li><li><a href="/files/MTH634/">MTH634 General Topology</a></li><li><a href="/files/MTH641/">MTH641 Introduction to Functional Analysis</a></li><li><a href="/files/MTH642/">MTH642 Fluid Mechanics</a></li></ul></section>
 <p class="back"><a href="/">Back to VU Edu Tech</a></p>
 <footer class="site-foot"><p>VU Edu Tech provides free handouts, past papers and preparation material for Virtual University of Pakistan students, plus Matric and Inter resources for school and college students.</p><p><a href="/about/">About</a> | <a href="/contact/">Contact</a> | <a href="/privacy-policy/">Privacy Policy</a> | <a href="/terms/">Terms</a> | <a href="/disclaimer/">Disclaimer</a> | <a href="/editorial-policy/">Editorial Policy</a> | <a href="/founder/">Founder</a> | <a href="/blog/">Blog</a></p></footer>
 </body>

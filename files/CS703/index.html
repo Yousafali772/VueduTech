@@ -47,7 +47,132 @@
 <li><a href="/midterm-revision/">Midterm Revision Hub</a></li>
 </ul>
 </section>
-<section id="prepare"><h2>How to Prepare for CS703 Advanced Operating Systems</h2><p>A good preparation routine for CS703 Advanced Operating Systems has three stages. Learn the concepts from the notes, check yourself with MCQs, and finish with written practice for short questions.</p><p>Work through CS703 topic by topic and keep a small glossary of technical terms as you go. Most objective questions in computing subjects check whether you can tell similar terms apart, and most short questions ask you to compare, list steps, or give an example. Writing one example of your own for every major concept is the fastest way to fix it in memory.</p><p>This is a graduate level subject, so expect analytical questions that ask you to evaluate, compare and justify, not only to define.</p><h3>A simple study plan</h3><ol><li>Start with the handout notes and make a one line summary of each topic.</li><li>Solve the practice MCQs and record your score honestly.</li><li>For each mistake, find the exact concept in the notes and revise it the same day.</li><li>Practise the important short questions with a timer so you learn exam speed.</li><li>Repeat the MCQ set after a few days and check that your score has improved.</li></ol></section><section id="faq" class="faq"><h2>CS703 Preparation Questions</h2><h3>Are these CS703 files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p><h3>Where can I find more material for CS703?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p><h3>Are these CS703 files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p></section><section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS515/">CS515 Advanced Database Management System</a></li><li><a href="/files/CS521/">CS521 Files</a></li><li><a href="/files/CS601/">CS601 Data Communication</a></li><li><a href="/files/CS602/">CS602 Computer Graphics</a></li><li><a href="/files/CS603/">CS603 Software Architecture and Design</a></li><li><a href="/files/CS603P/">CS603P Files</a></li></ul></section>
+<section id="prepare"><h2>How to Prepare for CS703 Advanced Operating Systems</h2><p>A good preparation routine for CS703 Advanced Operating Systems has three stages. Learn the concepts from the notes, check yourself with MCQs, and finish with written practice for short questions.</p><p>Work through CS703 topic by topic and keep a small glossary of technical terms as you go. Most objective questions in computing subjects check whether you can tell similar terms apart, and most short questions ask you to compare, list steps, or give an example. Writing one example of your own for every major concept is the fastest way to fix it in memory.</p><p>This is a graduate level subject, so expect analytical questions that ask you to evaluate, compare and justify, not only to define.</p><h3>A simple study plan</h3><ol><li>Start with the handout notes and make a one line summary of each topic.</li><li>Solve the practice MCQs and record your score honestly.</li><li>For each mistake, find the exact concept in the notes and revise it the same day.</li><li>Practise the important short questions with a timer so you learn exam speed.</li><li>Repeat the MCQ set after a few days and check that your score has improved.</li></ol></section><section id="faq" class="faq"><h2>CS703 Preparation Questions</h2><h3>Where can I find more material for CS703?</h3><p>Use the links on this page for all VU handouts, highlighted handouts, midterm and final term past papers, and the midterm revision hub. Related subjects from the same area are also listed below.</p><h3>Are these CS703 files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p></section><section id="course-content-guide">
+<h2>CS703 Advanced Operating Systems: Course Overview and Topics</h2>
+<p>CS703 Advanced Operating Systems studies the design of modern operating systems beyond introductory concepts. It covers distributed systems, multiprocessor scheduling, virtualisation, file systems, security and real-time systems. The course is aimed at postgraduate computer science students who already understand processes, memory and scheduling basics. Case studies of systems such as Linux, Windows and microkernels connect theory with implementation.</p>
+<p>The summary below is taken from the CS703 Complete Handout Notes prepared by VU Edu Tech on this page. Use it to see the shape of the whole course before you download the files, and to check which topics you still cannot explain in your own words.</p>
+<h3>Topics covered in CS703</h3><ol>
+<li>Operating System Structures</li>
+<li>Processes, Threads and Concurrency</li>
+<li>Synchronisation Mechanisms</li>
+<li>CPU Scheduling Advanced</li>
+<li>Memory Management and Virtual Memory</li>
+<li>File Systems</li>
+<li>Distributed Systems Concepts</li>
+<li>Interprocess Communication and RPC</li>
+<li>Distributed Synchronisation and Clocks</li>
+<li>Mutual Exclusion and Election Algorithms</li>
+<li>Distributed Deadlock and Transactions</li>
+<li>Replication and Consistency</li>
+<li>Multiprocessor and Multicore Systems</li>
+<li>Virtualisation and Hypervisors</li>
+<li>Real-Time Operating Systems</li>
+<li>Operating System Security</li>
+<li>Protection and Access Control Models</li>
+<li>Network Operating Systems and Middleware</li>
+<li>Case Study: Linux and Microkernels</li>
+<li>Emerging Topics: Cloud and Edge OS</li>
+</ol>
+<h3>Key ideas in each CS703 topic</h3>
+<h4>1. Operating System Structures</h4><ul>
+<li>Monolithic kernels run all OS services in kernel space for speed but with weaker fault isolation</li>
+<li>Microkernels keep only IPC, scheduling and basic memory management in the kernel</li>
+</ul>
+<h4>2. Processes, Threads and Concurrency</h4><ul>
+<li>A thread shares code, data and files with its process but has its own stack and registers</li>
+<li>User-level threads are fast to switch but one blocking call can block the whole process</li>
+</ul>
+<h4>3. Synchronisation Mechanisms</h4><ul>
+<li>A mutex provides mutual exclusion with lock and unlock operations owned by one thread</li>
+<li>Semaphores use wait and signal operations and can count available resources</li>
+</ul>
+<h4>4. CPU Scheduling Advanced</h4><ul>
+<li>Round robin gives each ready process a time quantum in turn</li>
+<li>Multilevel feedback queues move jobs between queues based on CPU usage behaviour</li>
+</ul>
+<h4>5. Memory Management and Virtual Memory</h4><ul>
+<li>Paging divides memory into fixed-size pages and frames managed by page tables</li>
+<li>A TLB caches recent virtual to physical translations to speed address translation</li>
+</ul>
+<h4>6. File Systems</h4><ul>
+<li>An inode stores file metadata and block pointers but not the file name</li>
+<li>Journaling records intended changes first so recovery after a crash is fast</li>
+</ul>
+<h4>7. Distributed Systems Concepts</h4><ul>
+<li>A distributed system is a collection of independent computers appearing as one system</li>
+<li>Transparency types include access, location, migration, replication and failure transparency</li>
+</ul>
+<h4>8. Interprocess Communication and RPC</h4><ul>
+<li>Message passing uses send and receive primitives for processes on different machines</li>
+<li>Remote procedure call makes a remote service look like a local procedure call</li>
+</ul>
+<h4>9. Distributed Synchronisation and Clocks</h4><ul>
+<li>Physical clocks drift, so synchronisation algorithms such as NTP and Berkeley are used</li>
+<li>Lamport logical clocks order events with the happened-before relation</li>
+</ul>
+<h4>10. Mutual Exclusion and Election Algorithms</h4><ul>
+<li>Centralised mutual exclusion uses a coordinator granting one process at a time</li>
+<li>Ricart-Agrawala algorithm uses timestamped requests and deferred replies</li>
+</ul>
+<h4>11. Distributed Deadlock and Transactions</h4><ul>
+<li>Distributed deadlock detection needs a global wait-for graph across sites</li>
+<li>Phantom deadlocks appear from stale information in distributed detection</li>
+</ul>
+<h4>12. Replication and Consistency</h4><ul>
+<li>Replication improves availability and read performance but complicates updates</li>
+<li>Strong consistency means all replicas appear to have one copy of data</li>
+</ul>
+<h4>13. Multiprocessor and Multicore Systems</h4><ul>
+<li>SMP systems share memory and one OS instance across symmetric processors</li>
+<li>NUMA systems have faster access to local memory than remote memory</li>
+</ul>
+<h4>14. Virtualisation and Hypervisors</h4><ul>
+<li>Type 1 hypervisors run directly on hardware, type 2 run on a host OS</li>
+<li>Full virtualisation runs unmodified guest operating systems</li>
+</ul>
+<h4>15. Real-Time Operating Systems</h4><ul>
+<li>Hard real-time systems must meet deadlines or the result is a failure</li>
+<li>Soft real-time systems tolerate occasional missed deadlines with degraded quality</li>
+</ul>
+<h4>16. Operating System Security</h4><ul>
+<li>Access control lists attach permissions to objects, capabilities attach rights to subjects</li>
+<li>The principle of least privilege grants only the rights needed for a task</li>
+</ul>
+<h4>17. Protection and Access Control Models</h4><ul>
+<li>Discretionary access control lets owners set permissions on their objects</li>
+<li>Mandatory access control enforces system-wide labels such as Bell-LaPadula rules</li>
+</ul>
+<h4>18. Network Operating Systems and Middleware</h4><ul>
+<li>Network OS gives each machine autonomy with explicit remote access services</li>
+<li>Distributed OS aims for a single system image across machines</li>
+</ul>
+<h4>19. Case Study: Linux and Microkernels</h4><ul>
+<li>Linux uses a monolithic kernel with loadable modules for drivers and file systems</li>
+<li>The Linux scheduler CFS aims to give each task a fair share of CPU time</li>
+</ul>
+<h4>20. Emerging Topics: Cloud and Edge OS</h4><ul>
+<li>Cloud operating systems manage pooled virtualised resources across data centres</li>
+<li>Unikernels compile an application with only the OS libraries it needs</li>
+</ul>
+<h3>Key terms in CS703</h3><dl>
+<dt>Microkernel</dt><dd>Kernel with minimal services, others run as user processes</dd>
+<dt>Monolithic kernel</dt><dd>Kernel where all OS services run in kernel space</dd>
+<dt>Race condition</dt><dd>Outcome depends on timing of concurrent accesses</dd>
+<dt>Semaphore</dt><dd>Synchronisation variable using wait and signal operations</dd>
+<dt>Monitor</dt><dd>Shared data with procedures and condition variables</dd>
+<dt>Thrashing</dt><dd>Excessive paging leaving little time for execution</dd>
+<dt>TLB</dt><dd>Cache of recent virtual to physical address translations</dd>
+<dt>Journaling</dt><dd>Recording intended file system changes before applying them</dd>
+<dt>RPC</dt><dd>Remote procedure call appearing as a local call</dd>
+<dt>Lamport clock</dt><dd>Logical clock ordering events by happened-before</dd>
+<dt>Vector clock</dt><dd>Clock detecting causality and concurrency of events</dd>
+<dt>Two-phase commit</dt><dd>Protocol ensuring all sites commit or abort together</dd>
+<dt>Quorum</dt><dd>Minimum replicas needed for a read or write operation</dd>
+<dt>CAP theorem</dt><dd>Consistency, availability and partition tolerance cannot all hold</dd>
+</dl>
+<p>For full revision, download the CS703 handout notes above, then attempt the midterm and final preparation files for their practice MCQs, answer keys and important short questions. These are VU Edu Tech preparation files written from the course topics, not official Virtual University past papers.</p>
+</section>
+<section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS515/">CS515 Advanced Database Management System</a></li><li><a href="/files/CS521/">CS521 Files</a></li><li><a href="/files/CS601/">CS601 Data Communication</a></li><li><a href="/files/CS602/">CS602 Computer Graphics</a></li><li><a href="/files/CS603/">CS603 Software Architecture and Design</a></li><li><a href="/files/CS603P/">CS603P Files</a></li></ul></section>
 <p class="back"><a href="/">Back to VU Edu Tech</a></p>
 <footer class="site-foot"><p>VU Edu Tech provides free handouts, past papers and preparation material for Virtual University of Pakistan students, plus Matric and Inter resources for school and college students.</p><p><a href="/about/">About</a> | <a href="/contact/">Contact</a> | <a href="/privacy-policy/">Privacy Policy</a> | <a href="/terms/">Terms</a> | <a href="/disclaimer/">Disclaimer</a> | <a href="/editorial-policy/">Editorial Policy</a> | <a href="/founder/">Founder</a> | <a href="/blog/">Blog</a></p></footer>
 </body>

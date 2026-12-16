@@ -47,7 +47,132 @@
 <li><a href="/midterm-revision/">Midterm Revision Hub</a></li>
 </ul>
 </section>
-<section id="prepare"><h2>How to Prepare for CS621 Parallel and Distributed Computing</h2><p>The students who score well in CS621 Parallel and Distributed Computing usually revise in short daily sessions and test themselves often. The files on this page are arranged to support exactly that routine.</p><p>Work through CS621 topic by topic and keep a small glossary of technical terms as you go. Most objective questions in computing subjects check whether you can tell similar terms apart, and most short questions ask you to compare, list steps, or give an example. Writing one example of your own for every major concept is the fastest way to fix it in memory.</p><p>This is a graduate level subject, so expect analytical questions that ask you to evaluate, compare and justify, not only to define.</p><h3>A simple study plan</h3><ol><li>Divide the course into the midterm half and the final term half before you begin.</li><li>For the coming exam, revise only its half from the handout notes first.</li><li>Use the matching preparation file for MCQs, key terms and short questions.</li><li>Keep a small notebook of formulas, definitions and points you keep forgetting.</li><li>Sleep well before the paper and revise your notebook, not the whole course, on the last day.</li></ol></section><section id="faq" class="faq"><h2>CS621 Preparation Questions</h2><h3>Are these CS621 files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p><h3>Which file should I use for the midterm and which for the final term?</h3><p>Use the midterm preparation file for the first half of the course before your midterm exam, and the final term preparation file for the second half before the final exam. The handout notes file covers the complete course and is useful in both terms.</p><h3>How should I revise CS621 in the last week?</h3><p>Stop reading new material and switch to testing yourself. Attempt the practice MCQs, revise the topics you get wrong, and read your key terms and definitions daily. Written practice for short questions matters as much as MCQ practice.</p></section><section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS712/">CS712 Files</a></li><li><a href="/files/CS713/">CS713 Object Oriented DBMS</a></li><li><a href="/files/CS716/">CS716 Files</a></li><li><a href="/files/CS718/">CS718 Wireless Networks</a></li><li><a href="/files/CS719/">CS719 Research Methodologies</a></li><li><a href="/files/CS721/">CS721 Network Performance Evaluation</a></li></ul></section>
+<section id="prepare"><h2>How to Prepare for CS621 Parallel and Distributed Computing</h2><p>The students who score well in CS621 Parallel and Distributed Computing usually revise in short daily sessions and test themselves often. The files on this page are arranged to support exactly that routine.</p><p>Work through CS621 topic by topic and keep a small glossary of technical terms as you go. Most objective questions in computing subjects check whether you can tell similar terms apart, and most short questions ask you to compare, list steps, or give an example. Writing one example of your own for every major concept is the fastest way to fix it in memory.</p><p>This is a graduate level subject, so expect analytical questions that ask you to evaluate, compare and justify, not only to define.</p><h3>A simple study plan</h3><ol><li>Divide the course into the midterm half and the final term half before you begin.</li><li>For the coming exam, revise only its half from the handout notes first.</li><li>Use the matching preparation file for MCQs, key terms and short questions.</li><li>Keep a small notebook of formulas, definitions and points you keep forgetting.</li><li>Sleep well before the paper and revise your notebook, not the whole course, on the last day.</li></ol></section><section id="faq" class="faq"><h2>CS621 Preparation Questions</h2><h3>Are these CS621 files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p><h3>Which file should I use for the midterm and which for the final term?</h3><p>Use the midterm preparation file for the first half of the course before your midterm exam, and the final term preparation file for the second half before the final exam. The handout notes file covers the complete course and is useful in both terms.</p><h3>How should I revise CS621 in the last week?</h3><p>Stop reading new material and switch to testing yourself. Attempt the practice MCQs, revise the topics you get wrong, and read your key terms and definitions daily. Written practice for short questions matters as much as MCQ practice.</p></section><section id="course-content-guide">
+<h2>CS621 Parallel and Distributed Computing: Course Overview and Topics</h2>
+<p>This course studies how multiple processors and networked computers cooperate to solve problems faster and more reliably than a single machine. It covers parallel architectures, Flynn taxonomy, speedup and Amdahl law, shared and distributed memory programming, MPI and threads. The second half covers distributed system models, communication, synchronization, consistency, fault tolerance and cloud-scale systems. It is taken by graduate computer science students interested in high-performance and large-scale computing.</p>
+<p>The summary below is taken from the CS621 Complete Handout Notes prepared by VU Edu Tech on this page. Use it to see the shape of the whole course before you download the files, and to check which topics you still cannot explain in your own words.</p>
+<h3>Topics covered in CS621</h3><ol>
+<li>Introduction to Parallel Computing</li>
+<li>Flynn Taxonomy and Architectures</li>
+<li>Shared and Distributed Memory</li>
+<li>Speedup, Efficiency and Amdahl Law</li>
+<li>Decomposition and Load Balancing</li>
+<li>Threads and Shared-Memory Programming</li>
+<li>Synchronization: Locks and Barriers</li>
+<li>Message Passing and MPI</li>
+<li>Parallel Algorithm Design</li>
+<li>GPU and Heterogeneous Computing</li>
+<li>Introduction to Distributed Systems</li>
+<li>Distributed System Architectures</li>
+<li>Interprocess Communication and RPC</li>
+<li>Naming and Coordination</li>
+<li>Synchronization in Distributed Systems</li>
+<li>Consistency and Replication</li>
+<li>Fault Tolerance</li>
+<li>Distributed Transactions and Consensus</li>
+<li>Security in Distributed Systems</li>
+<li>Cloud, Cluster and Grid Computing</li>
+</ol>
+<h3>Key ideas in each CS621 topic</h3>
+<h4>1. Introduction to Parallel Computing</h4><ul>
+<li>Parallel computing uses multiple processors simultaneously to solve one problem</li>
+<li>Motivations are speed, larger problem size and better resource use</li>
+</ul>
+<h4>2. Flynn Taxonomy and Architectures</h4><ul>
+<li>SISD is a single instruction stream on single data, the classic uniprocessor</li>
+<li>SIMD applies one instruction to many data items, as in GPUs and vector units</li>
+</ul>
+<h4>3. Shared and Distributed Memory</h4><ul>
+<li>Shared-memory systems let all processors access one address space</li>
+<li>Distributed-memory systems give each node private memory and communicate by messages</li>
+</ul>
+<h4>4. Speedup, Efficiency and Amdahl Law</h4><ul>
+<li>Speedup S = T1 divided by Tp, time on one processor over time on p processors</li>
+<li>Efficiency E = S divided by p measures processor utilization</li>
+</ul>
+<h4>5. Decomposition and Load Balancing</h4><ul>
+<li>Domain decomposition splits data; functional decomposition splits tasks</li>
+<li>Static load balancing assigns work before execution; dynamic balancing assigns during execution</li>
+</ul>
+<h4>6. Threads and Shared-Memory Programming</h4><ul>
+<li>Threads share process memory and are lighter than processes</li>
+<li>Pthreads and OpenMP are common shared-memory programming models</li>
+</ul>
+<h4>7. Synchronization: Locks and Barriers</h4><ul>
+<li>A mutex ensures only one thread enters a critical section at a time</li>
+<li>Semaphores control access to a counted number of resources</li>
+</ul>
+<h4>8. Message Passing and MPI</h4><ul>
+<li>MPI is the standard message-passing interface for distributed-memory systems</li>
+<li>MPI_Send and MPI_Recv perform point-to-point communication between ranks</li>
+</ul>
+<h4>9. Parallel Algorithm Design</h4><ul>
+<li>PCAM methodology: Partitioning, Communication, Agglomeration, Mapping</li>
+<li>Parallel prefix sum, matrix multiplication and sorting are classic parallel algorithms</li>
+</ul>
+<h4>10. GPU and Heterogeneous Computing</h4><ul>
+<li>GPUs contain thousands of simple cores suited to data-parallel workloads</li>
+<li>CUDA and OpenCL program GPUs with kernels executed by many threads</li>
+</ul>
+<h4>11. Introduction to Distributed Systems</h4><ul>
+<li>A distributed system is independent computers appearing as one coherent system</li>
+<li>Goals include resource sharing, transparency, openness and scalability</li>
+</ul>
+<h4>12. Distributed System Architectures</h4><ul>
+<li>Client-server separates service providers from requesters</li>
+<li>Peer-to-peer systems share resources among equal nodes, as in BitTorrent</li>
+</ul>
+<h4>13. Interprocess Communication and RPC</h4><ul>
+<li>Sockets provide endpoints for network communication using IP and port</li>
+<li>Remote Procedure Call lets a program call a procedure on another machine</li>
+</ul>
+<h4>14. Naming and Coordination</h4><ul>
+<li>Naming systems map names to entities, for example DNS maps names to IP addresses</li>
+<li>Flat naming uses identifiers; structured naming uses hierarchical paths</li>
+</ul>
+<h4>15. Synchronization in Distributed Systems</h4><ul>
+<li>Physical clocks drift, so synchronization uses protocols such as NTP</li>
+<li>Lamport logical clocks order events by happens-before relation</li>
+</ul>
+<h4>16. Consistency and Replication</h4><ul>
+<li>Replication improves availability and performance but complicates consistency</li>
+<li>Strong consistency makes all replicas appear to have one copy</li>
+</ul>
+<h4>17. Fault Tolerance</h4><ul>
+<li>Faults include crash, omission, timing and Byzantine arbitrary faults</li>
+<li>Checkpointing saves state for recovery after failure</li>
+</ul>
+<h4>18. Distributed Transactions and Consensus</h4><ul>
+<li>ACID properties are atomicity, consistency, isolation and durability</li>
+<li>Two-phase commit coordinates atomic commitment across participants</li>
+</ul>
+<h4>19. Security in Distributed Systems</h4><ul>
+<li>Threats include eavesdropping, impersonation and denial of service</li>
+<li>TLS provides encrypted, authenticated communication channels</li>
+</ul>
+<h4>20. Cloud, Cluster and Grid Computing</h4><ul>
+<li>Clusters link commodity machines for parallel jobs, managed by schedulers</li>
+<li>Grid computing shares resources across organizations</li>
+</ul>
+<h3>Key terms in CS621</h3><dl>
+<dt>Parallel computing</dt><dd>Using multiple processors simultaneously to solve one problem</dd>
+<dt>SIMD</dt><dd>Single instruction applied to multiple data items</dd>
+<dt>MIMD</dt><dd>Multiple instruction streams on multiple data streams</dd>
+<dt>Speedup</dt><dd>Ratio of single-processor time to parallel time</dd>
+<dt>Amdahl law</dt><dd>Speedup limit set by the serial fraction of a program</dd>
+<dt>Load balancing</dt><dd>Distributing work evenly across processors</dd>
+<dt>Race condition</dt><dd>Bug from unsynchronized concurrent access to shared data</dd>
+<dt>Mutex</dt><dd>Lock allowing only one thread in a critical section</dd>
+<dt>Barrier</dt><dd>Synchronization point where all threads wait for each other</dd>
+<dt>MPI</dt><dd>Message Passing Interface standard for distributed-memory programming</dd>
+<dt>Collective communication</dt><dd>Operation involving all processes, such as broadcast or reduce</dd>
+<dt>Distributed system</dt><dd>Independent computers appearing as one coherent system</dd>
+<dt>Transparency</dt><dd>Hiding distribution details such as location and failure from users</dd>
+<dt>RPC</dt><dd>Remote Procedure Call to execute a procedure on another machine</dd>
+</dl>
+<p>For full revision, download the CS621 handout notes above, then attempt the midterm and final preparation files for their practice MCQs, answer keys and important short questions. These are VU Edu Tech preparation files written from the course topics, not official Virtual University past papers.</p>
+</section>
+<section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS712/">CS712 Files</a></li><li><a href="/files/CS713/">CS713 Object Oriented DBMS</a></li><li><a href="/files/CS716/">CS716 Files</a></li><li><a href="/files/CS718/">CS718 Wireless Networks</a></li><li><a href="/files/CS719/">CS719 Research Methodologies</a></li><li><a href="/files/CS721/">CS721 Network Performance Evaluation</a></li></ul></section>
 <p class="back"><a href="/">Back to VU Edu Tech</a></p>
 <footer class="site-foot"><p>VU Edu Tech provides free handouts, past papers and preparation material for Virtual University of Pakistan students, plus Matric and Inter resources for school and college students.</p><p><a href="/about/">About</a> | <a href="/contact/">Contact</a> | <a href="/privacy-policy/">Privacy Policy</a> | <a href="/terms/">Terms</a> | <a href="/disclaimer/">Disclaimer</a> | <a href="/editorial-policy/">Editorial Policy</a> | <a href="/founder/">Founder</a> | <a href="/blog/">Blog</a></p></footer>
 </body>

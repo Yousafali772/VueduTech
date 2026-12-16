@@ -255,7 +255,132 @@
 </ul>
 </section>
 <!-- /vu-prep-files -->
-<section id="prepare"><h2>How to Prepare for CS403P</h2><p>Students often ask how to cover CS403P in limited time. The honest answer is a simple order: understand the topics first, then practise questions, then revise only your weak areas.</p><p>In CS403P, reading alone is not enough. After each topic, close the notes and explain the concept in your own words, then test it against the practice MCQs. Computing subjects reward students who can apply a concept to a new situation, not only those who memorise definitions, so always ask yourself where each idea is used in a real system.</p><p>This is an advanced subject in the programme. Expect questions that combine topics, so revise the course as a connected whole rather than isolated chapters.</p><h3>A simple study plan</h3><ol><li>Read the handout notes topic by topic and underline key terms and definitions.</li><li>Attempt the 30 practice MCQs in the preparation file without checking the key.</li><li>Mark every wrong answer, revisit that topic in the notes, and note the correct concept.</li><li>Write short answers to the important questions by hand, in your own words.</li><li>In the final two days, revise only your marked weak topics and key definitions.</li></ol></section><section id="faq" class="faq"><h2>CS403P Preparation Questions</h2><h3>How should I revise CS403P in the last week?</h3><p>Stop reading new material and switch to testing yourself. Attempt the practice MCQs, revise the topics you get wrong, and read your key terms and definitions daily. Written practice for short questions matters as much as MCQ practice.</p><h3>Which file should I use for the midterm and which for the final term?</h3><p>Use the midterm preparation file for the first half of the course before your midterm exam, and the final term preparation file for the second half before the final exam. The handout notes file covers the complete course and is useful in both terms.</p><h3>Are these CS403P files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p></section><section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS505/">CS505 Virtual Systems and Services</a></li><li><a href="/files/CS505P/">CS505P Files</a></li><li><a href="/files/CS506/">CS506 Web Design and Development</a></li><li><a href="/files/CS507/">CS507 Information System</a></li><li><a href="/files/CS508/">CS508 Modern Programming Languages</a></li><li><a href="/files/CS510/">CS510 Software Requirements and Specifications</a></li></ul></section>
+<section id="prepare"><h2>How to Prepare for CS403P</h2><p>Students often ask how to cover CS403P in limited time. The honest answer is a simple order: understand the topics first, then practise questions, then revise only your weak areas.</p><p>In CS403P, reading alone is not enough. After each topic, close the notes and explain the concept in your own words, then test it against the practice MCQs. Computing subjects reward students who can apply a concept to a new situation, not only those who memorise definitions, so always ask yourself where each idea is used in a real system.</p><p>This is an advanced subject in the programme. Expect questions that combine topics, so revise the course as a connected whole rather than isolated chapters.</p><h3>A simple study plan</h3><ol><li>Read the handout notes topic by topic and underline key terms and definitions.</li><li>Attempt the 30 practice MCQs in the preparation file without checking the key.</li><li>Mark every wrong answer, revisit that topic in the notes, and note the correct concept.</li><li>Write short answers to the important questions by hand, in your own words.</li><li>In the final two days, revise only your marked weak topics and key definitions.</li></ol></section><section id="faq" class="faq"><h2>CS403P Preparation Questions</h2><h3>How should I revise CS403P in the last week?</h3><p>Stop reading new material and switch to testing yourself. Attempt the practice MCQs, revise the topics you get wrong, and read your key terms and definitions daily. Written practice for short questions matters as much as MCQ practice.</p><h3>Which file should I use for the midterm and which for the final term?</h3><p>Use the midterm preparation file for the first half of the course before your midterm exam, and the final term preparation file for the second half before the final exam. The handout notes file covers the complete course and is useful in both terms.</p><h3>Are these CS403P files free to download?</h3><p>Yes. The handout notes, midterm preparation and final term preparation files on this page are free for every Virtual University student. You do not need an account to download them.</p></section><section id="course-content-guide">
+<h2>CS403P Database Management Systems (Practical): Course Overview and Topics</h2>
+<p>CS403P is the practical companion of CS403 Database Management System, where students implement database concepts in SQL on a real DBMS. Lab work covers creating tables with constraints, inserting and updating data, writing queries with joins and subqueries, views, indexes and transactions. It is taken by BSCS and BSIT students alongside the theory course. Assessment is through lab quizzes and practical tasks based on writing and executing correct SQL.</p>
+<p>The summary below is taken from the CS403P Complete Handout Notes prepared by VU Edu Tech on this page. Use it to see the shape of the whole course before you download the files, and to check which topics you still cannot explain in your own words.</p>
+<h3>Topics covered in CS403P</h3><ol>
+<li>Lab Setup and SQL Environment</li>
+<li>Creating Tables with CREATE TABLE</li>
+<li>Constraints in Practice: PRIMARY KEY and NOT NULL</li>
+<li>Foreign Keys and Referential Integrity in Lab</li>
+<li>UNIQUE, CHECK and DEFAULT Constraints</li>
+<li>Inserting Data with INSERT</li>
+<li>Basic SELECT Queries</li>
+<li>Filtering with LIKE, IN, BETWEEN and IS NULL</li>
+<li>Updating and Deleting Rows</li>
+<li>ALTER TABLE and DROP in Lab</li>
+<li>Aggregate Functions and GROUP BY</li>
+<li>HAVING and Group Filtering</li>
+<li>Joins in Practice</li>
+<li>Subqueries in Lab Exercises</li>
+<li>Set Operations: UNION, INTERSECT, MINUS</li>
+<li>Built-in Functions: String, Numeric and Date</li>
+<li>Views: Creating and Using</li>
+<li>Indexes and Query Performance Basics</li>
+<li>Transactions in Lab: COMMIT and ROLLBACK</li>
+<li>Mini Project: Designing and Building a Small Database</li>
+</ol>
+<h3>Key ideas in each CS403P topic</h3>
+<h4>1. Lab Setup and SQL Environment</h4><ul>
+<li>Connect to the DBMS with your user account; each student schema holds their own tables.</li>
+<li>SQL statements end with a semicolon; keywords are case-insensitive but string values are case-sensitive.</li>
+</ul>
+<h4>2. Creating Tables with CREATE TABLE</h4><ul>
+<li>Syntax: CREATE TABLE Student (roll INT PRIMARY KEY, name VARCHAR(50), marks INT);</li>
+<li>Choose types carefully: INT for whole numbers, VARCHAR(n) for variable text, DATE for dates, DECIMAL for money.</li>
+</ul>
+<h4>3. Constraints in Practice: PRIMARY KEY and NOT NULL</h4><ul>
+<li>PRIMARY KEY makes a column unique and NOT NULL; a table has at most one primary key.</li>
+<li>Composite primary key syntax: PRIMARY KEY (student_id, course_id) at table level.</li>
+</ul>
+<h4>4. Foreign Keys and Referential Integrity in Lab</h4><ul>
+<li>Syntax: FOREIGN KEY (dept_id) REFERENCES Department(dept_id).</li>
+<li>The parent table must be created before the child table that references it.</li>
+</ul>
+<h4>5. UNIQUE, CHECK and DEFAULT Constraints</h4><ul>
+<li>UNIQUE allows NULLs but no duplicate non-NULL values, e.g. for email.</li>
+<li>CHECK enforces a condition, e.g. CHECK (marks BETWEEN 0 AND 100).</li>
+</ul>
+<h4>6. Inserting Data with INSERT</h4><ul>
+<li>Full form: INSERT INTO Student VALUES (1, 'Ali', 85); values must match column order and types.</li>
+<li>Safer form names columns: INSERT INTO Student (roll, name) VALUES (2, 'Sara');</li>
+</ul>
+<h4>7. Basic SELECT Queries</h4><ul>
+<li>SELECT * FROM Student; returns all columns; listing columns explicitly is better practice.</li>
+<li>WHERE filters rows: SELECT name FROM Student WHERE marks &gt;= 80;</li>
+</ul>
+<h4>8. Filtering with LIKE, IN, BETWEEN and IS NULL</h4><ul>
+<li>LIKE 'A%' matches names starting with A; underscore _ matches exactly one character.</li>
+<li>IN tests membership: WHERE city IN ('Lahore', 'Karachi', 'Islamabad').</li>
+</ul>
+<h4>9. Updating and Deleting Rows</h4><ul>
+<li>UPDATE Student SET marks = 90 WHERE roll = 1; always include WHERE unless updating all rows.</li>
+<li>Forgetting WHERE in UPDATE or DELETE affects every row in the table.</li>
+</ul>
+<h4>10. ALTER TABLE and DROP in Lab</h4><ul>
+<li>ALTER TABLE Student ADD email VARCHAR(100); adds a new column with NULLs in existing rows.</li>
+<li>ALTER TABLE can modify a column type or drop a column, subject to existing data.</li>
+</ul>
+<h4>11. Aggregate Functions and GROUP BY</h4><ul>
+<li>COUNT, SUM, AVG, MIN and MAX summarize rows; COUNT(*) counts all rows.</li>
+<li>GROUP BY dept_id produces one result row per department.</li>
+</ul>
+<h4>12. HAVING and Group Filtering</h4><ul>
+<li>HAVING filters groups after aggregation, e.g. HAVING COUNT(*) &gt; 5.</li>
+<li>WHERE cannot contain aggregate functions; HAVING can.</li>
+</ul>
+<h4>13. Joins in Practice</h4><ul>
+<li>INNER JOIN: SELECT e.name, d.dept_name FROM Employee e JOIN Department d ON e.dept_id = d.dept_id;</li>
+<li>Table aliases e and d shorten column references and resolve ambiguity.</li>
+</ul>
+<h4>14. Subqueries in Lab Exercises</h4><ul>
+<li>A subquery in WHERE: WHERE salary &gt; (SELECT AVG(salary) FROM Employee).</li>
+<li>IN subquery: students enrolled in CS403 via WHERE roll IN (SELECT roll FROM Enrollment WHERE course = 'CS403').</li>
+</ul>
+<h4>15. Set Operations: UNION, INTERSECT, MINUS</h4><ul>
+<li>UNION combines two query results and removes duplicates; UNION ALL keeps duplicates.</li>
+<li>Both queries must return the same number of columns with compatible types.</li>
+</ul>
+<h4>16. Built-in Functions: String, Numeric and Date</h4><ul>
+<li>String functions: UPPER, LOWER, LENGTH, SUBSTR and concatenation with || or CONCAT.</li>
+<li>Numeric functions: ROUND, TRUNC, MOD and ABS; MOD(10,3) returns 1.</li>
+</ul>
+<h4>17. Views: Creating and Using</h4><ul>
+<li>CREATE VIEW TopStudents AS SELECT roll, name, marks FROM Student WHERE marks &gt;= 80;</li>
+<li>A view stores the query, not the data, so it always shows current table data.</li>
+</ul>
+<h4>18. Indexes and Query Performance Basics</h4><ul>
+<li>CREATE INDEX idx_emp_dept ON Employee(dept_id); speeds searches on dept_id.</li>
+<li>Primary key and unique columns usually get indexes automatically.</li>
+</ul>
+<h4>19. Transactions in Lab: COMMIT and ROLLBACK</h4><ul>
+<li>DML changes are temporary until COMMIT makes them permanent and visible to others.</li>
+<li>ROLLBACK undoes all uncommitted changes in the current transaction.</li>
+</ul>
+<h4>20. Mini Project: Designing and Building a Small Database</h4><ul>
+<li>Start from requirements, draw the ER diagram, then map entities and relationships to tables.</li>
+<li>Create parent tables before child tables so foreign keys can reference them.</li>
+</ul>
+<h3>Key terms in CS403P</h3><dl>
+<dt>Schema</dt><dd>Collection of database objects owned by a user.</dd>
+<dt>DDL</dt><dd>Data Definition Language: CREATE, ALTER, DROP.</dd>
+<dt>DML</dt><dd>Data Manipulation Language: INSERT, UPDATE, DELETE, SELECT.</dd>
+<dt>Primary key</dt><dd>Column or columns uniquely identifying each row, never NULL.</dd>
+<dt>Foreign key</dt><dd>Column referencing a primary key in another table.</dd>
+<dt>Constraint</dt><dd>Rule enforced by the DBMS on data, e.g. CHECK or UNIQUE.</dd>
+<dt>NULL</dt><dd>Marker for missing or unknown value, tested with IS NULL.</dd>
+<dt>Alias</dt><dd>Temporary short name for a table or column in a query.</dd>
+<dt>Aggregate function</dt><dd>Function summarizing many rows, e.g. COUNT or AVG.</dd>
+<dt>GROUP BY</dt><dd>Clause grouping rows for aggregation.</dd>
+<dt>HAVING</dt><dd>Clause filtering groups after aggregation.</dd>
+<dt>Join</dt><dd>Combining rows from two tables on a matching condition.</dd>
+<dt>Subquery</dt><dd>Query nested inside another query.</dd>
+<dt>View</dt><dd>Virtual table defined by a stored SELECT query.</dd>
+</dl>
+<p>For full revision, download the CS403P handout notes above, then attempt the midterm and final preparation files for their practice MCQs, answer keys and important short questions. These are VU Edu Tech preparation files written from the course topics, not official Virtual University past papers.</p>
+</section>
+<section id="related"><h2>Related Subjects</h2><ul><li><a href="/files/CS505/">CS505 Virtual Systems and Services</a></li><li><a href="/files/CS505P/">CS505P Files</a></li><li><a href="/files/CS506/">CS506 Web Design and Development</a></li><li><a href="/files/CS507/">CS507 Information System</a></li><li><a href="/files/CS508/">CS508 Modern Programming Languages</a></li><li><a href="/files/CS510/">CS510 Software Requirements and Specifications</a></li></ul></section>
 <p class="back"><a href="/">Back to VU Edu Tech</a></p>
 <footer class="site-foot"><p>VU Edu Tech provides free handouts, past papers and preparation material for Virtual University of Pakistan students, plus Matric and Inter resources for school and college students.</p><p><a href="/about/">About</a> | <a href="/contact/">Contact</a> | <a href="/privacy-policy/">Privacy Policy</a> | <a href="/terms/">Terms</a> | <a href="/disclaimer/">Disclaimer</a> | <a href="/editorial-policy/">Editorial Policy</a> | <a href="/founder/">Founder</a> | <a href="/blog/">Blog</a></p></footer>
 </body>
