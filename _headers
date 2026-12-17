@@ -12,3 +12,7 @@
 
 /open-university/courses/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+# GSC duplicate-without-canonical PDFs: canonicalize subject PDFs to their subject page
+/files/:code/*
+  Link: <https://vuedutech.com/files/:code/>; rel="canonical"

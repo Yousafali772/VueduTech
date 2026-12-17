@@ -12,3 +12,17 @@ https://www.vuedutech.com/* https://vuedutech.com/:splat 301
 /footer/term/ /terms/ 301
 /footer/term-&-condition/ /terms/ 301
 /footer/privacy-policy/ /privacy-policy/ 301
+# GSC 404 fixes 17 Dec 2026: meaningful old URLs to closest live pages
+/subjects/ /files/ 301
+/subjects /files/ 301
+/handout-notes/ /handout-notes/handout/ 301
+/handout-notes /handout-notes/handout/ 301
+/past-papers/ /past-papers/midterm-pastpapers/ 301
+/past-papers /past-papers/midterm-pastpapers/ 301
+/past-paper/midterm-pastpaper-video/ /past-papers/midterm-Preparation-video/ 301
+/past-paper/finalterm-pastpaper/ /past-papers/finalterm-pastpapers/ 301
+/past-papers/finalterm-pastpapers-video/ /past-papers/finalterm-Preparation-video/ 301
+/past-papers/finalterm- /past-papers/finalterm-pastpapers/ 301
+/past-papers/midterm-pastpapers-video/ /past-papers/midterm-Preparation-video/ 301
+/classes/12th/books/excelhero /classes/12th/ 301
+/classes/12th/books/excelhero/ /classes/12th/ 301
