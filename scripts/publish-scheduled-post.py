@@ -141,8 +141,8 @@ def build_page(template, entry, pub_date):
         "url": url,
         "datePublished": date_iso,
         "dateModified": date_iso,
-        "author": {"@type": "Organization", "name": "VU Edu Tech",
-                   "url": f"{SITE}/"},
+        "author": {"@type": "Person", "name": "Sir Sharjeel Khalid",
+                   "url": f"{SITE}/blog/vu-founder-sir-sharjeel-khalid/"},
         "publisher": {"@type": "Organization", "name": "VU Edu Tech",
                       "url": f"{SITE}/",
                       "logo": {"@type": "ImageObject",
@@ -256,43 +256,36 @@ def main():
         pub_date = datetime.now(ZoneInfo("Asia/Karachi")).date()
 
     schedule = load_schedule(root)
-    entry = next((e for e in schedule if e.get("date") == pub_date.isoformat()),
-                 None)
-    if entry is None:
+    entries = [e for e in schedule if e.get("date") == pub_date.isoformat()]
+    if not entries:
         fail(f"no post scheduled for {pub_date.isoformat()}")
-
-    slug = entry["slug"]
-    out_path = root / "blog" / slug / "index.html"
-    if out_path.exists():
-        print(f"SKIP: blog/{slug}/index.html already exists — nothing to do")
-        return 0
-
-    for field in ("title", "meta_description", "excerpt", "body", "faqs"):
-        if field not in entry:
-            fail(f"scheduled entry for {pub_date.isoformat()} is missing {field!r}")
-    if len(entry["faqs"]) != 4:
-        fail(f"scheduled entry for {pub_date.isoformat()} must have exactly 4 FAQs")
-
     template_path = root / "blog" / TEMPLATE_SLUG / "index.html"
     if not template_path.exists():
         fail(f"template post not found at {template_path}")
     template = template_path.read_text(encoding="utf-8")
-
-    page = build_page(template, entry, pub_date)
-
-    if args.dry_run:
-        dry_dir = Path("/tmp/scheduled-post-dry-run") / slug
-        dry_dir.mkdir(parents=True, exist_ok=True)
-        (dry_dir / "index.html").write_text(page, encoding="utf-8")
-        print(f"DRY RUN: wrote {dry_dir / 'index.html'}")
-        print(f"DRY RUN: would add blog/{slug}/ to blog/index.html and page-sitemap.xml")
-        return 0
-
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(page, encoding="utf-8")
-    print(f"Published blog/{slug}/index.html for {pub_date.isoformat()}")
-    add_to_blog_index(root, entry, pub_date)
-    add_to_sitemap(root, entry, pub_date)
+    for entry in entries:
+        slug = entry["slug"]
+        out_path = root / "blog" / slug / "index.html"
+        if out_path.exists():
+            print(f"SKIP: blog/{slug}/index.html already exists")
+            continue
+        for field in ("title", "meta_description", "excerpt", "body", "faqs"):
+            if field not in entry:
+                fail(f"scheduled entry {slug} is missing {field!r}")
+        if len(entry["faqs"]) != 4:
+            fail(f"scheduled entry {slug} must have exactly 4 FAQs")
+        page = build_page(template, entry, pub_date)
+        if args.dry_run:
+            dry_dir = Path("/tmp/scheduled-post-dry-run") / slug
+            dry_dir.mkdir(parents=True, exist_ok=True)
+            (dry_dir / "index.html").write_text(page, encoding="utf-8")
+            print(f"DRY RUN: wrote {dry_dir / 'index.html'}")
+            continue
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(page, encoding="utf-8")
+        print(f"Published blog/{slug}/index.html for {pub_date.isoformat()}")
+        add_to_blog_index(root, entry, pub_date)
+        add_to_sitemap(root, entry, pub_date)
     return 0
 
 
