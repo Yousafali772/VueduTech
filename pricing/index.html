@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/></noscript>
-<link href="/assets/style.css?v=20261214" rel="stylesheet"/>
+<link href="/assets/style.css?v=20261219b" rel="stylesheet"/>
 <link rel="manifest" href="/manifest.webmanifest"/>
 <meta name="theme-color" content="#0A7C5F"/>
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png"/>
@@ -67,7 +67,7 @@ if ('serviceWorker' in navigator) {
         <div class="nav-item">
           <button class="nav-btn" aria-expanded="false">Study Material <span class="caret">▼</span></button>
           <div class="dropdown">
-            <a href="/handout-notes/handout/">Handouts<small>242 courses with handouts</small></a>
+            <a href="/handout-notes/handout/">Handouts<small>252 courses with handouts</small></a>
             <a href="/handout-notes/highlight-handout/">Highlighted Handouts<small>Key points for quick revision</small></a>
             <a href="/handout-notes/short-vedio-lecture/">Short Video Lectures<small>Topic-wise short lectures</small></a>
             <a href="/videos/">Videos<small>Watch VU lectures and guides</small></a>
@@ -205,7 +205,7 @@ if ('serviceWorker' in navigator) {
         <div class="price-row"><span class="price-now">Rs. 1000</span><span class="price-old">Rs. 2000</span><span class="badge badge-soft">Limited offer</span></div>
         <p style="color:var(--muted)">One payment by Easypaisa. Send the screenshot on WhatsApp and receive your Pro access code.</p>
         <ul class="plan-list">
-          <li><span class="tick">✓</span> Full library access: 496 study resources in total, made up of 375 courses covered across the site plus 121 newly added subjects, with handouts, past papers and MCQs</li>
+          <li><span class="tick">✓</span> Full library access across 787 VU course pages, with handouts, past papers and MCQs</li>
           <li><span class="tick">✓</span> A short demo preview for every subject, with real study files, past-paper links, real STA301 midterm MCQs, and the subject video where a verified video exists</li>
           <li><span class="tick">✓</span> Pro Bookshelf: highlighted handouts and solved past papers, plus request any Pro book on WhatsApp</li>
           <li><span class="tick">✓</span> VU LMS hub inside Pro: official VULMS login, date sheet and academic calendar links with a short VULMS guide</li>
@@ -227,13 +227,13 @@ if ('serviceWorker' in navigator) {
     <div class="pay-grid">
       <div class="panel">
         <h3>How to Pay with Easypaisa</h3>
-        <p class="sub">Pay Rs. 1000 to this Easypaisa number:</p>
+        <p class="sub">Pay Rs. 1000 to this Easypaisa payment number (payment only, this is not the WhatsApp number):</p>
         <div class="easypaisa-num" id="easypaisaNum">03441163937</div>
         <p><button class="btn btn-outline" id="copyEasypaisa" type="button">Copy Easypaisa Number</button> <span id="copyMsg" style="font-weight:800;color:var(--green)"></span></p>
         <ol class="pay-steps">
           <li>Open Easypaisa and send Rs. 1000 to 03441163937.</li>
           <li>Take a screenshot of the payment confirmation.</li>
-          <li>Send that screenshot on WhatsApp to <a href="https://wa.me/923078757000" style="color:var(--primary);font-weight:800">wa.me/923078757000</a>.</li>
+          <li>Send that screenshot on WhatsApp (support number, different from the Easypaisa payment number) to <a href="https://wa.me/923078757000" style="color:var(--primary);font-weight:800">wa.me/923078757000</a>.</li>
           <li>Receive a Pro access code on WhatsApp.</li>
           <li>Enter the code in the Pro unlock section to unlock Pro content.</li>
         </ol>
@@ -299,7 +299,7 @@ if ('serviceWorker' in navigator) {
     </div>
   </div>
 </section>
-</main>
+<section class="wrap" style="padding:28px 0"><h2>Refund policy</h2><p>Pro is a digital access code delivered on WhatsApp after payment. Because the code gives immediate access to digital content, payments are not refundable once the access code has been sent. If you paid but did not receive your code, or the code does not work, message us on WhatsApp and we will fix it or resend a working code. LMS Support (Rs. 4,500) is a guidance service; if we cannot start the service after payment, contact us on WhatsApp to resolve it.</p></section></main>
 <section class="vu-faqs"><h2>Frequently Asked Questions</h2><details class="vu-faq"><summary>What does the VU Edu Tech Pro plan include?<span class="plus">+</span></summary><div class="faq-a">The Pro plan unlocks premium preparation material shown on this page. Free material on the site stays free for all students.</div></details><details class="vu-faq"><summary>How do I pay for Pro?<span class="plus">+</span></summary><div class="faq-a">Payment details are shown on this page. After payment, send the screenshot on WhatsApp to receive your access code.</div></details><details class="vu-faq"><summary>Is VU Edu Tech affiliated with Virtual University?<span class="plus">+</span></summary><div class="faq-a">No. VU Edu Tech is an independent student resource, not affiliated with Virtual University of Pakistan.</div></details></section>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the VU Edu Tech Pro plan include?", "acceptedAnswer": {"@type": "Answer", "text": "The Pro plan unlocks premium preparation material shown on this page. Free material on the site stays free for all students."}}, {"@type": "Question", "name": "How do I pay for Pro?", "acceptedAnswer": {"@type": "Answer", "text": "Payment details are shown on this page. After payment, send the screenshot on WhatsApp to receive your access code."}}, {"@type": "Question", "name": "Is VU Edu Tech affiliated with Virtual University?", "acceptedAnswer": {"@type": "Answer", "text": "No. VU Edu Tech is an independent student resource, not affiliated with Virtual University of Pakistan."}}]}</script>
 <footer>
@@ -310,7 +310,7 @@ if ('serviceWorker' in navigator) {
           <span class="footer-logo-chip"><img class="footer-logo-img" src="/assets/img/logo.png" alt="VU Edu Tech logo" width="1024" height="1024" /></span>
           <span><b>VU Edu Tech</b><span>vuedutech.com</span></span>
         </a>
-        <p class="footer-about">Handouts, past papers, video lectures and guidance for Virtual University students. All free.</p>
+        <p class="footer-about">Free handouts, past papers, video lectures and guidance for Virtual University students. The optional Pro plan (Rs. 1,000) and LMS Support (Rs. 4,500) are paid services.</p>
         <div class="socials">
           <a href="https://www.youtube.com/@VuEdutech">YouTube</a>
           <a href="https://www.instagram.com/vuedutech/">Instagram</a>
@@ -386,6 +386,6 @@ if ('serviceWorker' in navigator) {
     </script>
 <!--End of Tawk.to Script-->
 <a aria-label="WhatsApp par rabta karein" class="whatsapp-float" href="https://chat.whatsapp.com/HM2VwZeerwVAsUmk0vb72C" rel="noopener" target="_blank"><img loading="lazy" width="26" height="26" alt="WhatsApp" src="/assets/img/whatsapp.svg"/></a>
-<script defer src="/assets/theme.js?v=20261214c"></script>
+<script defer src="/assets/theme.js?v=20261219b"></script>
 </body>
 </html>

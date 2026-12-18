@@ -94,8 +94,24 @@
     window.scrollTo({top:0, behavior:'smooth'});
     setTimeout(function(){ input.focus(); }, 350);
   });
+  var heroForm = document.getElementById('heroSearch');
+  if (heroForm) heroForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = input.value.trim();
+    if(!q){ input.focus(); return; }
+    var found = findCourses(q);
+    var exact = found.filter(function(c){ return c[0].toLowerCase() === q.toLowerCase(); })[0];
+    if (exact) { window.location.href = courseUrl(exact); return; }
+    if (found.length) { window.location.href = courseUrl(found[0]); return; }
+    renderResults();
+  });
+  var qParam = new URLSearchParams(window.location.search).get('q');
+  if (qParam) { input.value = qParam; renderResults(); input.focus(); }
   } else if (searchBtn) {
-    searchBtn.addEventListener('click', function(){ window.location.href = '/'; });
+    searchBtn.addEventListener('click', function(){
+      var q = window.prompt('Search a course code, for example CS101');
+      if (q && q.trim()) window.location.href = '/?q=' + encodeURIComponent(q.trim());
+    });
   }
 
   /* Browsable course codes */
