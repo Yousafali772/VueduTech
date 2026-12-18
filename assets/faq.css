@@ -1,0 +1,19 @@
+/* VU Edu Tech FAQ accordion - shared design, 19 Dec 2026 */
+.vu-faqs{max-width:900px;margin:44px auto;padding:0 16px;font-family:'Manrope',system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+.vu-faqs>h2{text-align:center;color:#0b1f4b;font-size:28px;font-weight:800;margin:0 0 22px}
+.vu-faq{background:#fff;border:1px solid #e6ebf5;border-radius:18px;box-shadow:0 4px 18px rgba(11,31,75,.06);margin:0 0 14px;overflow:hidden}
+.vu-faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;cursor:pointer;list-style:none;color:#0b1f4b;font-size:16.5px;font-weight:800;line-height:1.45;text-align:left}
+.vu-faq summary::-webkit-details-marker{display:none}
+.vu-faq summary .plus{width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#fff3c4;color:#0b1f4b;display:grid;place-items:center;font-size:20px;font-weight:700;line-height:1;transition:transform .25s ease,background .25s ease}
+.vu-faq[open] summary .plus{transform:rotate(45deg);background:#ffd84d}
+.vu-faq .faq-a{padding:0 22px 20px;color:#475569;font-size:15px;line-height:1.7}
+.vu-faq .faq-a a{color:#4f46e5;font-weight:700}
+/* Existing button-style FAQ items get the same look */
+.faq-list{max-width:900px;margin:0 auto;display:grid;gap:14px;padding:0 16px}
+.faq-item{background:#fff;border:1px solid #e6ebf5;border-radius:18px;box-shadow:0 4px 18px rgba(11,31,75,.06);overflow:hidden;margin:0}
+.faq-q{width:100%;background:none;border:0;text-align:left;padding:20px 22px;font-size:16.5px;font-weight:800;color:#0b1f4b;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:inherit;line-height:1.45}
+.faq-q .plus{width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#fff3c4;color:#0b1f4b;display:grid;place-items:center;font-size:20px;font-weight:700;transition:transform .25s ease,background .25s ease}
+.faq-item.open .plus{transform:rotate(45deg);background:#ffd84d}
+.faq-a{display:none;padding:0 22px 20px;color:#475569;font-size:15px;line-height:1.7}
+.faq-item.open .faq-a{display:block}
+@media(max-width:600px){.vu-faqs{padding:0 12px;margin:32px auto}.vu-faqs>h2{font-size:23px}.vu-faq summary,.faq-q{padding:16px;font-size:15px}.vu-faq .faq-a,.faq-a{padding:0 16px 16px;font-size:14.5px}.vu-faq summary .plus,.faq-q .plus{width:30px;height:30px;flex-basis:30px}}
