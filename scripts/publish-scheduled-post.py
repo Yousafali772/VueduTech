@@ -109,9 +109,11 @@ def build_page(template, entry, pub_date):
     # </div></section> before the author box (older templates closed
     # with </div></section></main>).
     body = entry["body"].strip()
+    # Template may carry a one-off internal-link paragraph between
+    # </section> and the author <aside>; drop it for new posts.
     new_main, n = re.subn(
-        r'(</h1>).*?(</div></section>(?:<aside|</main>))',
-        lambda m: m.group(1) + "\n" + body + "\n" + m.group(2),
+        r'(</h1>).*?(</div></section>)(?:<p>.*?</p>)?\s*(<aside|</main>)',
+        lambda m: m.group(1) + "\n" + body + "\n" + m.group(2) + m.group(3),
         page, count=1, flags=re.S)
     if n != 1:
         fail("could not locate the article body region in the template")
