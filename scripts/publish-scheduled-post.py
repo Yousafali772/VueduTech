@@ -118,16 +118,33 @@ def build_page(template, entry, pub_date):
     page = new_main
 
     # FAQ section: the container div after </main> up to <footer.
-    faq_items = entry["faqs"]
-    faq_html = ['<h2 class="mt-5 text-center">Frequently Asked Questions</h2>']
-    for item in faq_items:
-        faq_html.append(f'<h3 class="h5 mt-4">{html.escape(item["q"])}</h3>')
-        faq_html.append(f'<p>{html.escape(item["a"])}</p>')
-    faq_block = "\n".join(faq_html)
-    new_page, n = re.subn(
-        r'(</main>\n<div class="container">\n).*?(\n</div>\n<footer>)',
-        lambda m: m.group(1) + faq_block + m.group(2),
-        page, count=1, flags=re.S)
+    # Current template (18 Dec 2026) uses the vu-faqs accordion design;
+    # older template used a plain container div. Support both.
+    faq_items = [{"q": f.get("q") or f.get("question", ""),
+                  "a": f.get("a") or f.get("answer", "")}
+                 for f in entry["faqs"]]
+    if '<div class="vu-faqs">' in page:
+        faq_html = ['<div class="vu-faqs"><h2>Frequently Asked Questions</h2>']
+        for item in faq_items:
+            faq_html.append(
+                f'<details class="vu-faq"><summary>{html.escape(item["q"])}'
+                f'<span class="plus">+</span></summary>'
+                f'<div class="faq-a">{html.escape(item["a"])}</div></details>')
+        faq_block = "\n".join(faq_html)
+        new_page, n = re.subn(
+            r'(</main>\n)<div class="vu-faqs">.*?\n</div>(\n<footer>)',
+            lambda m: m.group(1) + faq_block + "\n</div>" + m.group(2),
+            page, count=1, flags=re.S)
+    else:
+        faq_html = ['<h2 class="mt-5 text-center">Frequently Asked Questions</h2>']
+        for item in faq_items:
+            faq_html.append(f'<h3 class="h5 mt-4">{html.escape(item["q"])}</h3>')
+            faq_html.append(f'<p>{html.escape(item["a"])}</p>')
+        faq_block = "\n".join(faq_html)
+        new_page, n = re.subn(
+            r'(</main>\n<div class="container">\n).*?(\n</div>\n<footer>)',
+            lambda m: m.group(1) + faq_block + m.group(2),
+            page, count=1, flags=re.S)
     if n != 1:
         fail("could not locate the FAQ section in the template")
     page = new_page
