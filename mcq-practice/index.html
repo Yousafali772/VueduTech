@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/></noscript>
-<link href="/assets/style.css?v=20261219b" rel="stylesheet"/>
+<link href="/assets/style.css?v=20261221pro" rel="stylesheet"/>
 <link rel="manifest" href="/manifest.webmanifest"/>
 <meta name="theme-color" content="#0A7C5F"/>
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png"/>
@@ -180,7 +180,7 @@ if ('serviceWorker' in navigator) {
     <h1 style="font-size:clamp(28px,4vw,40px);font-weight:800;margin-bottom:12px">MCQ Practice Test for Every VU Subject</h1>
     <p style="color:var(--muted);font-size:16px">Choose your course code, pick Midterm or Final, and take a 30-question MCQ test. You will know right away whether each answer is correct or wrong, and you will get your score at the end.</p>
     <p style="color:var(--muted);font-size:14px"><b>Honest note:</b> these are VU Edu Tech preparation MCQs written for practice. They are not official Virtual University past papers.</p>
-    <div style="display:flex;gap:10px;flex-wrap:wrap;margin:20px 0">
+    <div class="pro-mock"><h3>Want the most repeated MCQs too?</h3><p>These practice tests are free. The Pro plan (Rs. 1000 by Easypaisa) adds most repeated MCQs, highlighted handouts and solved past papers in one Pro library, plus priority file requests.</p><p><a class="btn btn-gold" href="/pricing/">See Pro Plan Rs. 1000</a></p></div><div style="display:flex;gap:10px;flex-wrap:wrap;margin:20px 0">
       <input id="codeSearch" type="search" list="codeList" placeholder="Search course code, for example CS101" aria-label="Search course code" style="flex:1;min-width:220px;padding:12px 14px;border:1px solid var(--border,#ddd);border-radius:10px;font-size:16px"/>
       <datalist id="codeList"></datalist>
       <select id="termSel" aria-label="Midterm or Final" style="padding:12px;border:1px solid var(--border,#ddd);border-radius:10px;font-size:16px">
