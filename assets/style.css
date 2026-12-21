@@ -2010,3 +2010,14 @@ header .nav{flex-wrap:nowrap!important}
 .wa-float{width:48px;height:48px;right:14px;bottom:14px;z-index:55}
 @media(max-width:620px){.whatsapp-float,.wa-float{width:44px;height:44px;bottom:12px}.whatsapp-float{left:12px}}
 body{padding-bottom:72px}
+
+/* Pro plan VUBuddy-style sections 21 Dec 2026 */
+.pro-compare{width:100%;border-collapse:collapse;margin:26px 0;background:var(--card,#fff);border:1px solid var(--line,#e5e7eb);border-radius:16px;overflow:hidden}
+.pro-compare th,.pro-compare td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line,#e5e7eb);font-size:15px}
+.pro-compare th{background:var(--bg2,#f3f6ff)}
+.pro-compare .yes{color:var(--green,#128a43);font-weight:800}
+.pro-mock{margin:26px 0;padding:26px;border-radius:18px;background:linear-gradient(135deg,#0B1F4B,#1d4ed8);color:#fff}
+.pro-mock h3{color:#fff;margin:0 0 10px}.pro-mock p{color:#dbeafe}
+.pro-faqs details{background:var(--card,#fff);border:1px solid var(--line,#e5e7eb);border-radius:14px;padding:16px 18px;margin:10px 0}
+.pro-faqs summary{font-weight:800;cursor:pointer}
+@media(max-width:640px){.pro-compare th,.pro-compare td{padding:10px 8px;font-size:13px}}
