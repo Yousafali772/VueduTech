@@ -17,3 +17,20 @@
 .faq-a{display:none;padding:0 22px 20px;color:#475569;font-size:15px;line-height:1.7}
 .faq-item.open .faq-a{display:block}
 @media(max-width:600px){.vu-faqs{padding:0 12px;margin:32px auto}.vu-faqs>h2{font-size:23px}.vu-faq summary,.faq-q{padding:16px;font-size:15px}.vu-faq .faq-a,.faq-a{padding:0 16px 16px;font-size:14.5px}.vu-faq summary .plus,.faq-q .plus{width:30px;height:30px;flex-basis:30px}}
+
+/* Footer: Let's Get Connected (22 Dec 2026) */
+.footer-connect{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;background:#0b1f4b;border-radius:18px;padding:24px 26px;margin:18px auto;max-width:1100px;text-align:left;font-family:'Manrope',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;box-sizing:border-box}
+.footer-connect-heading{color:#93a7cf;font-size:15px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin:0 0 16px}
+.footer-connect-info p{display:flex;align-items:center;gap:12px;margin:0 0 13px;font-size:15.5px;font-weight:600;color:#fff}
+.footer-connect-info svg{width:20px;height:20px;flex:0 0 20px;color:#2dd4bf}
+.footer-connect-info a{color:#fff;text-decoration:none;word-break:break-all}
+.footer-connect-info a:hover{color:#ffd84d}
+.footer-connect-form{display:grid;gap:12px;max-width:440px;width:100%;justify-self:end}
+.footer-connect-label{color:#fff;font-weight:800;font-size:15px}
+.footer-connect-form input[type=email]{width:100%;box-sizing:border-box;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:14px 16px;color:#fff;font:inherit;font-size:15px}
+.footer-connect-form input[type=email]::placeholder{color:#9db1d6}
+.footer-connect-form input[type=email]:focus{outline:2px solid #2dd4bf;outline-offset:1px}
+.footer-connect-form button{background:#fff;color:#123a8f;border:0;border-radius:999px;padding:14px 20px;font:inherit;font-size:16px;font-weight:800;cursor:pointer}
+.footer-connect-form button:hover{background:#ffd84d;color:#0b1f4b}
+.footer-connect-form small{color:#93a7cf;font-size:12.5px}
+@media(max-width:700px){.footer-connect{grid-template-columns:1fr;padding:20px;margin:14px}.footer-connect-form{justify-self:stretch;max-width:none}}
