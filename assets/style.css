@@ -2038,3 +2038,7 @@ body{padding-bottom:72px}
 .footer-connect-form button:hover{background:#ffd84d;color:#0b1f4b}
 .footer-connect-form small{color:#93a7cf;font-size:12.5px}
 @media(max-width:700px){.footer-connect{grid-template-columns:1fr;padding:20px}.footer-connect-form{justify-self:stretch;max-width:none}}
+
+/* Speed 23 Dec 2026: skip off-screen rendering on heavy list pages */
+.ov-card,.video-card,.course-item{content-visibility:auto;contain-intrinsic-size:auto 320px}
+.course-item{contain-intrinsic-size:auto 120px}
