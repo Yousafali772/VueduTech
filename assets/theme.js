@@ -331,8 +331,14 @@
     e.preventDefault();
     var code = document.getElementById('unlockCode').value.trim().toUpperCase();
     var msg = document.getElementById('unlockMsg');
-    sha256Hex(code).then(function(hash){
-    var valid = PRO_CODE_HASHES.indexOf(hash) > -1;
+    /* Pehle database se verify (naye Pro codes), phir purana hash fallback
+       taake mojooda Pro users band na hon. */
+    fetch('/api/pro-verify',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({code:code})})
+      .then(function(r){return r.json();}).catch(function(){return {ok:false};})
+      .then(function(res){
+        if(res && res.ok) return true;
+        return sha256Hex(code).then(function(hash){ return PRO_CODE_HASHES.indexOf(hash) > -1; });
+      }).then(function(valid){
     if(valid){
       proUnlocked = true;
       var lib = document.getElementById('proLibrary');
