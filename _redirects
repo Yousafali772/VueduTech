@@ -26,3 +26,8 @@ https://www.vuedutech.com/* https://vuedutech.com/:splat 301
 /past-papers/midterm-pastpapers-video/ /past-papers/midterm-Preparation-video/ 301
 /classes/12th/books/excelhero /classes/12th/ 301
 /classes/12th/books/excelhero/ /classes/12th/ 301
+
+# GSC 404 fixes 28 Dec 2026
+/files/CS101/CS101P_Handouts_Lectures_1_to_22.pdf /files/CS101/ 301
+/files/CS101/CS101P_Handouts_Lectures_23_to_45.pdf /files/CS101/ 301
+/wp-content/uploads/* /files/ 301
