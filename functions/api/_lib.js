@@ -1,5 +1,5 @@
 // VU Edu Tech backend security helpers. Credentials sirf Cloudflare env vars mein.
-import { connect } from "@tidbcloud/serverless";
+import { connect } from "./_tidb.js";
 export function db(env){
   if(!env.TIDB_HOST||!env.TIDB_USER||!env.TIDB_PASSWORD) throw new Error("DB_NOT_CONFIGURED");
   return connect({host:env.TIDB_HOST,username:env.TIDB_USER,password:env.TIDB_PASSWORD,database:env.TIDB_DATABASE||"vuedutech"});
